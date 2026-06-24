@@ -1,0 +1,6002 @@
+TIẾU HỒNG TRẦN
+QUYỂN II – VÔ DANH HỮU DANH
+DÀN Ý CHI TIẾT CHƯƠNG 61–120
+
+Thời gian: Cuối năm 2009 – giữa năm 2010.
+Không gian chính: Đại học Bách Khoa Hà Nội, ký túc xá, giảng đường, phòng thực hành, câu lạc bộ công nghệ, phòng lab, quán net quanh trường, Học viện Báo chí và Tuyên truyền, diễn đàn truyện, cộng đồng convert và Kiếm Thế.
+
+TRỤC SÁNG:
+- Bốn thằng con trai học cách sống chung trong một căn phòng chật.
+- Huy, Đức Công và Thành Long trở thành bạn bằng những việc nhỏ trước khi thành cộng sự.
+- Công cụ dịch truyện là sản phẩm đầu tiên cả phòng cùng làm.
+- Tiếu Hồng Trần có danh tiếng nhỏ và bắt đầu có website riêng.
+- Lưu An và Hồng Vân từ tình bạn online bước sang đời thật.
+- Auto Kiếm Thế ban đầu chỉ là công cụ nội bộ giúp bớt thao tác lặp.
+
+TRỤC TỐI:
+- Điểm số phụ thuộc người chấm và mẫu trình bày.
+- Máy tốt, đề tài tốt, chức vụ câu lạc bộ và suất thực tập được chia theo quan hệ.
+- Sinh viên bị dùng làm lao động kỹ thuật rẻ dưới tên “học hỏi”.
+- Một sinh viên rơi khỏi hành lang, vụ việc bị làm mờ bằng lý do bảo vệ gia đình.
+- Công cụ miễn phí bị xóa tên, đổi logo rồi bán.
+- Nền tảng dùng khả năng hiển thị để ép độc quyền.
+- Danh tiếng bắt đầu trở thành thứ Lưu An dùng để bẻ mềm quy tắc.
+
+MỤC TIÊU NHÂN VẬT:
+Lưu An vẫn là người bị luật chơi chèn ép và còn khinh luật ngầm. Tuy nhiên, hắn bắt đầu nhận ra danh tiếng, cộng đồng, dữ liệu và lợi ích có thể buộc người giữ cửa phải nhượng bộ. Cảm giác ấy phải tạo khoái cảm quyền lực rất nhỏ nhưng rõ ràng.
+
+CẤM NHẢY CẤP:
+- Không lập công ty chính thức trong Quyển II.
+- Không bán auto công khai.
+- Không cho nhóm tự nhiên gọi nhau là đồng sáng lập.
+- Không cho Hồng Vân biết chuyện trùng sinh.
+- Không cho Lưu An giàu nhanh.
+- Không cho thầy Trịnh là phản diện một màu.
+- Không giải quyết sạch vụ sinh viên rơi lầu, quyền lực trường học hoặc nạn ăn cắp công cụ.
+- Không để Kiếm Thế lẫn cơ chế, vật phẩm hoặc thuật ngữ của game MOBA.
+
+QUY ƯỚC VĂN PHONG:
+A = đời sống, nhóm bạn và chi tiết vật chất.
+B = lửa quan hệ, đấu khẩu, tình cảm ngầm.
+C = tiền, quyền lực, quy trình và mặt tối xã hội.
+
+Mỗi chương bắt buộc có:
+1. Mốc thời gian.
+2. Vị trí trong arc.
+3. Chức năng duy nhất.
+4. Trạng thái đầu chương.
+5. Mục tiêu công khai.
+6. Mục tiêu ngầm.
+7. Cảnh theo thứ tự.
+8. Chi tiết vật chất/thời đại.
+9. Cơ chế xã hội hoặc kỹ thuật.
+10. Khoảng sáng đời thường.
+11. Câu hỏi đạo đức.
+12. Lựa chọn của Lưu An.
+13. Lợi trước mắt.
+14. Nợ về sau.
+15. Biến đổi quan hệ.
+16. Tỷ trọng A–B–C.
+17. Điều AI không được bịa.
+18. Móc cuối.
+19. Dữ liệu liên tục.
+
+============================================================
+CỤM 1 – BỐN THẰNG MỘT PHÒNG | CHƯƠNG 61–65
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 61 – Ổ ĐIỆN KHÔNG PHẢI CỦA CHUNG
+------------------------------------------------------------
+
+Mốc thời gian:
+Đêm đầu tiên và sáng đầu tiên của Lưu An tại ký túc xá Bách Khoa, tháng 9 năm 2009.
+
+Vị trí trong arc:
+Tiếp thẳng cảnh kết Quyển I. Đây là lúc bốn người bắt đầu đặt quy tắc sống chung, nhưng chưa ai có tư cách làm “trưởng phòng” thật sự.
+
+Chức năng duy nhất:
+Dùng cuộc tranh ổ điện để giới thiệu cách mỗi người nhìn tài sản, quy tắc và tình nghĩa.
+
+Trạng thái đầu chương:
+- An có máy tính cũ và ổ điện cha tự nối.
+- Huy gần như không có đồ điện tử riêng.
+- Đức Công mang sổ, máy tính bỏ túi và thói quen ghi rõ.
+- Thành Long có điện thoại, bộ sạc, loa nhỏ và thiết bị chơi game nhiều nhất.
+- Phòng chỉ có ít ổ tường, dây cũ và nguy cơ quá tải.
+
+Mục tiêu công khai:
+- An: lắp máy an toàn.
+- Long: cắm được quạt, sạc điện thoại và dùng máy chơi Kiếm Thế.
+- Đức Công: chia tải và tiền điện rõ.
+- Huy: không muốn làm phiền, chỉ cần chỗ ngủ.
+
+Mục tiêu ngầm:
+- An coi ổ điện là món cha làm, không muốn bị dùng bừa nhưng ngại nói như chủ tài sản.
+- Long muốn thử giới hạn của người mới và tìm bạn chơi game.
+- Đức Công muốn từ đầu không để “dùng chung” thành “không ai chịu trách nhiệm”.
+- Huy sợ mình không có gì đóng góp nên thường nhường trước khi ai yêu cầu.
+
+Cảnh 1 – Cắm thêm một tí:
+- Long cắm nối tiếp ổ chia rẻ tiền vào ổ của An.
+- An rút ngay, không quát, hỏi tổng công suất từng món.
+- Long cười “mấy cái quạt với sạc ăn bao nhiêu”, nhưng tay vẫn giữ đầu cắm.
+- Đức Công chen vào tính sơ, còn Huy lùi đồ của mình ra vì không có thiết bị cần cắm.
+- Không ai đúng hoàn toàn: ổ là của An, nhưng phòng chật buộc tài sản riêng thành hạ tầng chung.
+
+Cảnh 2 – Kiểm tra ổ tường:
+- An tháo mặt ổ hoặc nhìn dây, thấy tiếp xúc lỏng.
+- Huy có kinh nghiệm phần cứng/đồ điện cơ bản, giữ đèn và giúp kiểm tra.
+- Long bị giao đi mượn tua vít, vừa đi vừa than ở ký túc mà sống như công trường.
+- Đức Công ghi lại thứ tự sử dụng: máy tính ưu tiên, quạt theo giờ, không cắm nồi điện nếu chưa hỏi.
+
+Cảnh 3 – Quy tắc đầu tiên:
+- Cả phòng thống nhất không ai tự ý cắm thiết bị công suất lớn.
+- Đức Công đề nghị góp tiền mua ổ tốt; An nói ổ hiện tại của cha làm nhưng dây tường mới là điểm yếu.
+- Huy bảo chưa có tiền góp ngay. An nói khi nào có thì góp, hoặc làm việc khác bù; tuyệt đối không dùng giọng bố thí.
+- Long đề nghị người vi phạm rửa tất cả tất trong phòng, lập tức bị cả ba phản đối vì hình phạt gây hại cộng đồng.
+
+Cảnh 4 – Sáng đầu:
+- Long ngủ quên, quạt bị rút vì tới lượt máy An.
+- Cậu bật dậy chửi “ai cúp điện đời tao”, rồi thấy An đã kê quạt nhỏ hướng chung cả phòng.
+- Huy lặng lẽ quấn lại đoạn dây cho gọn.
+- Đức Công viết trên giấy: “Ổ điện không phải của chung. Quyền dùng là của chung.”
+- Câu nghe triết lý khiến Long vẽ thêm hình đầu lâu.
+
+Chi tiết vật chất/thời đại:
+Ổ cắm tự nối, dây điện cũ, quạt bàn, sạc Nokia/Samsung, màn hình máy tính cũ, giấy dán tường, bút bi.
+
+Cơ chế xã hội/kỹ thuật:
+Khi hạ tầng chung thiếu, tài sản riêng dễ bị coi là nghĩa vụ chia sẻ. Nếu không có quy tắc, người sở hữu phải chịu cả rủi ro lẫn tiếng xấu khi từ chối.
+
+Khoảng sáng:
+Hình phạt giặt tất và tờ nội quy bị vẽ bậy tạo tiếng cười nhưng vẫn giữ được nguyên tắc an toàn.
+
+Câu hỏi đạo đức:
+Một người có tài sản tốt hơn có nghĩa vụ chia đến đâu, và ai chịu trách nhiệm nếu việc chia sẻ làm tài sản hỏng?
+
+Lựa chọn của An:
+Chia quyền dùng nhưng giữ quyền quyết định an toàn điện.
+
+Lợi trước mắt:
+Máy được lắp, phòng có quy tắc đầu tiên, không xảy ra quá tải.
+
+Nợ về sau:
+An quen vai người đặt quy tắc vì mình hiểu kỹ thuật hơn. Sau này hắn dễ nhầm năng lực chuyên môn với quyền quyết định cuối.
+
+Biến đổi quan hệ:
+- Huy bắt đầu tin An không dùng đồ để phân tầng.
+- Đức Công thấy An chấp nhận quy tắc bằng chữ.
+- Long coi An là “ông chú khó tính” nhưng cũng là người có máy chơi được game.
+
+Tỷ trọng:
+A70–B20–C10.
+
+AI không được bịa:
+- Không để ổ điện gây cháy lớn.
+- Không cho bốn người thân như bạn lâu năm ngay.
+- Không biến An thành trưởng phòng chính thức.
+- Không cho Huy nói cảm ơn dài.
+
+Móc cuối:
+Long mở Kiếm Thế trên máy An để “thử tải”, còn An đứng sau nhìn một dãy nhiệm vụ lặp đi lặp lại và chưa nói gì.
+
+Dữ liệu liên tục:
+Ổ điện của cha, quy tắc điện, quyền dùng máy, Huy chưa góp tiền, Long đã đăng nhập Kiếm Thế trên máy An.
+
+------------------------------------------------------------
+CHƯƠNG 62 – MÙI TẤT VÀ QUYỀN CỬA SỔ
+------------------------------------------------------------
+
+Mốc thời gian:
+Hai ngày đầu sống chung.
+
+Vị trí:
+Xây hơi người và xung đột sinh hoạt trước khi nhóm làm việc cùng nhau.
+
+Chức năng duy nhất:
+Cho bốn người thương lượng vệ sinh, cửa sổ, chỗ phơi và quyền yên tĩnh bằng những va chạm rất nhỏ.
+
+Trạng thái đầu:
+- Phòng nóng, ẩm, nhiều đồ.
+- Long vứt tất dưới giường.
+- Huy phơi khăn ngay cửa sổ.
+- Đức Công học theo giờ cố định.
+- An viết truyện đêm nhưng đã hứa không thức quá khuya.
+
+Mục tiêu công khai:
+- Cả phòng: làm phòng bớt hôi và có lịch sinh hoạt.
+- Long: không muốn bị quản như ở nhà.
+- Huy: giữ đồ khô vì không có nhiều bộ thay.
+- Đức Công: có hai khung giờ yên tĩnh.
+- An: viết được mà không lộ bút danh.
+
+Mục tiêu ngầm:
+- Long dùng sự bừa bộn để khẳng định tự do.
+- Huy không muốn ai biết mình ít quần áo.
+- Đức Công khó chịu với sự tùy tiện nhưng sợ bị gọi là “bà già”.
+- An muốn kiểm soát lịch phòng vì sợ cửa sổ Yahoo hoặc bản thảo bị nhìn thấy.
+
+Cảnh 1 – Truy tìm nguồn mùi:
+- Cả phòng lần theo mùi như điều tra án.
+- Long chối, đồng thời dùng chân đá chiếc tất sâu hơn.
+- Huy không tố, chỉ mở cửa sổ; mưa tạt vào sách Đức Công.
+- Đức Công đưa ra bằng chứng: đôi tất còn lại trên chân Long không cùng màu với cái dưới giường.
+
+Cảnh 2 – Quyền cửa sổ:
+- Huy cần cửa sổ để phơi khăn.
+- Đức Công cần đóng khi mưa.
+- Long cần mở vì nóng.
+- An cần rèm che màn hình lúc viết.
+- Họ chia dây phơi, vị trí, người chịu đóng khi mưa; không ai được độc quyền cửa sổ chỉ vì giường gần.
+
+Cảnh 3 – Lịch yên tĩnh:
+- Đức Công đề nghị từ mười một giờ không loa.
+- Long phản đối vì bang chiến.
+- An đề nghị tai nghe và khung giờ cuối tuần nới hơn.
+- Huy nói mình ngủ được mọi tiếng, nhưng vừa nói vừa nhét bông vào tai; hành động bóc lời.
+
+Cảnh 4 – Đêm:
+- An gõ chương, Long nằm trên giường bình luận Vô Danh Truyền Kỳ.
+- Long mắng tác giả cho nhân vật “thù dai như đàn bà”; An dừng tay một nhịp.
+- Đức Công bảo chửi nhỏ vì giờ yên tĩnh.
+- Huy quay mặt vào tường nhưng cười.
+- An sửa đúng đoạn Long vừa chê mà không ai biết.
+
+Chi tiết:
+Tất ẩm, dây phơi, cửa sổ sắt, rèm tự chế, tai nghe mút, màn tuyn, chậu nhựa.
+
+Cơ chế xã hội:
+Sống chung không có điều khoản chính thức; quyền lực được hình thành từ ai gần tài sản hơn, ai nói to hơn và ai sẵn sàng làm việc nhà.
+
+Khoảng sáng:
+Màn điều tra chiếc tất và việc Long bị bắt quả tang bằng đôi tất lệch màu.
+
+Câu hỏi:
+Tự do cá nhân có còn là tự do khi mùi, tiếng và đồ của mình tràn vào không gian người khác?
+
+Lựa chọn:
+An không áp lịch một mình; để từng người đổi một nhượng bộ lấy một quyền.
+
+Lợi:
+Phòng có quy tắc sinh hoạt mà không ai mất mặt.
+
+Nợ:
+An học cách thiết kế “trao đổi quyền”, càng củng cố thói nhìn quan hệ như bài toán.
+
+Biến đổi:
+Bốn người bắt đầu có chuyện chung để trêu; Long vô tình trở thành độc giả trực tiếp ảnh hưởng bản thảo.
+
+Tỷ trọng:
+A75–B20–C5.
+
+AI không được bịa:
+- Không biến cảnh vệ sinh thành nhục mạ nghèo khó.
+- Không cho Huy ở bẩn vì nghèo.
+- Không lộ bút danh.
+- Không nhồi quá nhiều câu chửi.
+
+Móc cuối:
+Sáng hôm sau, Huy đợi cả phòng đi gần hết mới ngồi vào máy An, mở một tài liệu học phần cứng chứ không mở game.
+
+Dữ liệu liên tục:
+Lịch yên tĩnh, cửa sổ chia quyền, Long là người hay đọc truyện trong phòng, Huy có nhu cầu dùng máy nhưng chưa hỏi.
+
+------------------------------------------------------------
+CHƯƠNG 63 – MƯỢN MÁY KHÔNG PHẢI XIN
+------------------------------------------------------------
+
+Mốc thời gian:
+Tuần đầu học chính thức.
+
+Vị trí:
+Bắt đầu tuyến Huy–An và nguyên tắc giúp người không làm mất lòng tự trọng.
+
+Chức năng duy nhất:
+Để An nhận ra Huy thiếu máy, rồi tạo một giao dịch công bằng thay vì tặng hoặc thương hại.
+
+Trạng thái đầu:
+- Huy thường chờ phòng vắng mới dùng máy.
+- Bài thực hành yêu cầu thời gian máy.
+- An cần người giúp kiểm tra và sửa vài máy quanh ký túc.
+- Huy giỏi phần cứng hơn phần mềm.
+
+Mục tiêu công khai:
+- Huy: hoàn thành bài.
+- An: giữ an toàn dữ liệu và giờ dùng máy.
+- Long: muốn chen chơi game.
+- Đức Công: muốn lịch dùng rõ.
+
+Mục tiêu ngầm:
+- Huy sợ bị coi là đứa nghèo phải xin.
+- An muốn giúp nhưng cũng muốn thử năng lực Huy.
+- Đức Công muốn tránh một thỏa thuận “tùy lúc” gây cãi.
+- Long tưởng mọi người đang làm nghiêm trọng chuyện mượn máy.
+
+Cảnh 1 – Bắt gặp:
+- An về sớm, thấy Huy đang đóng tài liệu rất nhanh.
+- Huy nói chỉ “xem hộ máy có nóng không”.
+- An nhìn file bài vừa lưu nhưng không vạch lời nói dối ngay.
+- Hắn hỏi Huy có biết thay quạt nguồn và kiểm tra RAM không.
+
+Cảnh 2 – Giao dịch:
+- An có vài sinh viên cùng tầng nhờ sửa máy.
+- Đề nghị Huy làm phần cứng, An làm phần mềm, trừ chi phí rồi chia.
+- Huy hỏi thẳng đây là giúp hay việc.
+- An đưa danh sách khách, giá dự kiến, phần Huy; biến nó thành công việc có thể từ chối.
+- Huy nhận nhưng yêu cầu tiền công theo máy, không nhận “quyền dùng máy” thay toàn bộ tiền.
+
+Cảnh 3 – Lịch dùng:
+- Đức Công lập bảng giờ dùng máy cho việc học và việc làm.
+- Long xin “ca giải lao” để vào Kiếm Thế, bị đẩy xuống cuối.
+- Huy tự ghi giờ mình dùng và tắt đúng hạn.
+- An thấy sự cẩn thận ấy vừa đáng tin vừa khiến Huy luôn như khách trong phòng.
+
+Cảnh 4 – Việc sửa đầu:
+- Một máy không lên do RAM tiếp xúc kém; Huy xử lý nhanh.
+- Chủ máy định trả ít vì “có mỗi lau chân RAM”.
+- Huy lúng túng; An nói tiền trả cho việc tìm đúng lỗi, không trả theo số phút chạm tay.
+- Huy không cảm ơn, chỉ đưa An phần tiền thừa để mua cồn vệ sinh.
+
+Chi tiết:
+Bảng lịch giấy, tua vít, cục tẩy/cồn vệ sinh, RAM, bài thực hành lưu USB.
+
+Cơ chế:
+Người thiếu tài sản thường phải biến nhu cầu của mình thành lời xin. Một giao dịch rõ ràng có thể trả lại quyền từ chối, nhưng cũng có nguy cơ biến mọi giúp đỡ thành mua bán.
+
+Khoảng sáng:
+Long ghi vào lịch “bảo trì tinh thần bằng Kiếm Thế”, Đức Công gạch bằng thước.
+
+Câu hỏi:
+Giúp bằng cách thuê có thật sự bình đẳng hơn, hay chỉ là cách An tránh phải nhận và trao tình cảm?
+
+Lựa chọn:
+Rủ Huy làm cùng và trả công rõ, không tặng máy hoặc cho dùng vô điều kiện mơ hồ.
+
+Lợi:
+Huy có tiền nhỏ, quyền dùng máy và vai trò thật.
+
+Nợ:
+An bắt đầu nhìn Huy trước hết qua năng lực phần cứng.
+
+Biến đổi:
+Huy–An chuyển từ bạn cùng phòng sang người làm việc cùng; Đức Công trở thành người giữ lịch tự nhiên.
+
+Tỷ trọng:
+A50–B20–C30.
+
+AI không được bịa:
+- Không cho An mua máy tặng Huy.
+- Không để việc sửa máy kiếm nhiều.
+- Không biến Huy thành thiên tài ngay.
+- Không để An độc quyền mọi lời đúng.
+
+Móc cuối:
+Giảng viên giao bài lập trình đầu tiên và phát một mẫu báo cáo bắt buộc dày hơn cả phần code.
+
+Dữ liệu liên tục:
+Cơ chế chia tiền sửa máy, bảng lịch, Huy có phần công rõ, Long bị hạn chế giờ game.
+
+------------------------------------------------------------
+CHƯƠNG 64 – CODE ĐÚNG, BÀI VẪN SAI
+------------------------------------------------------------
+
+Mốc thời gian:
+Tuần thứ hai của học kỳ.
+
+Vị trí:
+Gieo tuyến điểm số và người chấm trước cụm kế tiếp, đồng thời khắc giọng Đức Công.
+
+Chức năng duy nhất:
+Cho Đức Công và An va vào sự khác biệt giữa “chạy đúng” và “nộp đúng”.
+
+Trạng thái đầu:
+- Bài tập có code mẫu cũ.
+- Đức Công phát hiện ví dụ có lỗi hoặc cách viết thiếu an toàn.
+- An hiểu cả yêu cầu trường và chất lượng sản phẩm.
+- Nhóm chưa thân đủ để tranh mà không giữ ý.
+
+Mục tiêu công khai:
+- Đức Công: sửa code đúng.
+- An: nộp bài đúng mẫu để không mất điểm.
+- Long: chép phần chạy được.
+- Huy: học cách làm.
+- Giảng viên: chấm nhanh theo tiêu chí.
+
+Mục tiêu ngầm:
+- Đức Công muốn chứng minh quy tắc sai phải được sửa, không học thuộc.
+- An sợ mất điểm vì một cuộc tranh nguyên tắc không đem lại lợi ích.
+- Long chỉ muốn qua môn nhưng cũng phục người làm thật.
+- Giảng viên muốn kiểm soát lớp đông bằng mẫu thống nhất.
+
+Cảnh 1 – Phát hiện lỗi:
+- Đức Công chạy thử và chỉ ra trường hợp biên làm code mẫu sai.
+- An công nhận, nhưng bảo báo cáo vẫn phải trình bày theo cấu trúc yêu cầu rồi thêm phần cải tiến.
+- Đức Công hỏi nếu biết sai mà vẫn chép thì học gì.
+- An đáp người chấm cần so được hàng trăm bài; lập tức bị hỏi lại: tiện cho người chấm có phải mục tiêu môn học không?
+
+Cảnh 2 – Thử hai bản:
+- Họ làm một bản đúng mẫu, một bản sửa.
+- Huy test trên máy yếu.
+- Long liên tục hỏi bản nào nộp để “tham khảo tinh thần”.
+- An cấm chép nguyên, bắt Long tự giải thích từng dòng.
+
+Cảnh 3 – Trên lớp:
+- Đức Công hỏi giảng viên lịch sự.
+- Giảng viên nói hãy học đúng mẫu trước khi sáng tạo; không phủ nhận lỗi nhưng không sửa ngay.
+- Cả lớp cười nhẹ vì Công quá nghiêm.
+- An nhìn thấy Công bị cô lập bởi chính sự chính xác.
+
+Cảnh 4 – Sau giờ:
+- Công vẫn nộp bản có chú thích lỗi.
+- An nộp bản đúng mẫu kèm phụ lục.
+- Huy chọn cách An.
+- Long chọn bản ngắn nhất.
+- Không ai biết điểm, nhưng cách lựa chọn đã lộ tính cách.
+
+Chi tiết:
+Giáo trình photo, code mẫu, phòng máy, đĩa/USB, mẫu báo cáo đóng ghim.
+
+Cơ chế:
+Chuẩn hóa giúp chấm số đông nhưng dễ biến phương tiện thành mục tiêu, thưởng người biết trình bày đúng hơn người hiểu vấn đề.
+
+Khoảng sáng:
+Long giải thích một vòng lặp bằng ví dụ “đi mua cơm năm lần”, sai ngay vì vòng lặp vô hạn khiến cả phòng cười.
+
+Câu hỏi:
+Biết cách đi qua một quy trình sai là khôn ngoan hay là góp phần giữ nó sai?
+
+Lựa chọn:
+An vừa tuân mẫu vừa giữ phụ lục đúng kỹ thuật, không đối đầu công khai.
+
+Lợi:
+Giảm rủi ro điểm, vẫn lưu quan điểm kỹ thuật.
+
+Nợ:
+Đức Công bắt đầu nghi An thường đặt kết quả trước nguyên tắc.
+
+Biến đổi:
+An–Công hình thành sự tôn trọng có ma sát; Long thấy Công khó tính nhưng đáng tin.
+
+Tỷ trọng:
+A35–B20–C45.
+
+AI không được bịa:
+- Không để sinh viên năm nhất viết hệ thống phức tạp.
+- Không cho giảng viên ngu hoàn toàn.
+- Không có màn An sửa bài khiến cả lớp thán phục.
+- Không kết quả điểm ngay.
+
+Móc cuối:
+Tối đó Long khoe với cả phòng giá bạc và Huyền Tinh trong Kiếm Thế tăng nhanh hơn tiền ăn của hắn.
+
+Dữ liệu liên tục:
+Hai cách nộp bài, lỗi code mẫu, quan điểm An–Công, Long theo dõi thị trường Kiếm Thế.
+
+------------------------------------------------------------
+CHƯƠNG 65 – MIẾNG THỊT CUỐI CÙNG
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối tuần đầu tháng, bữa cơm cả tầng ký túc xá.
+
+Vị trí:
+Khóa cụm đời thường, làm độc giả yêu nhóm trước khi xung đột quyền lợi lớn xuất hiện.
+
+Chức năng duy nhất:
+Cho thấy Huy thiếu tiền qua một bữa cơm, nhưng không biến cậu thành đối tượng thương hại.
+
+Trạng thái đầu:
+- Huy đã có ít tiền sửa máy nhưng gửi/giữ cho việc cần.
+- Cả tầng rủ ăn quán cơm bụi.
+- Mỗi người có mức chi tiêu khác.
+- Long vừa lời một món đồ game nhỏ nên muốn gọi thêm.
+
+Mục tiêu công khai:
+- Cả nhóm: ăn no trong ngân sách.
+- Long: gọi món thịt.
+- Đức Công: chia tiền chính xác.
+- Huy: không để ai trả hộ.
+- An: giữ không khí không biến thành “giúp Huy”.
+
+Mục tiêu ngầm:
+- Huy chỉ định ăn cơm rau nhưng không muốn tách bàn.
+- Long nhận ra muộn, vụng về muốn nhường.
+- Đức Công biết nhưng không nói.
+- An muốn nhóm tự nhiên chăm nhau mà không ai bị hạ thấp.
+
+Cảnh 1 – Gọi món:
+- Long gọi quá tay, Đức Công hỏi ai trả phần vượt.
+- Long nói mới bán được vật phẩm, mời.
+- Huy định không đi hoặc chỉ gọi suất riêng.
+- An bảo đã là tiền Long khoe thì phải cho cả phòng kiểm chứng xem có ăn được thật không, biến lời mời thành màn trêu Long chứ không cứu Huy.
+
+Cảnh 2 – Bữa ăn:
+- Một miếng thịt cuối được chuyền: Long bảo béo, Đức Công nói đã tính đủ đạm, An nói không thích phần này, Huy bảo no.
+- Mọi người đều nói dối có chủ đích.
+- Bà chủ quán nhìn, đặt thêm bát canh miễn phí vì tưởng bốn đứa chê thịt.
+
+Cảnh 3 – Huy phản công:
+- Huy gắp miếng thịt chia đôi, bỏ vào bát Long và An, nói hai thằng nói dối kém.
+- Sau đó lén thanh toán phần cơm của mình trước.
+- Đức Công phát hiện số tiền bàn thiếu đúng suất Huy, không làm ầm.
+
+Cảnh 4 – Trên đường về:
+- Long kéo cả nhóm qua quán net xem thị trường Kiếm Thế.
+- Huy hỏi vật phẩm số sao bán được tiền thật.
+- An không giảng; để Long thao thao, Công hỏi số liệu, Huy hỏi máy chịu tải.
+- Bốn kỹ năng bắt đầu tự tìm thấy nhau trong một chuyện rất nhỏ.
+
+Chi tiết:
+Quán cơm bụi, ghế nhựa, suất cơm sinh viên, bát canh, tiền lẻ, quán net gần trường.
+
+Cơ chế:
+Người nghèo thường phải diễn no, diễn không thích và thanh toán trước để bảo vệ vị trí ngang hàng trong nhóm.
+
+Khoảng sáng:
+Màn chuyền miếng thịt và việc Huy chia đôi phá ý định nhường vụng về.
+
+Câu hỏi:
+Tình bạn tốt có cần gọi tên sự thiếu thốn, hay đôi khi cùng giả vờ mới là cách giữ thể diện?
+
+Lựa chọn:
+An không trả hộ công khai; tạo tình huống để Long mời cả nhóm có lý do.
+
+Lợi:
+Nhóm gần nhau hơn, Huy không bị đặt vào vai người nhận.
+
+Nợ:
+Cả nhóm bắt đầu quen che khó khăn bằng trò đùa, về sau có thể không nhận ra lúc một người thật sự cần giúp.
+
+Biến đổi:
+Bốn người lần đầu hoạt động như một nhóm tự nhiên; Long mở cửa thị trường Kiếm Thế cho ba người còn lại.
+
+Tỷ trọng:
+A75–B15–C10.
+
+AI không được bịa:
+- Không làm Huy đói lả hoặc khóc.
+- Không để An bí mật trả toàn bộ.
+- Không biến bữa cơm thành bài học đạo đức nói thẳng.
+- Không cho thị trường game tạo tiền lớn ngay.
+
+Móc cuối:
+Trong quán net, Long chỉ vào một tài khoản chạy đi chạy lại cùng một tuyến và nói: “Mấy thằng cày thuê đêm nào cũng làm đúng từng ấy việc, không phát điên mới lạ.”
+
+Dữ liệu liên tục:
+Nhóm đã có bữa ăn chung, Huy vẫn giữ tự trọng, Long là cửa ngõ game, An bắt đầu quan sát thao tác lặp nhưng chưa viết auto.
+
+============================================================
+CỤM 2 – ĐIỂM SỐ VÀ NGƯỜI CHẤM | CHƯƠNG 66–70
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 66 – BẢN BÁO CÁO ĐÚNG MẪU
+------------------------------------------------------------
+
+Mốc thời gian:
+Tuần trả bài thực hành đầu tiên.
+
+Vị trí trong arc:
+Biến mâu thuẫn code đúng–báo cáo đúng thành kết quả cụ thể.
+
+Chức năng duy nhất:
+Cho An bị trừ điểm dù chương trình chạy tốt và buộc hắn thừa nhận người chấm cũng có nhu cầu hợp lý.
+
+Trạng thái đầu:
+- An nộp code chạy đúng kèm phụ lục.
+- Công nộp bản phản biện rõ.
+- Huy theo mẫu của An.
+- Long nộp tối giản.
+
+Mục tiêu công khai:
+- Sinh viên: nhận điểm và hiểu tiêu chí.
+- Giảng viên: chấm nhanh, giữ chuẩn.
+- An: hỏi lý do điểm.
+- Công: buộc lỗi mẫu được ghi nhận.
+
+Mục tiêu ngầm:
+- An khó chịu vì sản phẩm chạy tốt nhưng không được thưởng tương xứng.
+- Giảng viên sợ nếu cho ngoại lệ, cả lớp sẽ nộp mỗi người một kiểu.
+- Công muốn thắng nguyên tắc hơn điểm.
+- Long chỉ muốn biết ai cho chép lần sau.
+
+Cảnh 1 – Trả điểm:
+- Bản An bị trừ vì sai bố cục một mục, phụ lục không tính.
+- Bản Công bị trừ nhiều hơn vì thay cấu trúc mẫu.
+- Một bản chạy lỗi nhưng trình bày đủ vẫn điểm khá.
+- Không để giảng viên cười nhạo; ông giải thích tiêu chí đã thông báo trước.
+
+Cảnh 2 – Hỏi sau giờ:
+- An hỏi nếu mục tiêu là lập trình, sao phần chạy đúng không chiếm nhiều hơn.
+- Giảng viên trả lời môn còn dạy báo cáo và khả năng người khác đọc.
+- An thấy lý có phần đúng.
+- Công hỏi tại sao mẫu có lỗi không được sửa, giảng viên hẹn “khóa sau cập nhật”.
+
+Cảnh 3 – So sánh:
+- Công nói một lỗi biết rõ mà để khóa sau vẫn là lỗi.
+- An nói phải chọn trận đáng đánh.
+- Công hỏi ai quyết trận nào đáng; An không trả lời thẳng.
+- Huy im, sau đó giữ cả hai bản làm tài liệu.
+
+Cảnh 4 – Phòng ký túc:
+- Long lấy điểm thấp nhất nhưng vui vì qua.
+- Cả phòng thử chấm lại theo hai thang: chạy đúng và đúng mẫu.
+- Kết quả thay đổi thứ tự hoàn toàn.
+- An ghi: sản phẩm thật cần kết quả, trường cần khả năng so sánh; hai thứ không giống nhau.
+
+Chi tiết:
+Bài in, bút đỏ, bảng tiêu chí, phòng thực hành, ghim giấy.
+
+Cơ chế xã hội:
+Người đặt tiêu chí có quyền quyết định loại năng lực nào được nhìn thấy. Chuẩn hóa có lợi thật nhưng cũng che phần không vừa khuôn.
+
+Khoảng sáng:
+Long đề nghị thang điểm “code chạy là mười, không chạy thì cúng máy”, bị Công bắt giải thích “chạy với dữ liệu nào”.
+
+Câu hỏi:
+Tuân tiêu chí đã biết có đủ để một kết quả được gọi là công bằng không?
+
+Lựa chọn:
+An không khiếu nại điểm cá nhân, nhưng lưu cả tiêu chí và kết quả chạy.
+
+Lợi trước mắt:
+Không đối đầu giảng viên, hiểu cách qua môn.
+
+Nợ về sau:
+Hắn học cách tối ưu theo người chấm, một năng lực sau này chuyển thành tối ưu theo người có quyền.
+
+Biến đổi quan hệ:
+Công coi An thực dụng; An tôn trọng Công nhưng thấy cậu khó sống trong hệ thống.
+
+Tỷ trọng:
+A35–B20–C45.
+
+AI không được bịa:
+- Không đổi điểm cho An.
+- Không để giảng viên nhận sai ngay.
+- Không cho An diễn thuyết trước lớp.
+
+Móc cuối:
+Danh sách nhóm thực hành mới được dán, tên một sinh viên chuyển thẳng vào nhóm có máy tốt dù nộp muộn.
+
+Dữ liệu liên tục:
+Điểm từng người, tiêu chí, lỗi mẫu chưa sửa, quan điểm An–Công.
+
+------------------------------------------------------------
+CHƯƠNG 67 – CHIẾC MÁY TỐT NHẤT PHÒNG LAB
+------------------------------------------------------------
+
+Mốc thời gian:
+Buổi thực hành tiếp theo.
+
+Vị trí:
+Mở mặt tối phân bổ tài nguyên trong trường.
+
+Chức năng duy nhất:
+Cho Huy bị đẩy sang máy lỗi trong khi một sinh viên có quan hệ được đổi nhóm và dùng máy tốt.
+
+Trạng thái đầu:
+- Phòng lab có vài máy ổn, nhiều máy chậm.
+- Nhóm được phân cố định.
+- Sinh viên tên Hoàng Đức Tâm có người nhà quen khoa.
+- Huy cần máy vì không có máy riêng.
+
+Mục tiêu công khai:
+- Huy: làm đủ bài.
+- Tâm: chuyển vào nhóm bạn và dùng máy tốt.
+- Cán bộ phòng: giữ yên.
+- An: giúp Huy hoàn thành mà không làm hộ.
+
+Mục tiêu ngầm:
+- Tâm coi việc đổi nhóm là chuyện nhỏ.
+- Cán bộ muốn chiều lời nhờ, tránh phiền.
+- Huy sợ phản ứng sẽ mất luôn quyền vào lab.
+- An muốn chứng minh phân bổ có thể kiểm tra bằng dữ liệu.
+
+Cảnh 1 – Đổi chỗ:
+- Tâm đến muộn nhưng có tên viết thêm.
+- Huy được yêu cầu “linh động” sang máy treo.
+- Lý do: Tâm cần phần mềm đặc biệt, dù thực tế máy nào cũng có.
+- Huy nói “được”, tay giữ chặt USB.
+
+Cảnh 2 – Máy lỗi:
+- Máy khởi động lâu, cổng USB chập, mất file tạm.
+- Huy tự sửa phần nhẹ nhưng không có quyền mở thùng.
+- An ghi thời gian máy treo và lỗi.
+- Long bảo chiếm lại máy; Công hỏi căn cứ phân nhóm.
+
+Cảnh 3 – Xin hỗ trợ:
+- An không tố quan hệ, chỉ đưa bảng lỗi và đề nghị đổi máy vì không đủ thời lượng thực hành.
+- Cán bộ cho thêm giờ cuối buổi thay vì trả máy.
+- Đây là giải pháp có lợi nhưng buộc Huy hy sinh thời gian ăn/trưa.
+
+Cảnh 4 – Sau buổi:
+- Tâm cảm ơn xã giao vì nghĩ Huy tự nguyện.
+- Huy không đáp cay, chỉ hỏi Tâm lần sau có thật sự cần phần mềm kia không.
+- Tâm lúng túng, nói do thầy sắp.
+- Không biến hai sinh viên thành kẻ thù trực tiếp.
+
+Chi tiết:
+Máy CRT, USB chập, bảng phân nhóm, giấy ghi lỗi, phòng lab nóng.
+
+Cơ chế:
+Ưu tiên quan hệ thường được chuyển thành “linh động”, còn chi phí thời gian rơi vào người ít khả năng từ chối.
+
+Khoảng sáng:
+Long mang bánh mì vào bị đuổi, giấu trong áo rồi làm cả phòng nghe mùi pate.
+
+Câu hỏi:
+Một giải pháp bù giờ có công bằng nếu chỉ người bị lấy tài nguyên phải trả thêm thời gian?
+
+Lựa chọn:
+An chấp nhận giờ bù để Huy hoàn thành, đồng thời lưu lỗi và danh sách.
+
+Lợi:
+Huy nộp được bài.
+
+Nợ:
+Sự phân bổ sai không đổi; Huy quen gánh chi phí để giữ cơ hội.
+
+Biến đổi:
+Huy tin An biết giúp mà không nói thay; Công bắt đầu để ý cách giấy tờ bị sửa tay.
+
+Tỷ trọng:
+A30–B15–C55.
+
+AI không được bịa:
+- Không để Tâm khoe cha chú.
+- Không cho An chiếm máy bằng bạo lực.
+- Không khiến Huy thất bại môn.
+
+Móc cuối:
+Câu lạc bộ công nghệ mở tuyển thành viên, quảng cáo “cơ hội bình đẳng cho mọi sinh viên đam mê”.
+
+Dữ liệu liên tục:
+Tên Tâm, bảng phân nhóm sửa tay, Huy đã dùng giờ bù, máy lỗi.
+
+------------------------------------------------------------
+CHƯƠNG 68 – CHỨC VỤ ĐÃ CÓ CHỦ
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngày tuyển câu lạc bộ công nghệ.
+
+Vị trí:
+Đưa nhóm vào một cơ chế tuyển chọn có vẻ mở nhưng ghế lãnh đạo đã chia.
+
+Chức năng duy nhất:
+Cho thấy tuyển người và chia chức là hai quá trình khác nhau.
+
+Trạng thái đầu:
+- Huy cần cơ hội dùng thiết bị và hồ sơ hoạt động.
+- Long muốn tham gia truyền thông/sự kiện.
+- Công không thích phong trào.
+- An quan sát.
+
+Mục tiêu công khai:
+- CLB: tuyển thành viên mới.
+- Huy: vào ban kỹ thuật.
+- Long: vào ban truyền thông.
+- An: giúp Huy chuẩn bị bài test.
+- Ban cũ: lấp vị trí lao động, giữ chức vụ cho người quen.
+
+Mục tiêu ngầm:
+- Huy cần nơi dùng máy hơn danh hiệu.
+- Ban chủ nhiệm cần người làm thật nhưng không muốn người mới chạm quyền.
+- Long muốn danh xưng để dễ quen người.
+- An muốn kiểm tra xem bài test có thật sự quyết định.
+
+Cảnh 1 – Buổi giới thiệu:
+- Chủ nhiệm nói cơ hội thăng tiến theo năng lực.
+- Ghế phó ban đã được gọi tên trong lời giới thiệu “hỗ trợ tạm”.
+- Một số ứng viên được chào riêng.
+- Công chỉ ra mâu thuẫn, Long bảo biết rồi vẫn vào để lấy mạng lưới.
+
+Cảnh 2 – Bài test:
+- Huy phải sửa máy, cấu hình mạng, trả lời tình huống.
+- An chỉ giúp luyện trước, không làm hộ.
+- Huy làm tốt phần kỹ thuật nhưng nói kém phần “động lực cống hiến”.
+- Một ứng viên trả lời bóng bẩy, kỹ thuật yếu hơn.
+
+Cảnh 3 – Kết quả:
+- Huy được nhận thành viên kỹ thuật.
+- Long vào cộng tác truyền thông, không có chức.
+- Người quen được phó ban dù không thi cùng.
+- Công không nộp, nhưng đến xem bảng và nói “tuyển lao động, không tuyển người chia việc”.
+
+Cảnh 4 – Phản ứng:
+- Huy vẫn vui vì có quyền vào phòng thiết bị.
+- An không phá niềm vui bằng phân tích dài.
+- Long bảo có cửa là được, chức sau tính.
+- Cả ba khác Công: họ chấp nhận vào một sân không công bằng vì vẫn có lợi.
+
+Chi tiết:
+Bàn đăng ký, phiếu phỏng vấn, thẻ CLB, phòng thiết bị khóa, bảng kết quả.
+
+Cơ chế:
+Tổ chức có thể tuyển thành viên công khai nhưng phân quyền kín. Người có năng lực được dùng làm nền cho tính chính danh của người có quan hệ.
+
+Khoảng sáng:
+Long chuẩn bị bài giới thiệu ba phút nhưng nói hết năm phút, cuối cùng bị hỏi “em có biết dừng không”.
+
+Câu hỏi:
+Bước vào một tổ chức biết trước không công bằng là thực dụng hay đồng lõa?
+
+Lựa chọn:
+An khuyên Huy nhận suất nếu mục tiêu là thiết bị và kinh nghiệm, nhưng giữ bằng chứng công việc.
+
+Lợi:
+Huy có quyền vào CLB và phòng máy.
+
+Nợ:
+Huy dễ bị giao việc ngoài phạm vi dưới chữ “cống hiến”.
+
+Biến đổi:
+Nhóm bắt đầu tranh luận không chỉ đúng–sai mà mục tiêu mỗi người cần.
+
+Tỷ trọng:
+A30–B20–C50.
+
+AI không được bịa:
+- Không để Huy thành trưởng nhóm.
+- Không cho CLB công khai nhận ghế đã chia.
+- Không để An bóc phốt ngay.
+
+Móc cuối:
+Việc đầu tiên Huy nhận không phải dự án kỹ thuật mà là khuân máy và cài lại Windows cho một phòng riêng.
+
+Dữ liệu liên tục:
+Huy là thành viên kỹ thuật, Long cộng tác truyền thông, người giữ chức đã có quan hệ, mục tiêu thiết bị.
+
+------------------------------------------------------------
+CHƯƠNG 69 – RÈN THÁI ĐỘ
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối tuần sau tuyển CLB.
+
+Vị trí:
+Phó giáo sư Trịnh Văn Lâm xuất hiện lần đầu.
+
+Chức năng duy nhất:
+Cho thầy Trịnh dùng ngôn ngữ “rèn thái độ” để biến việc cá nhân thành lao động sinh viên.
+
+Trạng thái đầu:
+- Huy được gọi đi cài máy.
+- Một số máy thuộc dự án/đơn vị quen của thầy Trịnh, không phải hoạt động CLB rõ ràng.
+- Huy cần giữ suất.
+- An và Long đi giúp một đoạn.
+
+Mục tiêu công khai:
+- Thầy Trịnh: hoàn thành việc chuẩn bị máy.
+- Huy: làm tốt để được giao kỹ thuật thật.
+- An: xác định đây là hoạt động học tập hay việc ngoài.
+- Long: xong nhanh để đi chơi.
+
+Mục tiêu ngầm:
+- Thầy Trịnh thật sự tin sinh viên trẻ cần phục vụ và biết ơn cơ hội.
+- Ban CLB muốn lấy lòng thầy.
+- Huy không muốn bị gắn mác tính toán.
+- An khó chịu vì nhận ra mô hình kiếp trước.
+
+Cảnh 1 – Phân việc:
+- Thầy Trịnh nói chuyện nhẹ nhàng, nhớ tên vài sinh viên.
+- Giao khuân máy, cài hệ điều hành, nhập danh sách.
+- Hứa người làm tốt sẽ được tham gia dự án sau.
+- Không nói tiền, giờ kết thúc hay quyền dùng kết quả.
+
+Cảnh 2 – Làm việc:
+- Máy nặng, cầu thang, bụi.
+- Huy làm kỹ nhất.
+- Long hỏi đùa có cơm không, bị đàn anh bảo sinh viên phải nhiệt tình.
+- An hỏi danh sách phần mềm và người nghiệm thu, khiến không khí chững.
+
+Cảnh 3 – Thầy nói riêng:
+- Trịnh bảo An mới năm nhất đừng tính toán quá sớm.
+- Kể mình ngày xưa cũng làm từ việc nhỏ.
+- Lập luận không hoàn toàn giả: nhiều người thật sự trưởng thành từ việc phục vụ.
+- Nhưng ông không nói dự án này mang lợi ích cho ai.
+
+Cảnh 4 – Kết:
+- Huy được khen “thái độ tốt”, được giữ chìa khóa phụ.
+- An thấy Huy vui nên không tiếp tục.
+- Công nghe kể, hỏi: thái độ tốt được ghi thành kỹ năng gì, ai ký.
+- Không ai trả lời.
+
+Chi tiết:
+Thùng máy, đĩa cài Windows, chìa khóa phòng, danh sách tài sản, cầu thang.
+
+Cơ chế:
+Lời hứa cơ hội tương lai cho phép người có quyền trì hoãn trả công hiện tại vô thời hạn.
+
+Khoảng sáng:
+Long dán nhầm nhãn hai máy, Huy bắt sửa hết; cả nhóm ăn mì muộn.
+
+Câu hỏi:
+Mọi người đều từng làm việc nhỏ để học, nhưng khi nào việc học biến thành lao động không công?
+
+Lựa chọn:
+An chưa đối đầu, chỉ nhắc Huy lưu danh sách việc, giờ và người giao.
+
+Lợi:
+Huy có chìa khóa và được chú ý.
+
+Nợ:
+Thầy Trịnh ghi nhận An là sinh viên hay hỏi điều kiện; Huy bị kéo sâu hơn.
+
+Biến đổi:
+An–Huy có khác biệt đầu tiên: An thấy bóc lột, Huy thấy cơ hội.
+
+Tỷ trọng:
+A35–B15–C50.
+
+AI không được bịa:
+- Không để thầy Trịnh nhận tiền trước mặt.
+- Không cho Huy lập tức bị lừa lớn.
+- Không khiến An làm ầm.
+
+Móc cuối:
+Đêm đó Huy mang về một ổ cứng hỏng từ CLB, nói thầy cho phép tận dụng để học.
+
+Dữ liệu liên tục:
+Thầy Trịnh nhớ mặt An/Huy, Huy có chìa khóa phụ, sổ giờ việc bắt đầu.
+
+------------------------------------------------------------
+CHƯƠNG 70 – CƠ HỘI CÓ GIÁ BAO NHIÊU
+------------------------------------------------------------
+
+Mốc thời gian:
+Đầu tuần kế tiếp.
+
+Vị trí:
+Khóa cụm bằng việc nhóm đánh giá cơ hội của Huy bằng chi phí thật.
+
+Chức năng duy nhất:
+Buộc cả phòng tính thời gian, thiết bị và lợi ích của CLB, không kết luận thay Huy.
+
+Trạng thái đầu:
+- Huy dành nhiều giờ cho CLB.
+- Chưa được làm dự án thật.
+- Có ổ cứng hỏng để học.
+- Bài trên lớp bắt đầu dồn.
+
+Mục tiêu công khai:
+- Huy: sửa ổ/khôi phục dữ liệu thử.
+- Công: tính số giờ và lợi ích.
+- Long: bảo cứ quan hệ trước.
+- An: giúp Huy tự quyết.
+- Cả phòng: kịp bài.
+
+Mục tiêu ngầm:
+- Huy sợ nếu rời thì mọi giờ đã bỏ thành vô ích.
+- Công ghét chi phí chìm nhưng cũng sợ giọng mình vô cảm.
+- Long tin quan hệ sẽ sinh lợi về sau.
+- An muốn kéo Huy ra nhưng không muốn quyết thay.
+
+Cảnh 1 – Sửa ổ:
+- Huy tháo kiểm tra, nhận ra ổ không đáng cứu hoặc dữ liệu không quan trọng.
+- “Đồ được cho” thực ra là rác điện tử, nhưng vẫn có giá học tập nhỏ.
+- Cậu cố tìm giá trị để biện minh giờ đã bỏ.
+
+Cảnh 2 – Bảng tính:
+- Công ghi số giờ, tiền ăn muộn, bài bị chậm, quyền dùng phòng, kiến thức thu được.
+- Long chê tình bạn mà tính như công ty.
+- Công đáp chính vì không tính nên người ta dễ lấy.
+- An không cho bảng quyết định thay Huy.
+
+Cảnh 3 – Huy nói:
+- Huy thừa nhận biết mình bị dùng việc vặt.
+- Nhưng ở nhà không có máy, ở CLB được chạm thiết bị và quen đàn anh.
+- Cậu chọn ở lại thêm một tháng, với mục tiêu cụ thể: phải được vào dự án thật hoặc rời.
+- Đây là lựa chọn có ý thức, không phải An cứu.
+
+Cảnh 4 – Cả phòng lập mốc:
+- Ghi ngày kiểm tra lại.
+- An đề nghị Huy giữ bản sao mọi script/cấu hình mình viết.
+- Long hứa hỏi thông tin dự án qua người quen.
+- Công giữ sổ giờ.
+- Nhóm lần đầu phối hợp quanh mục tiêu của một người.
+
+Chi tiết:
+Ổ cứng hỏng, bảng giờ, lịch giấy, bài tập, hộp mì.
+
+Cơ chế:
+Chi phí chìm giữ người ở lại những cơ hội không trả công. Đặt mốc và tiêu chí biến hy vọng mơ hồ thành quyết định có thể rút.
+
+Khoảng sáng:
+Long đặt tên kế hoạch “giải cứu binh nhì Huy”, Huy ném chiếc ổ hỏng vào chân cậu.
+
+Câu hỏi:
+Một cơ hội không trả tiền có thể đáng giá, nhưng ai có quyền xác định khi nào nó đã quá đắt?
+
+Lựa chọn:
+An tôn trọng Huy ở lại có thời hạn, hỗ trợ bằng cách lưu bằng chứng và tiêu chí.
+
+Lợi:
+Huy giữ cơ hội mà không hoàn toàn bị cuốn.
+
+Nợ:
+An ngày càng quen đặt KPI cho quan hệ và lựa chọn cá nhân.
+
+Biến đổi:
+Bốn người bắt đầu bảo vệ nhau theo cách riêng, chưa có người lãnh đạo cố định.
+
+Tỷ trọng:
+A40–B20–C40.
+
+AI không được bịa:
+- Không để Huy bỏ CLB ngay.
+- Không cho bảng tính có con số quá chính xác nếu chưa khóa.
+- Không biến Công thành robot.
+
+Móc cuối:
+Một nhóm convert đăng lời kêu gọi người biết lập trình giúp xử lý hàng trăm chương raw đang phải làm tay.
+
+Dữ liệu liên tục:
+Mốc một tháng của Huy, sổ giờ CLB, ổ hỏng, nhóm bắt đầu phối hợp.
+
+SỔ TRẠNG THÁI SAU CỤM 2:
+- An bị trừ điểm vì sai mẫu dù code chạy.
+- Huy bị chuyển sang máy lỗi, vào CLB với vai trò thành viên kỹ thuật nhưng chủ yếu làm việc vặt.
+- Thầy Trịnh đã xuất hiện, tử tế bề mặt và tin vào mô hình “cơ hội đổi cống hiến”.
+- Huy tự chọn ở lại CLB một tháng có điều kiện.
+- Công trở thành người ghi giờ và định nghĩa.
+- Long nhìn quan hệ như tài sản tiếp cận.
+- Nhóm convert mở nhu cầu cho sản phẩm chung đầu tiên.
+
+============================================================
+CỤM 3 – CÔNG CỤ DỊCH TRUYỆN | CHƯƠNG 71–75
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 71 – HAI TRĂM FILE TXT
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối tháng 9 năm 2009.
+
+Vị trí trong arc:
+Mở nhu cầu thật dẫn đến sản phẩm đầu tiên cả phòng cùng làm.
+
+Chức năng duy nhất:
+Cho An quan sát toàn bộ quy trình convert thủ công và xác định vấn đề cần giải, chưa vội viết phần mềm.
+
+Trạng thái đầu:
+- Một nhóm convert truyện Trung đang xử lý hàng trăm chương raw.
+- Công việc gồm tải file, chuyển mã, tách chương, thay Names, chạy VietPhrase, so bản.
+- Mỗi người dùng một cách đặt tên file.
+- An đã có uy tín nhỏ nhờ Tiếu Hồng Trần nhưng không muốn lộ thân phận trong phòng.
+
+Mục tiêu công khai:
+- Nhóm convert: tìm người biết lập trình hỗ trợ.
+- An: hiểu quy trình.
+- Long: kéo An vào vì quen người trong diễn đàn.
+- Công: hỏi đầu vào, đầu ra và lỗi.
+- Huy: xem máy yếu có chạy nổi không.
+
+Mục tiêu ngầm:
+- Nhóm convert muốn công cụ nhưng chưa xác định rõ yêu cầu.
+- An muốn một sản phẩm có người dùng thật, không lặp sai lầm website.
+- Long muốn có tiếng trong cộng đồng.
+- Công muốn tránh viết thứ chỉ dùng cho một nhóm.
+- Huy muốn được góp phần kỹ thuật, không chỉ sửa máy.
+
+Cảnh 1 – Xem người dùng làm:
+- Một thành viên mở hàng chục file TXT, copy từng đoạn.
+- Encoding lỗi thành ký tự rác.
+- Names cùng một nhân vật có nhiều cách.
+- Khi sửa một từ phải sửa lặp ở nhiều nơi.
+- An không ngắt lời bằng giải pháp, ghi từng bước và thời gian.
+
+Cảnh 2 – Hỏi nhu cầu:
+- Người dùng nói “làm nút bấm dịch tự động là được”.
+- An hỏi dịch đến mức nào, ai chịu trách nhiệm Names, cần giữ bản raw không.
+- Mỗi người trả lời khác.
+- Công bắt họ đưa ba ví dụ lỗi thật.
+- Long sốt ruột vì thấy ai cũng nói dài.
+
+Cảnh 3 – Mâu thuẫn chất lượng:
+- Một người chỉ cần ra chương nhanh.
+- Một người muốn so Hán Việt, VietPhrase và bản sửa.
+- Một người dùng máy rất yếu.
+- An nhận ra không thể có một nút giải quyết tất cả.
+- Hắn đề xuất bản đầu chỉ quản lý dự án, mã hóa, tách chương, so sánh và Names.
+
+Cảnh 4 – Đưa về phòng:
+- Bốn người trải giấy trên giường/bàn.
+- Long vẽ giao diện như game, bị Công gạch.
+- Huy nhắc giới hạn RAM.
+- An chia công việc thử: hắn dựng lõi, Công test dữ liệu, Huy đo máy yếu, Long tìm người dùng.
+- Chưa nói chuyện tiền.
+
+Chi tiết:
+File TXT, bảng mã Unicode/TCVN/GB, VietPhrase, Names, USB, máy cấu hình yếu, giấy phác.
+
+Cơ chế kỹ thuật/xã hội:
+Người dùng thường yêu cầu giải pháp bằng tên của kết quả họ muốn, không bằng quy trình thật. Người viết phần mềm phải dịch mong muốn mơ hồ thành phạm vi có thể kiểm tra.
+
+Khoảng sáng:
+Long vẽ nút “Dịch thần tốc” thật to, Công hỏi thuật toán phía sau là gì; Long đáp “bấm vào thì chạy”.
+
+Câu hỏi:
+Giải phóng lao động thủ công có thật sự giúp người làm nội dung, hay chỉ khiến họ bị đòi ra chương nhanh hơn?
+
+Lựa chọn:
+Không hứa dịch tự động hoàn hảo; khóa bản đầu ở những việc lặp có thể kiểm chứng.
+
+Lợi trước mắt:
+Có phạm vi rõ và nhóm thử thật.
+
+Nợ về sau:
+An bắt đầu biến một cộng đồng thành nguồn yêu cầu sản phẩm, gieo thói nhìn người dùng qua dữ liệu.
+
+Biến đổi quan hệ:
+Bốn người lần đầu nhận vai trong một dự án chung, dù chưa gọi là nhóm.
+
+Tỷ trọng:
+A40–B15–C45.
+
+AI không được bịa:
+- Không cho công cụ dùng AI hiện đại.
+- Không dịch văn chương hoàn chỉnh chỉ bằng một nút.
+- Không để An hiểu hết nhu cầu trong vài phút.
+- Không lộ bút danh với bạn cùng phòng.
+
+Móc cuối:
+An mở một thư mục mới, đặt tên tạm “VD Convert”, Long lập tức hỏi chữ VD có phải “Vô Danh” không.
+
+Dữ liệu liên tục:
+Phạm vi bản đầu, vai tạm từng người, nhóm người dùng thử, tên dự án chưa chốt.
+
+------------------------------------------------------------
+CHƯƠNG 72 – PHẦN MỀM CHẠY TRÊN MÁY YẾU
+------------------------------------------------------------
+
+Mốc thời gian:
+Một tuần phát triển đầu tiên.
+
+Vị trí:
+Cho quá trình làm sản phẩm có lỗi, thử nghiệm và giới hạn thật.
+
+Chức năng duy nhất:
+Hoàn thành phiên bản nguyên mẫu chạy được trên máy Huy mượn và máy cũ của quán net.
+
+Trạng thái đầu:
+- Lõi mới có chuyển mã và tách file.
+- Giao diện sơ sài.
+- Máy An mạnh nhất phòng nhưng vẫn cũ.
+- Huy dùng các máy yếu để test.
+- Bài học trên lớp vẫn phải làm.
+
+Mục tiêu công khai:
+- An: dựng lõi ổn định.
+- Công: tìm lỗi dữ liệu.
+- Huy: giảm bộ nhớ và thời gian chạy.
+- Long: lấy phản hồi sớm.
+- Người dùng thử: có thứ dùng ngay.
+
+Mục tiêu ngầm:
+- An muốn tự làm phần khó để giữ kiểm soát.
+- Công muốn mọi lỗi tái hiện được.
+- Huy muốn chứng minh tối ưu phần cứng có giá trị ngang code.
+- Long muốn tung sớm để lấy tiếng.
+
+Cảnh 1 – Lỗi mã:
+- File một nhóm mở được, nhóm khác lỗi.
+- Tên chương có ký tự đặc biệt làm ghi đè.
+- Công tạo bộ dữ liệu xấu cố tình.
+- An cáu vì Công cứ đưa “trường hợp không ai gặp”; sau đó chính nhóm thử gửi đúng lỗi ấy.
+
+Cảnh 2 – Máy yếu:
+- Chạy trên máy An ổn, sang máy cũ treo.
+- Huy theo dõi bộ nhớ, phát hiện chương trình giữ toàn bộ file trong RAM.
+- An sửa theo luồng/từng phần.
+- Không mô tả code quá sâu, tập trung việc đo trước–sau.
+
+Cảnh 3 – Giao diện:
+- Long mời người dùng thử, họ không biết mở dự án.
+- An nghĩ chức năng rõ, nhưng người dùng bấm sai.
+- Tuệ Anh từ xa/Yahoo có thể góp một icon đơn giản nếu hợp liên tục, nhưng không cần kéo cô vào mọi việc.
+- Nhóm thêm hướng dẫn ngắn, không làm wizard hiện đại.
+
+Cảnh 4 – Bản nguyên mẫu:
+- Tách 200 chương mà không làm treo máy.
+- Kết quả vẫn cần kiểm tra tay.
+- Bốn người nhìn thanh tiến trình chạy, vui như một chiến thắng nhỏ.
+- Long muốn đăng ngay; Công yêu cầu đánh dấu “bản thử nghiệm”.
+
+Chi tiết:
+Thanh tiến trình, Task Manager, file lỗi, máy quạt kêu, sổ test, USB.
+
+Cơ chế kỹ thuật:
+Phần mềm không chỉ là thuật toán; khả năng chạy trên thiết bị người dùng thật quyết định ai được hưởng lợi.
+
+Khoảng sáng:
+Long liên tục bấm nút khi phần mềm đang chạy, tạo lỗi rồi tuyên bố đã “test áp lực”.
+
+Câu hỏi:
+Làm sản phẩm cho máy yếu là phục vụ người ít tiền hay chỉ mở rộng thị trường tương lai?
+
+Lựa chọn:
+Ưu tiên ổn định và máy yếu hơn giao diện đẹp.
+
+Lợi:
+Có bản nguyên mẫu dùng được.
+
+Nợ:
+An tự ôm lõi, làm vai trò kỹ thuật tập trung vào một người.
+
+Biến đổi:
+Huy được công nhận là người tối ưu, Công thành người test, Long thành đầu nối cộng đồng.
+
+Tỷ trọng:
+A45–B15–C40.
+
+AI không được bịa:
+- Không cho phần mềm hoàn chỉnh.
+- Không để test máy yếu là một lần.
+- Không dùng cloud hoặc cập nhật tự động phức tạp.
+
+Móc cuối:
+Người dùng thử đầu tiên nhắn: “Chạy được rồi, nhưng mất hết Names cũ của tôi.”
+
+Dữ liệu liên tục:
+Phiên bản nguyên mẫu, lỗi Names, bộ dữ liệu test, vai nhóm.
+
+------------------------------------------------------------
+CHƯƠNG 73 – NAMES KHÔNG THUỘC VỀ MỘT NGƯỜI
+------------------------------------------------------------
+
+Mốc thời gian:
+Hai ngày sửa lỗi sau bản thử.
+
+Vị trí:
+Mở tranh cãi dữ liệu cộng đồng và quyền sở hữu công sức tích lũy.
+
+Chức năng duy nhất:
+Xây chức năng quản lý Names và buộc nhóm quyết định dữ liệu người dùng thuộc về ai.
+
+Trạng thái đầu:
+- Names cũ có nhiều năm công sức.
+- Mỗi nhóm giữ bộ riêng.
+- Người dùng sợ công cụ lấy dữ liệu.
+- An muốn định dạng chung để dễ dùng.
+
+Mục tiêu công khai:
+- Nhóm: nhập/xuất Names, so trùng, phục hồi.
+- Người dùng: không mất dữ liệu.
+- Công: xác định quyền lưu.
+- Long: muốn có kho Names chung để công cụ mạnh.
+- An: giữ lòng tin.
+
+Mục tiêu ngầm:
+- Một số nhóm muốn dùng dữ liệu chung nhưng không chia bộ của mình.
+- Long thấy kho dữ liệu là lợi thế.
+- Công sợ nhóm vô tình chiếm công sức người dùng.
+- An cũng nhìn thấy giá trị thương mại tương lai nhưng chưa thừa nhận.
+
+Cảnh 1 – Khôi phục:
+- An thêm sao lưu trước khi chuyển.
+- Công yêu cầu mọi thao tác ghi log.
+- Huy thử ngắt điện giữa chừng, phát hiện file hỏng; thêm file tạm và phục hồi.
+- Lỗi kỹ thuật trở thành bài học thiết kế.
+
+Cảnh 2 – Kho chung:
+- Long đề nghị người dùng gửi Names về, nhóm gộp.
+- Một dịch giả phản đối vì họ mất năm xây.
+- Người khác nói tên người/địa danh không thể sở hữu.
+- Tranh luận không có đáp án đơn giản.
+
+Cảnh 3 – Quy tắc:
+- Công đề nghị dữ liệu mặc định nằm máy người dùng; chia sẻ là opt-in thủ công.
+- An đồng ý, chưa làm máy chủ trung tâm.
+- Ghi nguồn bộ Names khi nhập, cho phép xuất.
+- Không khóa định dạng để giữ người dùng.
+
+Cảnh 4 – Tên phần mềm:
+- Người dùng hỏi tên chính thức.
+- Long muốn “Thần Dịch”, Công phản đối phô.
+- Huy nói cứ gọi Vô Danh vì công cụ giúp những người không được ghi tên.
+- An giật mình vì trùng thân phận, nhưng đồng ý tên “Vô Danh Convert” hoặc tên khóa phù hợp dự án.
+- Bạn cùng phòng chưa biết ý nghĩa sâu.
+
+Chi tiết:
+File Names, bản sao lưu, log, nguồn dữ liệu, giao diện nhập/xuất.
+
+Cơ chế:
+Dữ liệu cộng đồng có thể được tạo từ hàng nghìn đóng góp không hợp đồng. Người quản công cụ dễ biến quyền tập hợp thành quyền sở hữu.
+
+Khoảng sáng:
+Long đề xuất tên mỗi ngày một tệ hơn đến mức cả phòng thống nhất dùng tên Huy nói chỉ để cậu dừng.
+
+Câu hỏi:
+Thứ không ai tạo một mình có nên thuộc về người gom và làm nó dễ dùng nhất không?
+
+Lựa chọn:
+Giữ dữ liệu cục bộ, cho nhập/xuất và ghi nguồn.
+
+Lợi:
+Người dùng tin hơn, tránh mất Names.
+
+Nợ:
+An thấy rõ giá trị của dữ liệu tập hợp; sau này hắn sẽ muốn tập trung hóa.
+
+Biến đổi:
+Công ảnh hưởng nguyên tắc sản phẩm; Huy vô tình đặt tên gắn với thân phận An.
+
+Tỷ trọng:
+A30–B15–C55.
+
+AI không được bịa:
+- Không có máy chủ đồng bộ lớn.
+- Không cho cộng đồng đồng thuận hoàn toàn.
+- Không để bạn cùng phòng phát hiện bút danh từ chữ Vô Danh.
+
+Móc cuối:
+Long đăng bản thử lên ba nhóm convert trước khi Công kịp viết hết hướng dẫn.
+
+Dữ liệu liên tục:
+Tên phần mềm, quy tắc dữ liệu cục bộ, backup/log, bản thử bị phát tán rộng hơn dự định.
+
+------------------------------------------------------------
+CHƯƠNG 74 – MIỄN PHÍ KHÔNG CÓ NGHĨA PHỤC VỤ MIỄN PHÍ
+------------------------------------------------------------
+
+Mốc thời gian:
+Ba ngày sau khi bản thử lan ra.
+
+Vị trí:
+Cho nhóm nếm áp lực hỗ trợ người dùng và danh tiếng đầu tiên.
+
+Chức năng duy nhất:
+Xử lý làn sóng lỗi, đòi tính năng và thái độ của người dùng phần mềm miễn phí.
+
+Trạng thái đầu:
+- Phần mềm được chia sẻ nhiều nhóm.
+- Hướng dẫn chưa hoàn chỉnh.
+- Không có kênh hỗ trợ chính thức.
+- Bốn người vẫn học và ngủ trong ký túc.
+
+Mục tiêu công khai:
+- Người dùng: cài được, sửa lỗi.
+- An: phân loại lỗi.
+- Long: trả lời cộng đồng.
+- Công: đòi mẫu báo lỗi.
+- Huy: tái hiện trên máy khác.
+
+Mục tiêu ngầm:
+- An thích được gọi “tác giả phần mềm” nhưng ghét bị réo bất cứ lúc nào.
+- Long thích tương tác, dễ hứa quá.
+- Công muốn buộc người dùng cung cấp dữ liệu trước khi hỗ trợ.
+- Một số người nghĩ miễn phí đồng nghĩa người làm phải biết ơn người dùng.
+
+Cảnh 1 – Tin nhắn dồn:
+- “Không chạy”, không kèm hệ điều hành/lỗi.
+- “Thêm tính năng dịch thơ.”
+- Một người dùng bản Windows lỗi vẫn chửi phần mềm.
+- Một người gửi báo lỗi cực kỳ rõ, giúp nhóm sửa nhanh.
+- Không gom người dùng thành một loại.
+
+Cảnh 2 – Quy trình báo lỗi:
+- Công soạn mẫu: phiên bản, hệ điều hành, file mẫu, bước tái hiện.
+- Long chê dài, nhưng sau vài cuộc cãi phải dùng.
+- An tạo topic chính thức, khẳng định miễn phí không đồng nghĩa hỗ trợ riêng 24/24.
+- Giọng châm biếm vừa phải, Vân có thể đọc và nhắc đừng khinh người không rành máy.
+
+Cảnh 3 – Lỗi nghiêm trọng:
+- Một lỗi xóa/ghi đè file khi tên trùng.
+- Nhóm nhận trách nhiệm, phát cảnh báo, hướng dẫn phục hồi.
+- Không giấu vì sợ mất mặt.
+- Huy thức cùng An test, Công kiểm bản sửa, Long đi thông báo.
+
+Cảnh 4 – Ghi tên nhóm:
+- Phần giới thiệu ghi đủ bốn người theo vai trò.
+- Huy muốn tên mình nhỏ hơn vì “chỉ test máy”, An từ chối.
+- Long đòi thêm nick oách.
+- Công yêu cầu phiên bản và ngày.
+
+Chi tiết:
+Yahoo, topic hỗ trợ, ảnh lỗi, file log, phần About, danh sách phiên bản.
+
+Cơ chế:
+Phần mềm miễn phí chuyển chi phí tiền sang chi phí hỗ trợ. Nếu không đặt giới hạn, người viết bị cộng đồng mua thời gian bằng sự chú ý chứ không bằng tiền.
+
+Khoảng sáng:
+Long trả lời một lỗi bằng câu “khởi động lại”, vô tình đúng, rồi tự phong chuyên gia.
+
+Câu hỏi:
+Người phát hành miễn phí có nghĩa vụ đến đâu với thiệt hại do lỗi của mình?
+
+Lựa chọn:
+Công khai lỗi nghiêm trọng, đặt quy trình hỗ trợ, không nhận yêu cầu riêng vô hạn.
+
+Lợi:
+Uy tín tăng vì xử lý có trách nhiệm.
+
+Nợ:
+Danh tiếng gắn An và nhóm với công cụ; giờ họ khó bỏ dự án mà không bị gọi là vô trách nhiệm.
+
+Biến đổi:
+Bốn người phối hợp như một đội thật lần đầu trong khủng hoảng nhỏ.
+
+Tỷ trọng:
+A35–B15–C50.
+
+AI không được bịa:
+- Không để lỗi gây mất dữ liệu hàng nghìn người.
+- Không biến tất cả người dùng thành vô ơn.
+- Không cho Vân biết An là Tiếu Hồng Trần qua công cụ.
+
+Móc cuối:
+Một trang khác đăng “Vô Danh Convert bản nâng cấp”, giao diện đổi logo và có giá bán kèm khóa học.
+
+Dữ liệu liên tục:
+Topic chính thức, mẫu báo lỗi, lỗi ghi đè đã vá, tên bốn người trong About.
+
+------------------------------------------------------------
+CHƯƠNG 75 – CÁI LOGO BỊ XÓA
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối cụm, ngay sau khi phát hiện bản bị đổi tên.
+
+Vị trí:
+Mặt tối bản quyền đầu tiên của nhóm.
+
+Chức năng duy nhất:
+Buộc nhóm xử lý một bên xóa tên, đổi logo và bán sản phẩm miễn phí của họ.
+
+Trạng thái đầu:
+- Bản sao gần như giống hệt, chỉ đổi giao diện và tên.
+- Bên kia bán kèm “khóa học dịch truyện”.
+- Nhóm có lịch sử phiên bản, file gốc, mã băm chưa công bố đầy đủ.
+- Không có tiền kiện.
+
+Mục tiêu công khai:
+- An: dừng việc mạo nhận và bảo vệ tên nhóm.
+- Long: bóc phốt thật lớn.
+- Công: chuẩn bị bằng chứng.
+- Huy: tránh kéo dài làm ảnh hưởng học.
+- Vân: tư vấn cách kể câu chuyện.
+
+Mục tiêu ngầm:
+- An bị chạm đúng vết quỵt công sức, muốn trả mạnh.
+- Long muốn dùng đám đông làm vũ khí.
+- Công sợ lời tố quá tay phản tác dụng.
+- Huy nghĩ kiện không thể, chỉ muốn người dùng biết bản thật.
+- Bên sao chép tin đồ miễn phí thì ai đóng gói bán cũng được.
+
+Cảnh 1 – Kiểm tra:
+- Công so file, chuỗi lỗi và phần code đặc trưng.
+- Huy chạy hai bản, thấy cùng lỗi cũ.
+- An tìm ngày đăng, file dự án, trao đổi nhóm thử.
+- Không tố trước khi đủ chuỗi bằng chứng.
+
+Cảnh 2 – Tranh chiến lược:
+- Long muốn gọi cả diễn đàn sang.
+- Huy hỏi nếu bên kia khóa học có giá trị riêng thì sao.
+- An phân biệt: có thể thu tiền dạy, không được nhận công cụ là của mình.
+- Vân qua Yahoo/blog khuyên công bố timeline, mã băm, ảnh About cũ và yêu cầu cụ thể trước.
+
+Cảnh 3 – Công bố:
+- Bài viết không chửi, đặt cạnh hai phiên bản.
+- Yêu cầu trả tên tác giả, ghi nguồn, ngừng nói tự phát triển.
+- Chấp nhận họ tiếp tục dạy nếu nói rõ công cụ miễn phí.
+- Cộng đồng phản ứng chia phe; một số bảo nhóm “làm miễn phí còn kể công”.
+
+Cảnh 4 – Kết quả nửa vời:
+- Bên kia sửa lời quảng cáo, ghi nguồn nhỏ nhưng không hoàn tiền khóa học.
+- Logo nhóm vẫn không trở lại trên vài bản đã phát tán.
+- Long bực vì chưa “diệt” được.
+- An hiểu trên mạng, bản sao một khi ra ngoài không thể thu về hết.
+- Thiên Cơ nhắn đề nghị phân phối độc quyền để “bảo vệ bản quyền”.
+
+Chi tiết:
+Mã băm, timestamp, ảnh giao diện, lịch sử phiên bản, bài công bố.
+
+Cơ chế:
+Bản quyền số tồn tại trên giấy nhưng thực thi phụ thuộc danh tiếng, bằng chứng và nền tảng. Người giữ kênh phân phối dùng nỗi sợ bị ăn cắp để đòi kiểm soát.
+
+Khoảng sáng:
+Long tức đến mức thiết kế watermark phủ kín màn hình, bị cả nhóm chê không ai dùng nổi.
+
+Câu hỏi:
+Công cụ miễn phí có cho người khác quyền kiếm tiền từ việc đóng gói nó? Ranh giới nằm ở giá trị thêm hay ở việc ghi đúng nguồn?
+
+Lựa chọn:
+Công bố bằng chứng, yêu cầu hẹp, không kích động truy tìm đời tư.
+
+Lợi:
+Phần lớn cộng đồng nhận diện bản chính, bên kia phải ghi nguồn.
+
+Nợ:
+Thiên Cơ có đòn bẩy mới; An càng tin chỉ log và lịch sử mới bảo vệ công sức.
+
+Biến đổi:
+Vân lần đầu giúp An xử lý khủng hoảng có phương pháp; nhóm bốn người có kẻ đối diện chung.
+
+Tỷ trọng:
+A20–B20–C60.
+
+AI không được bịa:
+- Không kiện thắng nhanh.
+- Không để đám đông hoàn toàn đứng về An.
+- Không doxxing hoặc đánh nhau.
+- Không cho Thiên Cơ vô tư giúp miễn phí.
+
+Móc cuối:
+Giữa lúc tranh cãi chưa nguội, tin một sinh viên khóa trên rơi khỏi hành lang ký túc xá lan qua từng phòng nhanh hơn mọi bài đính chính.
+
+Dữ liệu liên tục:
+Bằng chứng bản quyền, bên kia đã ghi nguồn nhỏ, Thiên Cơ đề nghị độc quyền, danh tiếng công cụ tăng.
+
+SỔ TRẠNG THÁI SAU CỤM 3:
+- Vô Danh Convert bản đầu đã hoạt động, miễn phí và ghi đủ bốn người.
+- Dữ liệu Names mặc định nằm máy người dùng; có backup, log và nhập/xuất.
+- Nhóm đã xử lý lỗi nghiêm trọng và có topic hỗ trợ.
+- Công cụ bị sao chép, đổi logo, bán kèm khóa học; nhóm chỉ giành lại nguồn một phần.
+- Vân đã trở thành người tư vấn truyền thông đáng tin.
+- Thiên Cơ dùng vấn đề bản quyền để mời độc quyền.
+- Nhóm bốn người bắt đầu phối hợp thật nhưng chưa nói tiền, cổ phần hay công ty.
+
+============================================================
+CỤM 4 – MỘT NGƯỜI RƠI KHỎI HÀNH LANG | CHƯƠNG 76–80
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 76 – TIẾNG ĐỘNG DƯỚI SÂN
+------------------------------------------------------------
+
+Mốc thời gian:
+Một đêm cuối tháng 10 năm 2009.
+
+Vị trí:
+Chuyển đột ngột từ tranh chấp mạng sang một biến cố thật, kéo cả trường vào sự im lặng.
+
+Chức năng duy nhất:
+Ghi nhận đêm sinh viên Lê Tuấn Anh rơi khỏi hành lang mà không kết luận nguyên nhân.
+
+Trạng thái đầu:
+- Phòng ký túc vẫn đang bàn bản quyền.
+- Tuấn Anh là sinh viên khóa trên, từng xuất hiện lướt ở CLB/phòng lab.
+- Không ai trong nhóm thân với anh.
+- Thông tin ban đầu hỗn loạn.
+
+Mục tiêu công khai:
+- Sinh viên: biết chuyện gì xảy ra.
+- Ban quản lý: giải tán đám đông, gọi cấp cứu/cơ quan liên quan.
+- Nhóm An: không cản trở và bảo vệ người bị nạn.
+- Người chụp ảnh: giữ bằng chứng hoặc câu lượt xem.
+
+Mục tiêu ngầm:
+- Nhiều người tò mò hơn là muốn giúp.
+- Ban quản lý sợ ảnh lan trước khi có thông tin.
+- Huy nhận ra người từng làm cùng CLB nhưng không dám nói.
+- An phản xạ ghi nhớ thời gian, người, hành động như xử lý sự cố.
+
+Cảnh 1 – Tiếng động:
+- Không miêu tả thi thể chi tiết.
+- Quạt đang chạy, Long nói dở, tiếng người ngoài hành lang đổi khác.
+- Cả phòng xuống hoặc nhìn từ khoảng cách phù hợp.
+- Một người đã gọi cấp cứu, người khác hô đừng chạm.
+
+Cảnh 2 – Đám đông:
+- Điện thoại phổ thông chụp ảnh mờ.
+- Bảo vệ yêu cầu xóa/không tụ tập.
+- Lý do bảo vệ nhân phẩm và điều tra có phần đúng.
+- Một số sinh viên vẫn truyền ảnh qua Bluetooth/Yahoo.
+
+Cảnh 3 – Nhận diện:
+- Huy nhận ra Tuấn Anh từng khuân máy, làm đêm ở dự án thầy Trịnh.
+- Cậu nói rất nhỏ, rồi bảo chưa chắc liên quan.
+- An hỏi lần cuối thấy anh khi nào; Huy khó chịu vì cảm giác bị điều tra.
+- An dừng.
+
+Cảnh 4 – Đêm không ngủ:
+- Phòng im, Long tắt game.
+- Công ghi thời gian không phải để đăng mà để khỏi nhớ sai.
+- An mở Yahoo thấy tin đồn tự tử, tai nạn, nợ tình, nợ tiền cùng lúc.
+- Hắn không đăng gì.
+- Vân nhắn hỏi trường có chuyện phải không.
+
+Chi tiết:
+Hành lang ký túc, điện thoại chụp ảnh mờ, đèn sân, tiếng còi xe, Yahoo/Bluetooth.
+
+Cơ chế:
+Trong khủng hoảng, nhu cầu bảo vệ nạn nhân, nhu cầu điều tra và nhu cầu bảo vệ tổ chức chồng lên nhau; cùng một lệnh im lặng có thể phục vụ cả điều tốt lẫn điều xấu.
+
+Khoảng sáng:
+Không chèn hài vào trung tâm bi kịch. Chỉ một hành động ấm: Huy kéo Long khỏi lan can khi cậu đứng quá gần, hoặc cả phòng pha nước nhưng không ai uống.
+
+Câu hỏi:
+Không chia sẻ thông tin chưa kiểm chứng là trách nhiệm hay là bước đầu của việc để người có quyền độc quyền câu chuyện?
+
+Lựa chọn:
+An không đăng ảnh, lưu thời gian và chỉ trả Vân rằng chưa rõ.
+
+Lợi:
+Không góp tin sai, tránh làm tổn thương gia đình.
+
+Nợ:
+Khoảng trống thông tin nhanh chóng được lấp bằng thông báo có lợi cho nhà trường.
+
+Biến đổi:
+Nhóm mất sự vô tư đầu tiên; Huy mang một điều biết nhưng chưa nói.
+
+Tỷ trọng:
+A30–B10–C60.
+
+AI không được bịa:
+- Không xác định tự tử.
+- Không miêu tả xác chi tiết.
+- Không để An khám phá thư tuyệt mệnh.
+- Không dùng hài rẻ.
+
+Móc cuối:
+Sáng hôm sau, một thông báo dán ở ký túc yêu cầu sinh viên không phát tán hình ảnh và “không suy diễn nguyên nhân”.
+
+Dữ liệu liên tục:
+Thời gian sự việc, Huy nhận ra Tuấn Anh, tin đồn chưa kiểm chứng, An đã trả lời Vân mơ hồ.
+
+------------------------------------------------------------
+CHƯƠNG 77 – BẢO VỆ GIA ĐÌNH
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngày sau sự việc.
+
+Vị trí:
+Phân tích lệnh im lặng qua các lợi ích khác nhau mà không kết luận đơn giản.
+
+Chức năng duy nhất:
+Cho nhà trường đưa ra lý do bảo vệ gia đình và bắt đầu kiểm soát thông tin.
+
+Trạng thái đầu:
+- Tuấn Anh đang cấp cứu/đã tử vong tùy khóa cốt truyện; nên khóa rõ ở chương này: anh không qua khỏi.
+- Gia đình đang đến.
+- Diễn đàn trường có nhiều bài.
+- Ban quản lý lo báo chí.
+
+Mục tiêu công khai:
+- Nhà trường: ngăn ảnh, tin sai, hỗ trợ gia đình.
+- Sinh viên: biết nguyên nhân.
+- Vân: tìm nguồn.
+- An: phân biệt điều biết và điều đoán.
+- Huy: tránh bị liên hệ CLB.
+
+Mục tiêu ngầm:
+- Nhà trường muốn giữ thành tích và tránh câu hỏi về dự án.
+- Một số sinh viên muốn nổi vì bài đầu.
+- Vân muốn câu chuyện nhưng cũng sợ xâm phạm.
+- An muốn bảo vệ nhóm khỏi rắc rối.
+- Huy sợ mất cơ hội nếu nói Tuấn Anh từng làm không công.
+
+Cảnh 1 – Cuộc họp tầng/lớp:
+- Cán bộ nói gia đình đề nghị riêng tư.
+- Yêu cầu không đăng ảnh; điều này hợp lý.
+- Đồng thời bảo mọi thông tin phải qua trường; điểm này mở độc quyền.
+- Không ai dám hỏi dự án hay nợ.
+
+Cảnh 2 – Diễn đàn:
+- Bài có ảnh bị xóa.
+- Bài hỏi giờ làm dự án cũng biến mất.
+- Một bài hoàn toàn sai về tình cảm được chụp lại trước khi xóa.
+- An thấy xóa cả đúng lẫn sai khiến sau này khó phân biệt.
+
+Cảnh 3 – Vân gọi/nhắn:
+- Cô hỏi có ai biết lịch sinh hoạt của Tuấn Anh.
+- An bảo đừng dùng tin đồn.
+- Vân nói cô đang tìm xác nhận chứ không đăng.
+- Hai người va ở cách tiếp cận: hắn muốn có bằng chứng trước khi hỏi, cô phải hỏi mới có bằng chứng.
+
+Cảnh 4 – Huy:
+- Huy kể Tuấn Anh từng trực phòng lab, làm dự án doanh nghiệp, hay ngủ ghế.
+- Không biết có bị ép hay tự nguyện.
+- Huy yêu cầu đừng nói tên mình.
+- An đồng ý quá nhanh, Vân sau này sẽ thấy hắn luôn chọn nguồn ẩn.
+
+Chi tiết:
+Thông báo, diễn đàn nội bộ, bài bị xóa, tin nhắn, danh sách trực lab.
+
+Cơ chế:
+“Bảo vệ gia đình” có thể là mục đích thật và đồng thời là tấm khiên bảo vệ tổ chức. Hai sự thật không loại trừ nhau.
+
+Khoảng sáng:
+Rất hạn chế; một bạn cùng tầng gom tiền mua vòng hoa nhưng cãi cách ghi tên, cho thấy người trẻ vụng về trước cái chết.
+
+Câu hỏi:
+Ai có quyền quyết định thông tin nào thuộc về gia đình, thông tin nào thuộc về cộng đồng chịu cùng cơ chế?
+
+Lựa chọn:
+An chỉ chia sẻ cho Vân dữ kiện không định danh và giữ tên Huy.
+
+Lợi:
+Huy được bảo vệ, Vân có hướng tìm.
+
+Nợ:
+An đứng ngoài câu chuyện bằng cách làm nguồn ẩn, khiến mọi rủi ro dồn cho người công khai.
+
+Biến đổi:
+Vân tin An có dữ liệu nhưng thấy hắn dựng khoảng cách; Huy lệ thuộc lời hứa của An.
+
+Tỷ trọng:
+A20–B20–C60.
+
+AI không được bịa:
+- Không để gia đình phát biểu nếu chưa khóa.
+- Không xác nhận thầy Trịnh gây ra cái chết.
+- Không cho báo lớn vào ngay.
+
+Móc cuối:
+Người đăng bài hỏi về dự án bị gọi lên phòng công tác sinh viên.
+
+Dữ liệu liên tục:
+Tuấn Anh không qua khỏi, bài bị xóa, dữ kiện trực lab, Huy là nguồn kín.
+
+------------------------------------------------------------
+CHƯƠNG 78 – BÀI VIẾT BIẾN MẤT
+------------------------------------------------------------
+
+Mốc thời gian:
+Hai ngày sau.
+
+Vị trí:
+Cho An dùng kỹ năng kỹ thuật để khôi phục dấu vết, nhưng chưa công khai.
+
+Chức năng duy nhất:
+Khôi phục cache, ảnh chụp và timeline của các bài bị xóa để biết đã mất gì.
+
+Trạng thái đầu:
+- Diễn đàn trường xóa nhiều bài.
+- Một sinh viên bị gọi lên.
+- An có thể tìm cache trình duyệt/máy quán.
+- Vân cần nội dung gốc.
+
+Mục tiêu công khai:
+- An: xác định bài nào là tin thật, bài nào suy diễn.
+- Vân: lấy bản gốc và nguồn.
+- Công: giữ chuỗi bằng chứng.
+- Long: muốn đăng lại nơi khác.
+- Huy: không muốn bị nhận ra.
+
+Mục tiêu ngầm:
+- An thích cảm giác lấy lại thứ người quản trị muốn xóa.
+- Vân muốn có đủ để hỏi trường.
+- Long muốn chống kiểm duyệt theo bản năng.
+- Công sợ dữ liệu bị sửa sau khi khôi phục.
+- Huy sợ lịch trực chỉ có vài người, dễ lộ.
+
+Cảnh 1 – Khôi phục:
+- Tìm cache máy đã mở bài, ảnh chụp màn hình, trích dẫn trong reply.
+- Không thần thánh hóa: nhiều phần mất, giờ không khớp.
+- Công tạo bảng nguồn và độ tin cậy.
+- An tách “đã thấy” khỏi “nghe kể”.
+
+Cảnh 2 – Nội dung đáng chú ý:
+- Tuấn Anh nợ tiền/áp lực gia đình có dấu hiệu nhưng không đủ.
+- Có lịch làm dự án ngoài giờ.
+- Một bình luận nhắc bị xóa tên khỏi hồ sơ.
+- Không có câu trực tiếp quy trách nhiệm.
+
+Cảnh 3 – Tranh cãi nhóm:
+- Long bảo cứ tung tất cả.
+- Công nói dữ liệu chưa đủ, tung sẽ biến suy đoán thành sự thật.
+- Huy yêu cầu xóa chi tiết nhận diện ca trực.
+- An đứng về Huy, làm Vân thiếu bằng chứng nguồn.
+
+Cảnh 4 – Gửi Vân:
+- An gửi gói dữ liệu đã loại định danh, kèm mức tin cậy.
+- Vân hỏi hắn có đứng tên xác nhận phần kỹ thuật không.
+- An từ chối vì là sinh viên năm nhất, máy và việc học có thể bị kiểm tra.
+- Cô nói “ông luôn tìm được cách để sự thật đi tiếp mà mình đứng yên”.
+- Hắn coi đó là thận trọng, cô coi là khoảng cách.
+
+Chi tiết:
+Cache trình duyệt, ảnh màn hình, file zip, bảng độ tin cậy, USB.
+
+Cơ chế:
+Khôi phục dữ liệu có thể chống việc xóa dấu vết, nhưng quyền ẩn danh làm rủi ro bất cân xứng giữa người cung cấp và người công bố.
+
+Khoảng sáng:
+Long đặt mật khẩu file quá ngớ ngẩn, Công bắt đổi; không dùng hài phá bi kịch.
+
+Câu hỏi:
+Có công bằng không khi người có kỹ thuật giữ quyền chọn ẩn danh, còn người làm báo phải mang tên và chịu hậu quả?
+
+Lựa chọn:
+Gửi dữ liệu riêng, không đứng tên, bảo vệ Huy.
+
+Lợi:
+Vân có đường điều tra, nhóm tránh bị lộ ngay.
+
+Nợ:
+Vân thất vọng; An học cách tác động dư luận từ bóng tối.
+
+Biến đổi:
+Quan hệ An–Vân xuất hiện rạn đầu tiên về trách nhiệm công khai.
+
+Tỷ trọng:
+A20–B25–C55.
+
+AI không được bịa:
+- Không khôi phục toàn bộ hoàn hảo.
+- Không có email thú tội.
+- Không cho Long đăng trái lệnh An ngay.
+
+Móc cuối:
+Thông báo chính thức gọi sự việc là “tai nạn đáng tiếc do nguyên nhân cá nhân”, không nhắc lịch làm dự án.
+
+Dữ liệu liên tục:
+Gói dữ liệu gửi Vân, An không đứng tên, bảng độ tin cậy, rạn quan hệ.
+
+------------------------------------------------------------
+CHƯƠNG 79 – KHOẢN HỖ TRỢ
+------------------------------------------------------------
+
+Mốc thời gian:
+Tuần diễn ra tang lễ và làm việc với gia đình.
+
+Vị trí:
+Cho vụ việc được khép hành chính bằng một thông báo mơ hồ và khoản hỗ trợ.
+
+Chức năng duy nhất:
+Thể hiện cách tiền hỗ trợ vừa cần thiết vừa làm câu chuyện khó hỏi tiếp.
+
+Trạng thái đầu:
+- Gia đình Tuấn Anh có hoàn cảnh khó khăn/nợ.
+- Trường và một đơn vị liên quan hỗ trợ.
+- Không có kết luận công khai về dự án.
+- Vân chưa có bài đủ chắc.
+
+Mục tiêu công khai:
+- Nhà trường: hỗ trợ gia đình, ổn định sinh viên.
+- Gia đình: đưa con về, giải quyết chi phí.
+- Vân: xin phát biểu hoặc xác nhận.
+- An: theo dõi kết quả.
+- Huy: giữ suất CLB.
+
+Mục tiêu ngầm:
+- Nhà trường muốn khoản hỗ trợ là dấu chấm.
+- Gia đình cần tiền thật, không đủ sức đánh cuộc với tranh chấp.
+- Vân không muốn biến gia đình thành công cụ.
+- An dùng lựa chọn gia đình để biện minh việc mình không công khai.
+- Huy thấy nếu gia đình đã nhận thì nói tiếp như phản bội.
+
+Cảnh 1 – Thông tin hỗ trợ:
+- Số tiền không cần khóa quá lớn; đủ tang lễ và phần khó khăn, không đổi đời.
+- Nguồn gọi là hỗ trợ nhân đạo, không phải bồi thường.
+- Không kèm thừa nhận trách nhiệm.
+- Sinh viên bàn “nhận tiền là xong”, dù không ai biết thỏa thuận.
+
+Cảnh 2 – Vân tiếp cận:
+- Gia đình từ chối nói hoặc chỉ xin để yên.
+- Vân tôn trọng, không ép.
+- Cô hiểu không có bài lớn.
+- Một biên tập viên/cộng tác viên lớn hơn bảo không có nguồn đứng tên thì không đăng.
+
+Cảnh 3 – Trong phòng:
+- Long bực, gọi tiền bịt miệng.
+- Công sửa: chưa có bằng chứng đó là điều kiện.
+- Huy nói nhà nghèo cần tiền, đừng phán từ xa.
+- An đứng về Huy, nhưng nhận ra kết quả có lợi cho tất cả người muốn im.
+
+Cảnh 4 – Việc CLB tiếp tục:
+- Phòng lab mở lại, Huy được nhắc tập trung học.
+- Tên Tuấn Anh khỏi lịch trực, không có dòng giải thích.
+- Người khác được điền vào.
+- Cỗ máy không cần ác ý vẫn tiếp tục.
+
+Chi tiết:
+Thông báo hỗ trợ, vòng hoa, lịch trực mới, phong bì quyên góp, phòng lab.
+
+Cơ chế:
+Khoản hỗ trợ không phải bồi thường pháp lý, nhưng trong nhận thức cộng đồng nó thường biến thành giá của việc khép câu chuyện.
+
+Khoảng sáng:
+Cả tầng góp tiền, có người chỉ góp được rất ít nhưng ghi tên chung, tránh thi đua lòng tốt.
+
+Câu hỏi:
+Tôn trọng mong muốn gia đình dừng lại có đồng nghĩa mọi vấn đề cơ chế cũng phải dừng?
+
+Lựa chọn:
+An không thúc Vân đăng khi gia đình từ chối, nhưng lưu hồ sơ.
+
+Lợi:
+Không xâm phạm gia đình; Huy giữ an toàn.
+
+Nợ:
+Cơ chế dùng sinh viên không thay đổi; Vân mất niềm tin một phần vào cách An định nghĩa giảm thiệt hại.
+
+Biến đổi:
+An–Vân lạnh đi vài ngày; nhóm nhận ra Công không phải vô cảm, cậu chỉ chống kết luận không đủ chứng cứ.
+
+Tỷ trọng:
+A25–B15–C60.
+
+AI không được bịa:
+- Không gọi chắc khoản tiền bịt miệng.
+- Không để gia đình bị mua chuộc một chiều.
+- Không cho Vân đăng bài giật gân.
+
+Móc cuối:
+Vân nhắn: “Tôi không trách ông giữ tên bạn. Tôi chỉ không biết đến bao giờ ông mới chịu để tên mình đứng cạnh điều ông tin.”
+
+Dữ liệu liên tục:
+Khoản hỗ trợ, thông báo nguyên nhân cá nhân, lịch trực thay người, tin nhắn Vân.
+
+------------------------------------------------------------
+CHƯƠNG 80 – NGƯỜI TRONG CUỘC ĐỀU CÓ LÝ DO
+------------------------------------------------------------
+
+Mốc thời gian:
+Một tuần sau, không khí trường trở lại bình thường.
+
+Vị trí:
+Khóa cụm bằng lựa chọn im lặng và hậu quả tình cảm, không giải quyết vụ việc.
+
+Chức năng duy nhất:
+Cho An đối diện với việc tất cả lý do riêng lẻ đều hợp lý nhưng tổng thể tạo thành một sự thật bị chôn.
+
+Trạng thái đầu:
+- Vụ việc rời tin nóng.
+- Huy tiếp tục CLB.
+- Vân chưa đăng bài điều tra.
+- An tập trung công cụ và học.
+- Cả nhóm mang cảm giác khó nói.
+
+Mục tiêu công khai:
+- An: trả lời Vân, khôi phục nhịp làm việc.
+- Huy: tiếp tục mục tiêu một tháng.
+- Công: lưu hồ sơ đúng.
+- Long: kéo không khí lên.
+- Vân: biết giới hạn quan hệ.
+
+Mục tiêu ngầm:
+- An muốn được Vân hiểu mà không phải nhận mình sợ.
+- Vân muốn hắn thừa nhận lựa chọn là của hắn, không đổ cho hoàn cảnh.
+- Huy muốn mọi người ngừng nhìn mình như nhân chứng.
+- Long sợ phòng im và dùng trò đùa quá sớm.
+
+Cảnh 1 – Trả lời Vân:
+- An nói nếu đứng tên, hắn có thể bị kiểm tra máy, mất việc, ảnh hưởng Huy mà vẫn không đổi kết quả.
+- Vân không phủ nhận.
+- Cô chỉ hỏi: “Thế ông chọn không đứng tên, đúng không?”
+- An buộc nói “đúng”, lần đầu nhận đó là lựa chọn chứ không phải tất yếu.
+
+Cảnh 2 – Nhóm:
+- Công niêm phong/lưu gói dữ liệu, ghi ai có bản.
+- Huy yêu cầu xóa phần nhận diện khỏi bản dùng ngoài, giữ bản gốc kín.
+- Long định pha trò rồi thôi, chuyển sang rủ ăn.
+- An thấy từng người đang tự bảo vệ bằng cách riêng.
+
+Cảnh 3 – Bữa cơm:
+- Quán vẫn đông, trường vẫn học, người mới vào phòng lab.
+- Một ghế trống từng của Tuấn Anh không được nhắc.
+- Không khí bình thường chính là phần đáng sợ.
+- Huy ăn hết phần, không còn màn nhường thịt; đời vẫn đi.
+
+Cảnh 4 – Quay lại công cụ:
+- Người dùng Vô Danh Convert gửi lời cảm ơn vì tiết kiệm nhiều giờ.
+- An nhìn hai chuyện: một công cụ giải phóng thời gian, một hệ thống đã nuốt thời gian sinh viên.
+- Hắn chọn làm sản phẩm tiếp, tin đó là cách có ích hơn.
+- Đây vừa là lựa chọn sống vừa là cách né.
+
+Chi tiết:
+File lưu kín, phong bì/USB, quán cơm, ghế phòng lab, tin nhắn cảm ơn.
+
+Cơ chế:
+Không cần âm mưu trung tâm. Chỉ cần mỗi người chọn phương án an toàn hợp lý, tổng kết quả vẫn là một cơ chế không bị gọi tên.
+
+Khoảng sáng:
+Nhóm quay lại tranh nhau ổ điện và Long cố làm cả phòng cười, nhưng tiếng cười không trọn như trước.
+
+Câu hỏi:
+Một người có quyền chọn sống tiếp và làm việc khác, nhưng món nợ với sự thật có tự biến mất không?
+
+Lựa chọn:
+An nhận trách nhiệm cho lựa chọn im lặng, giữ hồ sơ và chuyển trọng tâm sang sản phẩm.
+
+Lợi:
+Bảo vệ Huy, bản thân và tiến độ nhóm.
+
+Nợ:
+Món nợ “im lặng trước vụ sinh viên bị ém” được ghi vào sổ đạo đức; về sau Vân sẽ dùng nó để đánh giá An.
+
+Biến đổi:
+An–Vân chưa đứt nhưng mất sự vô tư; nhóm bốn người hiểu nhau sâu hơn qua điều họ không nói.
+
+Tỷ trọng:
+A35–B25–C40.
+
+AI không được bịa:
+- Không cho vụ việc được kết luận sạch.
+- Không để Vân tha thứ ngay.
+- Không làm An tự nhận hèn trong diễn văn.
+- Không quên Huy vẫn ở CLB.
+
+Móc cuối:
+Long ném lên bàn một bản in Vô Danh Truyền Kỳ chương mới, nói cộng đồng convert đang kéo người đọc về truyện của “lão Tiếu” rất nhanh.
+
+Dữ liệu liên tục:
+Hồ sơ vụ Tuấn Anh được giữ kín, An nhận lựa chọn không đứng tên, quan hệ Vân lạnh nhẹ, Huy tiếp tục CLB.
+
+============================================================
+CỤM 5 – VÔ DANH CHƯƠNG 21–40 | CHƯƠNG 81–85
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 81 – TUYỆT THẾ HẢO KIẾM
+------------------------------------------------------------
+
+Mốc thời gian:
+Đầu tháng 11 năm 2009, sau khi không khí vụ Tuấn Anh lắng xuống.
+
+Vị trí trong arc:
+Đưa truyện lồng trở lại làm khoảng sáng và phản chiếu tâm lý An.
+
+Chức năng duy nhất:
+Cho Vô Danh nhận một món vũ khí quý nhưng không được quyền dùng miễn phí, qua đó phản chiếu An đang có công cụ và danh tiếng nhưng mỗi thứ đều kèm điều kiện.
+
+Trạng thái đầu:
+- Vô Danh Truyền Kỳ khoảng chương 21.
+- Độc giả tăng nhờ Vô Danh Convert.
+- An đang mệt và quan hệ với Vân lạnh nhẹ.
+- Thành Long đọc truyện trong phòng, chưa biết tác giả.
+
+Mục tiêu công khai:
+- An: viết tuyến Tuyệt Thế Hảo Kiếm và đệ tử Võ Đang.
+- Vân: góp ý từ xa nhưng không nói chuyện riêng nhiều.
+- Long: đoán cốt truyện và chửi tác giả.
+- Độc giả: xem món đồ có phá cân bằng không.
+
+Mục tiêu ngầm:
+- An muốn dùng truyện để lấy lại nhịp với Vân mà không xin lỗi trực tiếp.
+- Vân muốn xem hắn có thật sự hiểu “món quà có điều kiện”.
+- Long thích cảm giác cùng phòng có người nghe mình bình truyện.
+- An muốn giấu phản ứng khi Long nói đúng.
+
+Cảnh 1 – Món kiếm:
+- Vô Danh nhận được Tuyệt Thế Hảo Kiếm nhưng bị yêu cầu hoàn thành nhiệm vụ, trả phí sửa hoặc chịu hạn chế.
+- Không cho vật phẩm mạnh miễn phí.
+- Độc giả tranh cãi “đã là phần thưởng sao còn trả giá”.
+- An cài ý: thứ quý thường đi kèm quyền của người trao.
+
+Cảnh 2 – Phòng ký túc:
+- Long đọc thành tiếng, đoán kiếm bị nguyền; sai nhưng nói rất tự tin.
+- Công hỏi thông số, Huy hỏi độ bền, An giả vờ chỉ nghe.
+- Long vô tình nói “lão Tiếu viết như thằng từng bị cho đồ rồi bắt làm việc”, chạm thầy Trịnh.
+- Huy im.
+
+Cảnh 3 – Vân bình luận:
+- Cô viết công khai rằng tác giả bắt đầu hiểu quà và nợ không giống nhau.
+- An trả lời châm, nhưng không nhắn riêng.
+- Cô không tiếp tục đấu, khiến hắn thấy khoảng cách thật.
+
+Cảnh 4 – Sửa chương:
+- An thêm một NPC từ chối kiếm vì không muốn nợ.
+- Vân đánh dấu đoạn ấy nhưng không khen.
+- Long lại chê NPC ngu vì đồ ngon không lấy.
+- An nhận ra cùng một hành vi có thể được đọc là tự trọng hoặc bỏ cơ hội.
+
+Chi tiết:
+Bản thảo, diễn đàn, bảng thuộc tính kiếm, máy tính ký túc, bình luận công khai.
+
+Cơ chế:
+Quà tặng từ người có quyền thường tạo nghĩa vụ không được ghi, khiến người nhận khó biết lúc nào đã trả đủ.
+
+Khoảng sáng:
+Long lập bảng “vật phẩm ngu mới từ chối”, rồi Huy lấy đúng bảng ấy kê chân bàn.
+
+Câu hỏi:
+Từ chối một cơ hội có điều kiện là giữ tự do hay tự cắt đường sống?
+
+Lựa chọn:
+An không chủ động xin Vân làm hòa; để tác phẩm nói thay.
+
+Lợi:
+Truyện giữ nhịp, độc giả tăng.
+
+Nợ:
+An tiếp tục dùng chữ thay cho lời trực tiếp với người thật.
+
+Biến đổi:
+Vân vẫn đọc và góp, nhưng không còn thân mật như trước; Long ảnh hưởng nhịp truyện nhiều hơn.
+
+Tỷ trọng:
+A45–B30–C25.
+
+AI không được bịa:
+- Không để Vân hết giận ngay.
+- Không làm vật phẩm phá game.
+- Không cho Long phát hiện tác giả.
+
+Móc cuối:
+Bang Tiếu Ngạo xuất hiện ở cổng thành, lần này không chỉ chặn Vô Danh mà chặn cả người chơi mới.
+
+Dữ liệu liên tục:
+Truyện tới tuyến kiếm, khoảng cách Vân, Long tiếp tục đọc cạnh An.
+
+------------------------------------------------------------
+CHƯƠNG 82 – CỔNG THÀNH VÀ NGƯỜI ĐI QUA
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngay sau Chương 81.
+
+Vị trí:
+Nối chiến thuật trong truyện với câu hỏi người vô can chịu giá của trả thù.
+
+Chức năng duy nhất:
+Cho Vô Danh lựa chọn phá phong tỏa mà không biến thành anh hùng sạch.
+
+Trạng thái đầu:
+- Bang Tiếu Ngạo kiểm soát cổng, thu phí.
+- Vô Danh có thù riêng.
+- Người chơi mới bị kẹt.
+- Độc giả mong vả mặt.
+
+Mục tiêu công khai:
+- Vô Danh: qua cổng và lấy lại quyền đi.
+- Bang Tiếu Ngạo: giữ thu phí.
+- Người chơi mới: thoát.
+- An: viết chiến thắng có hậu quả.
+
+Mục tiêu ngầm:
+- An muốn trả cảm giác bị nền tảng dìm hiển thị.
+- Vân muốn xem hắn có nhớ người không tham gia xung đột.
+- Long muốn màn đánh lớn.
+- Độc giả chia phe chiến thuật–đạo đức.
+
+Cảnh 1 – Cổng bị giữ:
+- Người chơi nghèo phải trả bạc hoặc vòng đường xa.
+- Bang nói đó là phí bảo vệ.
+- Vô Danh nhận ra cơ chế: chiếm chỗ công rồi bán quyền dùng.
+- Không diễn thuyết, thể hiện qua từng giao dịch.
+
+Cảnh 2 – Phá:
+- Vô Danh lợi dụng boss khu vực cấp 50, địa hình và thời gian đổi ca.
+- Kéo quái vào đội giữ cổng, gây hỗn loạn.
+- Người vô can cũng chết/mất thời gian.
+- Chiến thắng không sạch.
+
+Cảnh 3 – Bình luận:
+- Long khoái chiến thuật, Công hỏi ai bồi thường người mới.
+- Huy nói nếu không phá, mọi người tiếp tục trả phí.
+- An không đưa đáp án.
+- Vân bình luận đúng một câu về người không có tên trong chiến thắng.
+
+Cảnh 4 – Hậu quả:
+- Vô Danh trả lại một phần đồ/giúp người mới nhưng không thể phục hồi hết.
+- Bang mất quyền cổng tạm thời, sẽ quay lại.
+- Tác giả không đóng cảnh bằng tung hô.
+
+Chi tiết:
+Bản đồ cổng, boss khu vực, phí bạc, log chết, bình luận diễn đàn.
+
+Cơ chế:
+Dùng gián đoạn để chống độc quyền thường tạo chi phí lan ra cộng đồng; người khởi xướng dễ gọi đó là thiệt hại cần thiết.
+
+Khoảng sáng:
+Long thử diễn chiến thuật bằng quân cờ, làm rơi hết xuống giường Huy.
+
+Câu hỏi:
+Người yếu có được phép gây thiệt hại phụ khi không có công cụ sạch để chống kẻ mạnh?
+
+Lựa chọn:
+An giữ hậu quả phụ và không cho Vô Danh được khen tuyệt đối.
+
+Lợi:
+Truyện hấp dẫn và có chiều sâu.
+
+Nợ:
+An bắt đầu dùng logic “thiệt hại cần thiết” quen hơn.
+
+Biến đổi:
+Công nhận ra truyện cũng là nơi An thử đạo đức; Vân thấy hắn có nghe nhưng chưa nói.
+
+Tỷ trọng:
+A30–B20–C50.
+
+AI không được bịa:
+- Không cho Vô Danh cứu tất cả.
+- Không biến bang thành quỷ thuần túy.
+- Không dùng thuật ngữ game sai.
+
+Móc cuối:
+Một nữ người chơi giàu có nhắn Vô Danh, ra giá mua Tuyệt Thế Hảo Kiếm cao đến mức đủ nuôi hắn nhiều tháng trong game.
+
+Dữ liệu liên tục:
+Bang mất cổng tạm, người vô can thiệt, phú bà xuất hiện.
+
+------------------------------------------------------------
+CHƯƠNG 83 – PHÚ BÀ RA GIÁ
+------------------------------------------------------------
+
+Mốc thời gian:
+Một đêm cuối tuần.
+
+Vị trí:
+Tăng lửa hài và mở tranh luận bán tài sản quý lấy tự do.
+
+Chức năng duy nhất:
+Cho Vô Danh thương lượng với nữ người chơi giàu mà không biến cô thành vật trang trí hay trò ve vãn.
+
+Trạng thái đầu:
+- Kiếm quý nhưng mang nhiệm vụ/nợ.
+- Phú bà có tiền và hiểu thị trường.
+- Độc giả thích ghép đôi.
+- Vân soi cách tác giả viết phụ nữ.
+
+Mục tiêu công khai:
+- Phú bà: mua kiếm.
+- Vô Danh: biết giá thật và điều kiện.
+- An: viết một nữ nhân vật có mục tiêu riêng.
+- Vân: kiểm tra cô có bị dùng làm “máy phát tiền”.
+
+Mục tiêu ngầm:
+- Phú bà muốn mua quyền tiếp cận nhiệm vụ đi kèm, không chỉ kiếm.
+- Vô Danh muốn dùng tiền giải phóng khỏi nợ.
+- An muốn trêu Vân qua đối thoại sắc.
+- Vân không muốn mình bị ám vào nhân vật.
+
+Cảnh 1 – Thương lượng:
+- Phú bà hỏi nguồn, khóa, khả năng chuyển.
+- Không gọi hắn “ca ca” hay thả thính lố.
+- Cô hạ giá bằng rủi ro món đồ có điều kiện.
+- Vô Danh nâng giá bằng thông tin độc quyền.
+
+Cảnh 2 – Điều ẩn:
+- Bán kiếm có thể chuyển nghĩa vụ nhiệm vụ sang người mua hoặc khiến NPC phản ứng.
+- Phú bà biết và vẫn muốn vì mục tiêu bang.
+- Vô Danh nhận ra cô mua quyền lực, không mua đẹp.
+
+Cảnh 3 – Bình luận phòng:
+- Long gọi nhân vật “chị đại”.
+- Công khen điều khoản rõ.
+- Huy hỏi tại sao người giàu luôn mua được lựa chọn.
+- An giả vờ nói tác giả chắc bịa.
+
+Cảnh 4 – Vân:
+- Cô chỉ ra nhân vật nữ lần này có mục tiêu nhưng vẫn được dùng làm tấm gương “người có tiền”.
+- An nói ít nhất không còn là khúc gỗ.
+- Cô đáp tiến bộ từ âm điểm lên điểm liệt chưa đáng khoe.
+- Không khí bớt lạnh một chút.
+
+Chi tiết:
+Khung giao dịch game, giá bạc, điều kiện khóa vật phẩm, bình luận ghép đôi.
+
+Cơ chế:
+Người có tiền không chỉ mua vật; họ mua quyền bỏ qua thời gian, nợ và rủi ro mà người khác phải sống qua.
+
+Khoảng sáng:
+Độc giả mở bình chọn “bán kiếm hay bán thân”, Vân khóa/đề nghị xóa vì rẻ tiền; An đứng về cô.
+
+Câu hỏi:
+Bán một món đồ gắn với nghĩa vụ có phải bán cả món nợ cho người mua?
+
+Lựa chọn:
+Vô Danh chưa bán, yêu cầu kiểm tra điều kiện; An giữ nữ nhân vật độc lập.
+
+Lợi:
+Tăng căng thẳng và lấy lại nhịp đấu khẩu với Vân.
+
+Nợ:
+Độc giả bắt đầu gắn Vân với nữ nhân vật, ranh giới hình ảnh quay lại.
+
+Biến đổi:
+An–Vân mềm hơn qua việc cùng xử lý bình luận rẻ tiền.
+
+Tỷ trọng:
+A25–B55–C20.
+
+AI không được bịa:
+- Không tình dục hóa phú bà.
+- Không cho cô mê Vô Danh vô cớ.
+- Không để Vân ghen lộ liễu.
+
+Móc cuối:
+Vô Danh từ chối giá cao, nhưng ngay sau đó bị Hoàng Tuyền Lão Quái kéo xuống khu vực dưới cầu đá.
+
+Dữ liệu liên tục:
+Phú bà có mục tiêu bang, kiếm chưa bán, quan hệ Vân ấm nhẹ.
+
+------------------------------------------------------------
+CHƯƠNG 84 – XƯƠNG TRẮNG DƯỚI CẦU
+------------------------------------------------------------
+
+Mốc thời gian:
+Giữa cụm truyện lồng.
+
+Vị trí:
+Bước chuyển Vô Danh Truyền Kỳ từ hài sảng sang có lịch sử chết chóc thật.
+
+Chức năng duy nhất:
+Dùng cảnh dưới cầu đá và Hoàng Tuyền Lão Quái để cho thấy NPC không chỉ là máy giao nhiệm vụ.
+
+Trạng thái đầu:
+- Vô Danh bị kéo vào khu vực cũ.
+- Độc giả quen nhịp hài.
+- An đang chịu dư âm Tuấn Anh.
+- Vân nhạy với việc dùng cái chết làm chất liệu.
+
+Mục tiêu công khai:
+- Vô Danh: sống, tìm lối ra, hiểu Ấn Ký Hoàng Tuyền.
+- An: viết mất mát mà không mượn thẳng vụ trường.
+- Vân: xem tác giả có khai thác bi kịch rẻ.
+- Độc giả: biết lịch sử khu vực.
+
+Mục tiêu ngầm:
+- An muốn đặt cảm giác “người biến mất nhưng lịch trực vẫn chạy” vào truyện.
+- Vân sợ hắn đang dùng chuyện thật chưa được kể để làm chương hay.
+- An muốn chứng minh hư cấu có thể giữ thứ hiện thực chôn.
+
+Cảnh 1 – Dưới cầu:
+- Xương trắng có vật dụng, dấu hiệu nghề, tên mờ.
+- Vô Danh ban đầu nghĩ loot, sau nhận ra đây là người từng bị hệ thống nhiệm vụ bỏ quên.
+- Không miêu tả ghê rợn kéo dài.
+
+Cảnh 2 – Hoàng Tuyền Lão Quái:
+- Không chỉ ác; từng giữ cầu/thu phí hoặc bị biến bởi lời hứa nhiệm vụ.
+- Ấn Ký Hoàng Tuyền cho quyền nhưng giữ ký ức người chết.
+- Vô Danh phải chọn mang theo thứ nặng tinh thần.
+
+Cảnh 3 – Vân đọc bản nháp:
+- Cô hỏi cảnh lấy từ đâu.
+- An nói từ cảm giác thấy một cái tên bị xóa khỏi danh sách.
+- Không kể nguồn.
+- Vân hiểu liên quan vụ Tuấn Anh, hỏi gia đình có đồng ý không nếu nhận ra.
+- An nói không có chi tiết nhận diện.
+
+Cảnh 4 – Đăng:
+- Độc giả im hơn thường, có người kể người thân mất.
+- Long đọc xong không chửi ngay.
+- Huy đóng cửa sổ phòng.
+- Công lưu ý truyện đã đổi tông, cần giữ hậu quả lâu dài.
+
+Chi tiết:
+Cầu đá, xương, ấn ký, danh sách trực bị xóa, bản nháp.
+
+Cơ chế:
+Hư cấu có thể bảo tồn cảm giác một sự kiện bị xóa, nhưng người viết cũng có thể hưởng lợi từ nỗi đau không phải chỉ của mình.
+
+Khoảng sáng:
+Không ép hài. Chỉ dùng đoạn cuối Long lặng lẽ nhường máy để An viết tiếp.
+
+Câu hỏi:
+Viết từ bi kịch chung là tưởng niệm hay chiếm dụng, nếu người bị ảnh hưởng không biết?
+
+Lựa chọn:
+An bỏ mọi chi tiết nhận diện, giữ cảm giác và chủ đề.
+
+Lợi:
+Truyện trưởng thành, độc giả gắn bó hơn.
+
+Nợ:
+Vân thấy An dùng chữ để nói điều hắn không chịu đứng tên ngoài đời.
+
+Biến đổi:
+Huy nhận ra An có liên hệ sâu với truyện hơn bình thường nhưng chưa suy ra; Vân vừa phục vừa khó chịu.
+
+Tỷ trọng:
+A20–B25–C55.
+
+AI không được bịa:
+- Không đưa tên Tuấn Anh vào truyện.
+- Không để độc giả đoán vụ thật.
+- Không biến cảnh thành kinh dị câu khách.
+
+Móc cuối:
+Ấn Ký Hoàng Tuyền hiện một cái tên chưa từng có trong danh sách NPC: Vương Lâm.
+
+Dữ liệu liên tục:
+Truyện đổi tông, Ấn Ký Hoàng Tuyền, tên tương lai xuất hiện tự nhiên, Huy bắt đầu nghi nhẹ khả năng An liên quan truyện.
+
+------------------------------------------------------------
+CHƯƠNG 85 – ÔNG CHÚ SỐNG LÂU
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối cụm, sau khi chương dưới cầu được đón nhận.
+
+Vị trí:
+Khóa phần truyện 21–40 và khôi phục chất đời thường.
+
+Chức năng duy nhất:
+Cho Vân mô tả đúng tính cách Vô Danh như một nhân viên văn phòng và khiến An bị chạm vào quá khứ.
+
+Trạng thái đầu:
+- Truyện có lời khen về chiều sâu.
+- Long liên tục đoán tác giả từng đi làm.
+- Vân đã ấm lại nhưng vẫn chưa quên vụ trường.
+- An phải cân bằng học, công cụ, truyện.
+
+Mục tiêu công khai:
+- Vân: nhận xét nhân vật.
+- An: bảo vệ tính hợp lý.
+- Long: suy đoán đời tác giả.
+- Cả phòng: chuẩn bị kỳ kiểm tra.
+
+Mục tiêu ngầm:
+- Vân đang hỏi về An qua nhân vật.
+- An muốn được cô hiểu nhưng không lộ tuổi.
+- Long càng nói càng gần bí mật.
+- Huy quan sát phản ứng An.
+
+Cảnh 1 – Bình luận của Vân:
+- Vô Danh bị hành thì ghi sổ.
+- Có lợi mới mạo hiểm.
+- Không tin lời hứa miệng.
+- Luôn tính đường lui.
+- Cô nói đây là nhân viên văn phòng sống lâu, không phải thiếu niên nhiệt huyết.
+
+Cảnh 2 – An phản đòn:
+- Hỏi cô đang khen hay chửi.
+- Vân đáp “khen ông chú sống lâu”.
+- An nói sống lâu nhờ không tin người chấm điểm.
+- Câu vô tình nối trường học và quá khứ.
+
+Cảnh 3 – Trong phòng:
+- Long đọc bình luận, cười “tác giả chắc bị vợ bỏ”.
+- An ho sặc.
+- Công hỏi logic nào dẫn từ thù dai đến ly hôn.
+- Long bịa nguyên tiểu sử, sai gần hết nhưng trúng cảm giác cô độc.
+- Huy nhìn An lâu hơn một chút.
+
+Cảnh 4 – Chuẩn bị thi:
+- An tắt diễn đàn đúng giờ theo kỷ luật.
+- Vân nhắn “biết ngủ rồi à”.
+- Hắn trả lời “sống lâu”.
+- Không khí thân lại nhưng giữ vết nứt.
+
+Chi tiết:
+Bình luận, giáo trình, lịch thi, cửa sổ Yahoo, trà nguội.
+
+Cơ chế:
+Danh tiếng của một bút danh được xây từ những suy đoán; người sở hữu có thể lợi dụng hình tượng mà không nói dối trực tiếp.
+
+Khoảng sáng:
+Long dựng tiểu sử “ông chú ly hôn ba lần” và đòi cá cược.
+
+Câu hỏi:
+An có trách nhiệm sửa một hình tượng sai nếu chính hình tượng đó giúp người đọc tin hắn hơn?
+
+Lựa chọn:
+Không xác nhận, không phủ nhận tuổi; tiếp tục giữ bút danh.
+
+Lợi:
+Bảo toàn uy tín tác giả và quan hệ với độc giả.
+
+Nợ:
+Lời nói dối bằng để mặc ngày càng lớn; Vân sẽ cảm thấy bị điều khiển khi biết.
+
+Biến đổi:
+Vân và An trở lại nói chuyện tự nhiên, nhưng Huy bắt đầu thấy nhiều trùng hợp.
+
+Tỷ trọng:
+A45–B45–C10.
+
+AI không được bịa:
+- Không để Huy phát hiện ngay.
+- Không cho An kể kiếp trước.
+- Không nhồi tên tương lai liên tiếp.
+
+Móc cuối:
+Số lượt tải Vô Danh Convert tăng đột biến sau một bài giới thiệu, kéo theo một tin nhắn mới của Thiên Cơ: “Đã đến lúc nói chuyện nghiêm túc.”
+
+Dữ liệu liên tục:
+Truyện tới khoảng chương 40, danh tiếng bút danh tăng, Huy nghi nhẹ, Thiên Cơ tái thương lượng.
+
+SỔ TRẠNG THÁI SAU CỤM 5:
+- Vô Danh Truyền Kỳ đã tới khoảng chương 40, có chiều sâu hơn.
+- Vương Lâm xuất hiện như một tên tự nhiên, chưa có trò khoe tương lai.
+- Vân và An bớt lạnh nhưng món nợ vụ trường còn nguyên.
+- Long đọc và bình truyện ngay cạnh tác giả.
+- Huy bắt đầu cảm thấy An biết truyện quá rõ nhưng chưa có chứng cứ.
+- Công cụ dịch kéo lưu lượng mạnh, Thiên Cơ muốn ép hợp tác.
+
+============================================================
+CỤM 6 – DANH TIẾNG CỦA NGƯỜI VÔ DANH | CHƯƠNG 86–90
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 86 – HỢP TÁC ĐỂ CÙNG PHÁT TRIỂN
+------------------------------------------------------------
+
+Mốc thời gian:
+Giữa tháng 11 năm 2009.
+
+Vị trí:
+Thiên Cơ dùng quyền hiển thị và nhu cầu bản quyền để ép độc quyền.
+
+Chức năng duy nhất:
+Đặt đầy đủ đề nghị của Thiên Cơ và cho nhóm thấy cái giá của việc được nhìn thấy.
+
+Trạng thái đầu:
+- Công cụ và truyện tăng người dùng.
+- Diễn đàn là kênh lớn nhất.
+- Website riêng chưa có.
+- Thiên Cơ từng dìm bài và đề nghị độc quyền nhỏ.
+
+Mục tiêu công khai:
+- Thiên Cơ: ký thỏa thuận phân phối độc quyền công cụ/truyện trên diễn đàn.
+- An: giữ quyền đăng nơi khác.
+- Long: muốn ghim và lưu lượng.
+- Công: hỏi điều khoản.
+- Huy: lo chi phí tự làm kênh.
+
+Mục tiêu ngầm:
+- Thiên Cơ muốn biến nội dung miễn phí thành tài sản lưu lượng của mình.
+- An ghét bị nắm cổ nhưng cũng cần người dùng.
+- Long coi đây là cơ hội danh tiếng.
+- Công muốn chứng minh mọi chữ mơ hồ đều có giá.
+
+Cảnh 1 – Tin nhắn/cuộc trao đổi:
+- Thiên Cơ dùng từ “ưu tiên”, “bảo vệ”, “cùng phát triển”.
+- Đổi lại: ghim, banner, khu hỗ trợ, chống mạo danh.
+- Yêu cầu: đăng sớm độc quyền, quyền sửa tiêu đề, không phát bản mới ngoài trong một thời gian, chèn quảng cáo.
+
+Cảnh 2 – Nhóm mổ điều khoản:
+- Long thích ghim.
+- Huy hỏi nếu diễn đàn đóng thì dữ liệu đâu.
+- Công hỏi thời hạn, quyền chấm dứt, doanh thu quảng cáo.
+- Không có câu trả lời rõ vì đây chỉ là “thỏa thuận cộng đồng”.
+
+Cảnh 3 – An hỏi ngược:
+- Yêu cầu thử 30 ngày, không độc quyền mãi, dữ liệu tải thuộc nhóm, quyền giữ bản sao.
+- Thiên Cơ cười bảo nhóm sinh viên đang làm như công ty.
+- An nói chính vì chưa là công ty nên càng không có sức mất quyền.
+
+Cảnh 4 – Kết:
+- Thiên Cơ không từ chối thẳng.
+- Hắn ghim bài một đối thủ/công cụ khác ngay hôm sau.
+- Bài An trôi nhanh hơn.
+- Long bắt đầu thấy quyền lực hiển thị cụ thể.
+
+Chi tiết:
+Tin nhắn diễn đàn, banner, khu ghim, thống kê tải, bản điều khoản viết tay.
+
+Cơ chế:
+Nền tảng gọi độc quyền là bảo vệ và phân phối; người sáng tạo gọi quyền giữ bản sao là tự do. Cả hai đều cần nhau nhưng quyền mặc định nghiêng về người giữ lưu lượng.
+
+Khoảng sáng:
+Long đề nghị đáp lại bằng banner tự vẽ xấu đến mức không ai dám dùng.
+
+Câu hỏi:
+Có nên đổi quyền dài hạn lấy khả năng tiếp cận ngắn hạn khi chưa có kênh khác?
+
+Lựa chọn:
+Không ký điều kiện mơ hồ, đề nghị thử có thời hạn.
+
+Lợi:
+Giữ quyền phát hành.
+
+Nợ:
+Lượt hiển thị giảm, nhóm phải tự xây hạ tầng.
+
+Biến đổi:
+Long lần đầu hiểu “có cộng đồng” không đồng nghĩa “sở hữu cộng đồng”; Công có vai trò đàm điều khoản.
+
+Tỷ trọng:
+A20–B15–C65.
+
+AI không được bịa:
+- Không để Thiên Cơ nói “tao ép”.
+- Không cho diễn đàn xóa bài ngay.
+- Không khiến nhóm thắng.
+
+Móc cuối:
+An nói một câu rất đơn giản: “Tự làm trang riêng.”
+
+Dữ liệu liên tục:
+Điều khoản Thiên Cơ, bài giảm hiển thị, quyết định xây website.
+
+------------------------------------------------------------
+CHƯƠNG 87 – TÊN MIỀN VÀ MỘT THÁNG TIỀN ĂN
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngày nhóm bắt đầu dựng website riêng.
+
+Vị trí:
+Biến phản ứng kỹ thuật thành chi phí thật.
+
+Chức năng duy nhất:
+Cho nhóm mua tên miền, thuê hosting và phân chia chi phí/labor.
+
+Trạng thái đầu:
+- Quỹ nhóm chưa tồn tại.
+- Mỗi người có khả năng góp khác.
+- An còn nợ cha tiền máy.
+- Huy góp tiền ít nhất.
+- Website cần chứa chương, công cụ, hướng dẫn và xác thực bút danh.
+
+Mục tiêu công khai:
+- Nhóm: chọn tên miền, gói hosting, người đứng tên.
+- An: giữ quyền kiểm soát kỹ thuật.
+- Công: ghi ai góp gì.
+- Huy: không nhận phần miễn.
+- Long: muốn tên dễ nhớ.
+
+Mục tiêu ngầm:
+- An có thể tự trả phần lớn nhưng sợ biến website thành của riêng.
+- Huy sợ phần góp ít làm tiếng nói nhỏ.
+- Công muốn tách quyền sở hữu khỏi số tiền đơn giản.
+- Long muốn nhanh, không thích giấy.
+
+Cảnh 1 – So giá:
+- Tên miền, hosting, băng thông, dung lượng.
+- Gói rẻ có giới hạn và hỗ trợ kém.
+- Long muốn tên kêu, Công kiểm chính tả.
+- An tránh dùng tên thật hoặc bút danh quá lộ.
+
+Cảnh 2 – Góp:
+- An góp nhiều nhất tiền.
+- Long góp tiền từ game/việc nhỏ.
+- Công góp mức vừa.
+- Huy chỉ có phần nhỏ, đề nghị đổi bằng lắp đặt, backup và trực kỹ thuật.
+- An đồng ý nhưng Công bắt ghi giá trị công việc và quyền ngang ở sản phẩm chung.
+
+Cảnh 3 – Người đứng tên:
+- Tên miền phải đứng thông tin một người.
+- Cả nhóm nhìn An vì có tài khoản/kinh nghiệm.
+- Công nhắc đứng tên không đồng nghĩa sở hữu.
+- An chấp nhận ghi biên bản nội bộ, nhưng mật khẩu gốc vẫn do hắn giữ trước.
+
+Cảnh 4 – Thanh toán:
+- Sau khi trả, tiền còn lại của từng người ít đi rõ.
+- Huy tính tiền ăn tuần.
+- An đề nghị ứng việc sửa máy cho Huy, cậu nhận vì là việc đã có.
+- Website chưa chạy, chỉ có trang trắng.
+
+Chi tiết:
+Bảng giá hosting, tên miền .com/.net phù hợp, phiếu chuyển tiền, mật khẩu ghi kín, sổ góp.
+
+Cơ chế:
+Hạ tầng số trông vô hình nhưng có chủ đứng tên, hóa đơn và mật khẩu. Người đứng tên kỹ thuật dễ trở thành chủ quyền thực tế dù nhóm nói bình đẳng.
+
+Khoảng sáng:
+Long kiểm tra tên miền bằng cách đọc to, vô tình chọn một tên viết liền thành nghĩa tục nên bị loại.
+
+Câu hỏi:
+Quyền sở hữu nằm ở tiền góp, công việc, tên trên hóa đơn hay người giữ mật khẩu?
+
+Lựa chọn:
+Ghi thỏa thuận nội bộ về phần góp và quyền, nhưng An giữ tài khoản gốc để triển khai.
+
+Lợi:
+Có tên miền và hosting.
+
+Nợ:
+“Siêu quyền” kỹ thuật đầu tiên nằm trong tay An, chưa có người giám sát.
+
+Biến đổi:
+Huy được ghi công việc thành phần góp; Công bắt đầu vai trò kiểm soát quyền.
+
+Tỷ trọng:
+A35–B15–C50.
+
+AI không được bịa:
+- Không cho server riêng mạnh.
+- Không để website đẹp ngay.
+- Không cho Huy miễn góp mà không ghi giá trị.
+- Không dùng chuyển khoản online tiện như hiện nay.
+
+Móc cuối:
+Trang đầu tiên hiện dòng “Vô Danh – bản chính thức”, nhưng máy chủ sập sau vài chục lượt tải cùng lúc.
+
+Dữ liệu liên tục:
+Tên miền, hosting, phần góp, An giữ tài khoản gốc, trang còn sơ khai.
+
+------------------------------------------------------------
+CHƯƠNG 88 – WEBSITE SẬP LẦN ĐẦU
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngày công bố website.
+
+Vị trí:
+Cho nhóm đối mặt giới hạn băng thông và vận hành.
+
+Chức năng duy nhất:
+Khôi phục website sau đợt tải và đặt quy trình backup/phân phối file.
+
+Trạng thái đầu:
+- Hosting rẻ.
+- File công cụ tải nhiều.
+- Truyện và ảnh cùng dùng băng thông.
+- Huy chịu phần hạ tầng.
+- Người dùng quay lại diễn đàn chê website rác.
+
+Mục tiêu công khai:
+- Nhóm: đưa trang lên lại.
+- Huy: xác định nghẽn.
+- An: giảm tải.
+- Long: thông báo người dùng.
+- Công: ghi thời điểm và quyết định.
+
+Mục tiêu ngầm:
+- An muốn tự sửa nhanh, dễ giẫm vai Huy.
+- Huy sợ bị coi không đủ năng lực vì hạ tầng sập.
+- Long sợ mất mặt.
+- Công muốn không đổ lỗi người.
+
+Cảnh 1 – Sập:
+- Trang trả lỗi, tải chậm.
+- Long refresh liên tục làm nặng hơn.
+- An định vào sửa trực tiếp.
+- Huy yêu cầu dừng thay đổi để xem log.
+- An phải nhường quyền chuyên môn.
+
+Cảnh 2 – Phân tích:
+- File lớn và hotlink.
+- Một trang khác nhúng link trực tiếp.
+- Giới hạn đồng thời thấp.
+- Không phải tấn công.
+- Huy đề xuất mirror ở vài nơi, tách ảnh, giới hạn tải.
+
+Cảnh 3 – Truyền thông:
+- Long đăng thông báo nhận lỗi, không hứa giờ chính xác.
+- Một số người chửi, số khác gửi chỗ mirror.
+- Thiên Cơ mỉa nhẹ rằng tự làm hạ tầng không đơn giản.
+- An không đáp.
+
+Cảnh 4 – Lên lại:
+- Huy cấu hình, An sửa trang tải, Công kiểm link, Long hướng dẫn.
+- Trang hoạt động nhưng chậm.
+- Cả phòng ăn mì mừng.
+- An ghi quyền triển khai phải có log thay đổi.
+
+Chi tiết:
+Trang lỗi, log truy cập, băng thông, mirror, mì gói, đồng hồ đêm.
+
+Cơ chế:
+Tự chủ nền tảng không chỉ là rời người giữ cửa; nó chuyển toàn bộ chi phí vận hành và trách nhiệm về mình.
+
+Khoảng sáng:
+Long công bố “bảo trì chủ động” trước khi bị Công bắt sửa thành “sập do tính sai”.
+
+Câu hỏi:
+Có tự do nào không kèm nghĩa vụ duy trì thứ mình tự sở hữu?
+
+Lựa chọn:
+Để Huy dẫn xử lý hạ tầng, công khai lỗi.
+
+Lợi:
+Website trở lại và nhóm có quy trình vận hành đầu.
+
+Nợ:
+Chi phí băng thông tăng; danh tiếng buộc nhóm trực sự cố.
+
+Biến đổi:
+An học nhường chuyên môn cho Huy; Huy tự tin hơn.
+
+Tỷ trọng:
+A40–B15–C45.
+
+AI không được bịa:
+- Không gọi đây là DDoS.
+- Không nâng server thần tốc.
+- Không để website chạy hoàn hảo.
+
+Móc cuối:
+Một độc giả báo có người dùng nick Tiếu Hồng Trần nhắn riêng xin mã thẻ để “nâng máy chủ”.
+
+Dữ liệu liên tục:
+Mirror, log thay đổi, website hoạt động chậm, kẻ mạo danh xuất hiện.
+
+------------------------------------------------------------
+CHƯƠNG 89 – TIẾU HỒNG TRẦN GIẢ
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngay sau khi website ổn định.
+
+Vị trí:
+Buộc An thiết lập xác thực danh tính và quy tắc nhận tiền.
+
+Chức năng duy nhất:
+Ngăn kẻ mạo danh tiếp tục nhận thẻ và xử lý một nạn nhân đã mất tiền.
+
+Trạng thái đầu:
+- Kẻ giả dùng avatar/tên gần giống.
+- Ít nhất một độc giả gửi mã thẻ.
+- An từng nhận thẻ thật.
+- Website có thể làm trang xác minh.
+
+Mục tiêu công khai:
+- An: chứng minh tài khoản thật, ngăn lừa.
+- Nạn nhân: lấy lại tiền hoặc được giải thích.
+- Long: truy nick giả.
+- Công: thiết kế quy tắc.
+- Vân: giúp thông báo không đổ lỗi nạn nhân.
+
+Mục tiêu ngầm:
+- An xấu hổ vì danh tiếng mình tạo cơ hội lừa.
+- Long muốn săn người.
+- Công biết không thể hoàn tiền mọi trường hợp.
+- Vân sợ An dùng câu “ngu thì chịu”.
+
+Cảnh 1 – Xác minh vụ:
+- Kiểm tra ảnh chụp, thời gian, nick ký tự gần giống.
+- Mã đã dùng.
+- Không có cách lấy lại ngay.
+- Nạn nhân vừa giận vừa ngại vì bị lừa.
+
+Cảnh 2 – Cách phản ứng:
+- Long muốn đăng danh tính, nhưng chưa biết người thật.
+- An định viết thông báo cay.
+- Vân sửa giọng: nêu dấu hiệu, không mắng người bị lừa.
+- Công đề nghị mã xác thực công khai trên website và nguyên tắc không xin tiền riêng.
+
+Cảnh 3 – Xử lý nạn nhân:
+- An không chịu toàn bộ về pháp lý, nhưng có thể gửi tặng bản in/chương đặc biệt hoặc bù một phần nhỏ từ quỹ? Cần tránh tạo tiền lệ mua mọi lỗi. Tốt nhất: công khai đây không phải giao dịch của nhóm, hỗ trợ báo nick và tặng quyền tải/bản cảm ơn không quy tiền.
+- Nạn nhân chấp nhận không vui.
+- An thấy ranh giới trách nhiệm khó chịu.
+
+Cảnh 4 – Hệ thống:
+- Mã xác thực đổi theo ngày/phiên, danh sách tài khoản chính thức.
+- Không nhắn xin thẻ.
+- Mọi ủng hộ chỉ qua hướng dẫn công khai.
+- Vân nhận ra An phản bội là xây hệ thống.
+
+Chi tiết:
+Nick Unicode/ký tự gần giống, ảnh chat, mã thẻ, trang xác thực, thông báo.
+
+Cơ chế:
+Danh tiếng có thể bị người khác chiếm dụng. Hệ thống xác thực bảo vệ cộng đồng nhưng cũng tập trung quyền định nghĩa ai là “thật”.
+
+Khoảng sáng:
+Long thử tạo mười nick giống nhau để test, cuối cùng tự quên nick nào là của mình.
+
+Câu hỏi:
+Người tạo thương hiệu chịu trách nhiệm đến đâu khi kẻ khác dùng thương hiệu để lừa?
+
+Lựa chọn:
+Xây xác thực và quy tắc công khai, không đổ lỗi nạn nhân, không hứa hoàn tiền mọi vụ.
+
+Lợi:
+Giảm mạo danh, tăng uy tín website.
+
+Nợ:
+An càng tin hệ thống hơn quan hệ; tài khoản chính thức trở thành quyền lực.
+
+Biến đổi:
+Vân thấy An biết sửa giọng khi được nhắc; Công củng cố vai trò quy trình.
+
+Tỷ trọng:
+A25–B20–C55.
+
+AI không được bịa:
+- Không truy ra kẻ giả ngay.
+- Không cho công an giải quyết trong một chương.
+- Không hoàn tiền lớn vô điều kiện.
+- Không biến nạn nhân thành trò cười.
+
+Móc cuối:
+Vân nhắn riêng: “Mỗi lần bị ai phản bội, ông lại xây thêm một cái khóa. Đến lúc nào chính ông không mở nổi thì sao?”
+
+Dữ liệu liên tục:
+Trang xác thực, tài khoản chính thức, nguyên tắc không xin tiền riêng, vụ lừa chưa bắt được.
+
+------------------------------------------------------------
+CHƯƠNG 90 – NGƯỜI GIỮ MẬT KHẨU
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối học kỳ đầu năm nhất.
+
+Vị trí:
+Khóa cụm danh tiếng bằng vấn đề quyền kiểm soát nội bộ.
+
+Chức năng duy nhất:
+Phân quyền website lần đầu và làm lộ việc An đang giữ tài khoản gốc không bị giám sát.
+
+Trạng thái đầu:
+- Website có nội dung, tải phần mềm, xác thực.
+- An giữ mật khẩu tên miền/hosting.
+- Long cần đăng tin.
+- Huy cần cấu hình.
+- Công cần log.
+- Không ai từng bàn quyền khi một người bất đồng.
+
+Mục tiêu công khai:
+- Nhóm: phân tài khoản theo vai trò.
+- Long: quyền đăng và quản bình luận.
+- Huy: quyền máy chủ.
+- Công: quyền xem log/đối soát.
+- An: giữ an toàn.
+
+Mục tiêu ngầm:
+- An sợ người khác làm hỏng hệ thống, muốn quyền cuối.
+- Long muốn quyền đủ lớn để phản ứng nhanh.
+- Huy không muốn bị gọi mỗi lần cần restart.
+- Công nhận ra người giữ mật khẩu gốc có thể vượt mọi quy tắc.
+
+Cảnh 1 – Sự cố nhỏ:
+- Long sửa nhầm bài hoặc xóa bình luận.
+- Không có log rõ.
+- Mọi người tranh ai làm.
+- An dùng tài khoản gốc khôi phục, cho thấy hắn có quyền không ai biết hết.
+
+Cảnh 2 – Bảng quyền:
+- Long: nội dung, không cấu hình.
+- Huy: hạ tầng, không đọc tin riêng.
+- Công: log, danh sách phiên bản, không sửa nội dung.
+- An: code và quản trị cao.
+- Công hỏi ai log hành động của An.
+
+Cảnh 3 – Phản ứng:
+- An nói tài khoản gốc cần một người giữ, không thể đưa nhiều.
+- Công đề nghị niêm phong mật khẩu dự phòng hoặc hai người biết.
+- An trì hoãn vì “sau này”.
+- Huy không muốn tranh, Long tin An.
+
+Cảnh 4 – Đêm:
+- An đổi mật khẩu mạnh, cất trong file/giấy.
+- Hắn tự nhủ bảo vệ dự án.
+- Vân hỏi website ai sở hữu, An nói “bọn tôi”.
+- Nhưng thực tế chỉ hắn có thể lấy lại tất cả.
+
+Chi tiết:
+Tài khoản admin, log, giấy phân quyền, mật khẩu gốc, backup.
+
+Cơ chế:
+Quyền lực nội bộ đầu tiên thường xuất hiện dưới tên an toàn kỹ thuật. Người giữ khóa có thể thật sự đáng tin và vẫn là điểm không được kiểm soát.
+
+Khoảng sáng:
+Long đòi quyền “admin tối cao phụ trách vui vẻ”, Công ghi đúng nghĩa là quyền đăng tin.
+
+Câu hỏi:
+Niềm tin vào một người có thay thế được cơ chế giám sát khi người đó đang làm đúng?
+
+Lựa chọn:
+Phân quyền phần lớn nhưng giữ siêu quản trị cho mình, chưa cho giám sát.
+
+Lợi:
+Hệ thống an toàn, vận hành nhanh.
+
+Nợ:
+Lỗi quyền lực đầu tiên của An: tự đặt mình ngoài log.
+
+Biến đổi:
+Công ghi nhớ bất đồng; Long và Huy hiện vẫn đứng về An.
+
+Tỷ trọng:
+A30–B15–C55.
+
+AI không được bịa:
+- Không biến thành cãi nhau tan nhóm.
+- Không để An có ý định xấu.
+- Không cho Công giành quyền.
+
+Móc cuối:
+Huy nhận tin thầy Trịnh gọi cậu và một số sinh viên làm một dự án doanh nghiệp “có chứng nhận thực tập”.
+
+Dữ liệu liên tục:
+Phân quyền website, An giữ siêu quản trị, Công đã phản đối, dự án thầy Trịnh mở.
+
+SỔ TRẠNG THÁI SAU CỤM 6:
+- Website Vô Danh hoạt động, có tên miền/hosting, mirror, trang xác thực.
+- Huy phụ trách hạ tầng, Long nội dung/cộng đồng, Công log/quy trình, An code và siêu quản trị.
+- Thiên Cơ chưa có độc quyền, tiếp tục giảm hiển thị.
+- Kẻ mạo danh chưa bị tìm ra nhưng quy tắc nhận tiền đã rõ.
+- An bắt đầu có danh tiếng đủ tạo ảnh hưởng.
+- Thầy Trịnh gọi Huy vào dự án ngoài, mở mặt tối lớn tiếp theo.
+
+============================================================
+CỤM 7 – THẦY TRỊNH VÀ DỰ ÁN BÊN NGOÀI | CHƯƠNG 91–95
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 91 – CHỨNG NHẬN THỰC TẬP
+------------------------------------------------------------
+
+Mốc thời gian:
+Đầu học kỳ hai năm nhất, cuối năm 2009 hoặc đầu năm 2010.
+
+Vị trí trong arc:
+Thầy Trịnh chuyển từ việc vặt sang một dự án doanh nghiệp có giá trị thật.
+
+Chức năng duy nhất:
+Cho Huy nhận lời tham gia dự án vì chứng nhận, thiết bị và cơ hội, dù điều kiện tiền bạc không rõ.
+
+Trạng thái đầu chương:
+- Huy đã ở CLB hơn một tháng.
+- Có kỹ năng phần cứng và hạ tầng thực tế.
+- Thầy Trịnh tin cậu chăm chỉ.
+- Nhóm bốn người đang duy trì website.
+- Huy vẫn thiếu máy cá nhân và hồ sơ.
+
+Mục tiêu công khai:
+- Thầy Trịnh: tuyển sinh viên làm hệ thống cho doanh nghiệp quen.
+- Huy: có dự án thật và chứng nhận thực tập.
+- An: biết phạm vi, giờ và quyền ghi tên.
+- Long: xem đây là “kèo ngon”.
+- Công: yêu cầu điều khoản.
+
+Mục tiêu ngầm:
+- Thầy Trịnh cần nhân lực rẻ, linh hoạt.
+- Huy muốn chứng minh thời gian CLB không uổng.
+- An sợ Huy bị dùng nhưng cũng biết cơ hội thật.
+- Doanh nghiệp muốn sản phẩm giá thấp thông qua quan hệ trường.
+- Công muốn tránh nhóm lặp vụ website bị quỵt.
+
+Cảnh 1 – Buổi giới thiệu:
+- Thầy trình bày dự án quản lý/tin học hóa phù hợp năng lực sinh viên.
+- Hứa chứng nhận, thư giới thiệu, cơ hội thực tập.
+- Không nhắc lương, chỉ hỗ trợ ăn tối/đi lại “tùy tiến độ”.
+- Sinh viên nghe chữ doanh nghiệp và hồ sơ thì hào hứng.
+
+Cảnh 2 – Huy mang tin về:
+- Long chúc mừng.
+- Công hỏi ai ký chứng nhận, khi nào cấp, ai sở hữu code.
+- Huy khó chịu vì cảm giác bạn dội nước lạnh.
+- An hỏi Huy muốn gì nhất: tiền, kinh nghiệm hay giấy.
+- Huy chọn kinh nghiệm và giấy; câu trả lời khiến điều kiện mơ hồ tạm chấp nhận được.
+
+Cảnh 3 – Gặp đội:
+- Dự án có đàn anh giữ vai trò trưởng nhóm.
+- Sinh viên dùng máy cá nhân, làm sau giờ.
+- Yêu cầu bảo mật miệng.
+- Huy được giao hạ tầng và cài đặt, chưa chạm phần lõi.
+
+Cảnh 4 – Quyết định:
+- Huy nhận, đặt mốc phải có giấy xác nhận nhiệm vụ hoặc email giao việc.
+- Thầy bảo không cần câu nệ, nhưng vẫn cho đàn anh gửi email sau khi An/Huy hỏi lịch sự.
+- Đây là thắng nhỏ từ bài học cũ.
+
+Chi tiết vật chất:
+Phòng họp khoa, danh sách sinh viên, email giao việc, máy cá nhân, giấy hứa chứng nhận.
+
+Cơ chế xã hội:
+“Cơ hội” có giá trị thật, nên nó trở thành phương tiện trả công dễ được chấp nhận nhất với sinh viên không có lựa chọn.
+
+Khoảng sáng:
+Long đòi Huy sau này ký chứng nhận cho cậu “đã hỗ trợ tinh thần”, bị Công hỏi mã nhiệm vụ.
+
+Câu hỏi:
+Nếu người tham gia tự nguyện đổi công lấy hồ sơ, đó còn là bóc lột không?
+
+Lựa chọn của An:
+Không cản Huy; giúp cậu khóa mục tiêu và yêu cầu dấu vết giao việc.
+
+Lợi trước mắt:
+Huy vào dự án thật, có cơ hội học.
+
+Nợ về sau:
+Huy đầu tư nhiều thời gian dựa trên lời hứa chưa có điều khoản trả công và ghi tên.
+
+Biến đổi quan hệ:
+An tôn trọng quyền chọn của Huy hơn Quyển I; Công vẫn bị xem là người làm mất hứng nhưng hữu ích.
+
+Tỷ trọng:
+A30–B15–C55.
+
+AI không được bịa:
+- Không để hợp đồng rõ ngay.
+- Không cho Huy được vị trí lõi ngay.
+- Không biến thầy Trịnh thành kẻ lừa cười ác.
+
+Móc cuối:
+Email giao việc đến lúc gần nửa đêm, kèm dòng “cố gắng xong trước sáng mai để kịp bên đối tác xem”.
+
+Dữ liệu liên tục:
+Mục tiêu giấy chứng nhận, email đầu tiên, đội dự án, chưa có lương.
+
+------------------------------------------------------------
+CHƯƠNG 92 – MÁY CÁ NHÂN, VIỆC CỦA DỰ ÁN
+------------------------------------------------------------
+
+Mốc thời gian:
+Hai tuần đầu dự án.
+
+Vị trí:
+Cho chi phí dự án bị chuyển sang sinh viên.
+
+Chức năng duy nhất:
+Thể hiện sinh viên dùng máy, điện, mạng và thời gian riêng để hoàn thành việc ngoài.
+
+Trạng thái đầu:
+- Huy làm đêm.
+- Website nhóm vẫn cần Huy.
+- Bài học dồn.
+- Dự án thay yêu cầu liên tục.
+
+Mục tiêu công khai:
+- Huy: hoàn thành hạ tầng.
+- Đàn anh: giao bản demo.
+- An: giữ website không sập.
+- Công: ghi giờ và thay đổi.
+- Long: hỗ trợ đồ ăn/quan hệ.
+
+Mục tiêu ngầm:
+- Huy muốn được đánh giá “chịu khó”.
+- Đàn anh muốn đẩy rủi ro xuống dưới.
+- An khó chịu vì mất người làm website nhưng không muốn ích kỷ.
+- Công thấy yêu cầu trượt phạm vi.
+- Long tin làm càng nhiều càng được thầy nhớ.
+
+Cảnh 1 – Ca đêm:
+- Huy mang máy/cấu hình về ký túc.
+- Dùng đường mạng chập, phải thử nhiều lần.
+- Máy cá nhân An hoặc máy mượn bị dùng cho build/test.
+- Không có khoản hao mòn.
+
+Cảnh 2 – Yêu cầu đổi:
+- Đối tác đổi địa chỉ, giao diện, quyền.
+- Đàn anh chuyển tiếp không thương lượng.
+- Công giúp Huy lập bảng thay đổi, nhưng dự án không có người ký nhận.
+- Huy bảo làm trước đã.
+
+Cảnh 3 – Xung đột phòng:
+- Long cần máy chơi/kiểm cộng đồng.
+- An cần viết/code.
+- Huy cần build.
+- Ổ điện và lịch máy từ Chương 61 quay lại.
+- An ưu tiên Huy vì deadline, nhưng tự thức muộn bù việc mình.
+
+Cảnh 4 – Cái giá:
+- Huy ngủ trong giờ học.
+- Bữa ăn bị bỏ.
+- Thầy Trịnh khen tinh thần cống hiến trước lớp/đội.
+- Lời khen khiến Huy vui, dù không bù chi phí.
+
+Chi tiết:
+Laptop/máy bàn dùng chung, đường mạng, log build, email đổi yêu cầu, mì nguội.
+
+Cơ chế:
+Tổ chức ngoài chuyển chi phí tài sản và sức khỏe sang sinh viên vì họ không ghi hóa đơn cho thứ mình đang dùng để “học”.
+
+Khoảng sáng:
+Long dán nhãn máy theo giờ như bến xe; cuối cùng chính cậu đọc nhầm lịch.
+
+Câu hỏi:
+Một lời khen có thể là phần thưởng thật về tinh thần, nhưng có được dùng thay mọi chi phí khác không?
+
+Lựa chọn:
+An nhường máy và nhận phần website của Huy tạm thời, nhưng yêu cầu Huy tiếp tục lưu giờ.
+
+Lợi:
+Dự án chạy, Huy được tin.
+
+Nợ:
+An tự ôm thêm việc; mô hình “trụ cột” kiếp trước trở lại dưới dạng tình bạn.
+
+Biến đổi:
+Huy biết ơn bằng hành động nhưng không nói; An bắt đầu chấp nhận cả nhóm chạy theo deadline bên ngoài.
+
+Tỷ trọng:
+A45–B15–C40.
+
+AI không được bịa:
+- Không cho dự án thành công lớn ngay.
+- Không để Huy ngất.
+- Không biến đàn anh ác rõ.
+
+Móc cuối:
+Bản demo gần xong, đàn anh gửi một file bàn giao mà phần tác giả chỉ ghi tên thầy Trịnh và doanh nghiệp.
+
+Dữ liệu liên tục:
+Giờ làm, chi phí máy, thay đổi yêu cầu, file bàn giao không có tên sinh viên.
+
+------------------------------------------------------------
+CHƯƠNG 93 – TÊN BIẾN KHỎI HỒ SƠ
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngày nhóm phát hiện hồ sơ bàn giao.
+
+Vị trí:
+Chạm thẳng quyền tác giả/công lao trong môi trường học thuật–dự án.
+
+Chức năng duy nhất:
+Buộc Huy lựa chọn có đòi ghi tên hay không.
+
+Trạng thái đầu:
+- Huy và sinh viên làm phần lớn việc.
+- Hồ sơ chính không ghi tên.
+- Chứng nhận chưa cấp.
+- Huy cần điểm/quan hệ.
+
+Mục tiêu công khai:
+- Huy: hỏi tên nhóm.
+- Đàn anh: giải thích hồ sơ đại diện.
+- An: giữ bằng chứng.
+- Long: muốn làm lớn.
+- Công: định nghĩa yêu cầu tối thiểu.
+
+Mục tiêu ngầm:
+- Huy sợ bị loại khỏi cơ hội.
+- Đàn anh cũng bị thầy/doanh nghiệp ép, không có quyền đầy đủ.
+- An muốn đối đầu thay bạn.
+- Long muốn dùng cộng đồng để gây áp lực.
+- Công muốn văn bản ghi đóng góp.
+
+Cảnh 1 – Huy hỏi:
+- Đàn anh nói hồ sơ chỉ ghi đơn vị/chủ nhiệm, sinh viên sẽ có chứng nhận riêng.
+- Huy hỏi chứng nhận ghi công việc gì.
+- Câu trả lời mơ hồ.
+- Không ai nói “ăn cắp”.
+
+Cảnh 2 – Phòng tranh cãi:
+- Long muốn đăng ảnh commit/file.
+- Công đề nghị yêu cầu ba thứ: danh sách đóng góp, chứng nhận cụ thể, quyền dùng phần mình làm làm portfolio.
+- Huy chỉ muốn yên, sợ thầy ghét.
+- An nói nếu không hỏi bây giờ, sau bàn giao không còn đòn bẩy.
+
+Cảnh 3 – Huy phản ứng:
+- Cậu cáu với An: người chịu điểm và quan hệ là cậu, không phải An.
+- An im, nhận mình đang quyết thay.
+- Huy đồng ý lưu bằng chứng nhưng chưa đối đầu.
+
+Cảnh 4 – Bằng chứng:
+- Sao lưu email, phiên bản, commit/timestamp, ảnh cấu hình.
+- Không lấy dữ liệu khách trái phép; chỉ giữ phần chứng minh công.
+- Công lập bảng người làm.
+- Huy ký/ghi nhận nội bộ.
+
+Chi tiết:
+Hồ sơ bàn giao, chứng nhận mẫu, commit, email, USB backup.
+
+Cơ chế:
+Công lao tập thể dễ bị quy về người đứng đầu vì chỉ người đó có tư cách ký. Chứng nhận riêng có thể thay tên công khai nhưng giá trị thấp hơn quyền sở hữu thành quả.
+
+Khoảng sáng:
+Long đề nghị ghi chức danh “Giám đốc thức đêm” cho Huy, giúp hạ nhiệt sau cãi.
+
+Câu hỏi:
+Bạn bè có quyền ép một người đấu tranh cho công lao của chính họ không?
+
+Lựa chọn:
+An lùi khỏi quyết định thay Huy; chỉ giúp giữ bằng chứng và chuẩn bị phương án.
+
+Lợi:
+Huy giữ quyền chọn, bằng chứng không mất.
+
+Nợ:
+Nếu trì hoãn, vị thế thương lượng giảm; An cảm thấy bất lực và muốn tìm đòn bẩy riêng.
+
+Biến đổi:
+An–Huy có xung đột thật đầu tiên; Công trở thành người trung gian bằng yêu cầu cụ thể.
+
+Tỷ trọng:
+A25–B25–C50.
+
+AI không được bịa:
+- Không để Huy hèn hay vô ơn.
+- Không cho Long đăng trái ý ngay.
+- Không có hợp đồng tác quyền hoàn chỉnh.
+
+Móc cuối:
+An nhìn số lượt tải Vô Danh Convert và nhận ra thầy Trịnh đang muốn dùng chính công cụ ấy trong dự án.
+
+Dữ liệu liên tục:
+Bằng chứng đóng góp, Huy chưa đối đầu, thầy/dự án cần công cụ nhóm.
+
+------------------------------------------------------------
+CHƯƠNG 94 – SINH VIÊN ĐỪNG TÍNH TOÁN QUÁ SỚM
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuộc gặp giữa An, Huy và thầy Trịnh.
+
+Vị trí:
+An dùng nhu cầu công cụ làm đòn bẩy thương lượng.
+
+Chức năng duy nhất:
+Đưa ra đề nghị hợp đồng sử dụng công cụ với phí tượng trưng và ghi tên, rồi bị thầy bác bằng đạo lý cống hiến.
+
+Trạng thái đầu:
+- Dự án muốn tích hợp/dùng Vô Danh Convert hoặc module liên quan.
+- Công cụ thuộc nhóm, có lịch sử công khai.
+- Huy chưa được ghi tên.
+- An có danh tiếng nhỏ nhưng thầy chưa biết bút danh đầy đủ.
+
+Mục tiêu công khai:
+- An: cho dùng với điều kiện ghi tên nhóm và phí/biên bản.
+- Thầy Trịnh: dùng thuận lợi, giữ quyền chủ nhiệm.
+- Huy: không bị xem là chống thầy.
+- Công không đi nhưng chuẩn bị điều khoản.
+
+Mục tiêu ngầm:
+- An muốn dùng quyền sở hữu để trả món công lao.
+- Thầy thấy sinh viên đang thách thức thứ bậc và lo dự án chậm.
+- Huy muốn kết quả nhưng sợ An nói quá.
+- An cũng muốn nếm cảm giác người có quyền phải cần mình.
+
+Cảnh 1 – Đề nghị:
+- An nói rất lịch sự, đưa một trang: phạm vi dùng, không chuyển giao, phí tượng trưng, ghi tên nhóm kỹ thuật.
+- Không tố cáo đạo đức.
+- Thầy bất ngờ vì sinh viên năm nhất nói như nhà cung cấp.
+
+Cảnh 2 – Lời khuyên:
+- Thầy kể sinh viên nên tích lũy, đừng tính từng đồng.
+- Nói tên thầy và dự án sẽ mở cửa cho các em.
+- Có phần thật: thư giới thiệu của ông có giá.
+- Nhưng yêu cầu của An không chỉ tiền mà là tên.
+
+Cảnh 3 – Căng:
+- An nói chậm: miễn phí được, nhưng miễn phí không đồng nghĩa vô danh.
+- Thầy hỏi công cụ viết bằng tài nguyên trường không; An chứng minh làm ở phòng, máy riêng, lịch sử.
+- Huy căng, định dừng.
+- Thầy hoãn, không đồng ý.
+
+Cảnh 4 – Ra ngoài:
+- Huy trách An đẩy cậu vào thế khó.
+- An đáp nếu thầy cần công cụ, đây là lúc duy nhất có thể hỏi.
+- Hai người không hòa ngay.
+- Công xem lại và nói An đúng điều khoản nhưng sai vì dùng Huy làm cầu mà chưa thống nhất mức rủi ro.
+
+Chi tiết:
+Mẫu một trang, lịch sử phiên bản, phòng thầy, cốc trà, USB.
+
+Cơ chế:
+Người có danh tiếng thể chế dùng “cơ hội” làm tiền tệ; người có sản phẩm số dùng quyền từ chối làm đòn bẩy. Xung đột là hai loại tài sản vô hình.
+
+Khoảng sáng:
+Long chờ ngoài, định đóng vai trợ lý nhưng bị bảo vệ hỏi thẻ và phải đi mua nước.
+
+Câu hỏi:
+An đang bảo vệ công sức chung hay dùng công cụ chung để thắng một cuộc đấu quyền lực của riêng mình?
+
+Lựa chọn:
+Không cấp quyền dùng khi chưa ghi điều kiện; chấp nhận quan hệ căng.
+
+Lợi:
+Thầy chưa thể lấy công cụ miễn phí như mặc định.
+
+Nợ:
+Huy bị kẹt giữa nhóm và thầy; An phải tìm sức ép khác.
+
+Biến đổi:
+An–Huy lạnh; thầy Trịnh bắt đầu coi An là người có thể gây khó.
+
+Tỷ trọng:
+A20–B20–C60.
+
+AI không được bịa:
+- Không để An xúc phạm thầy.
+- Không cho thầy nhận tiền lộ liễu.
+- Không cho Huy lập tức đứng về An.
+
+Móc cuối:
+Một trang công nghệ nhỏ xin phỏng vấn nhóm làm Vô Danh Convert sau khi công cụ vượt mốc tải đáng kể.
+
+Dữ liệu liên tục:
+Đề nghị một trang bị hoãn, thầy cần công cụ, quan hệ An–Huy căng, cơ hội truyền thông.
+
+------------------------------------------------------------
+CHƯƠNG 95 – QUY TẮC MỀM ĐI
+------------------------------------------------------------
+
+Mốc thời gian:
+Tuần sau cuộc gặp.
+
+Vị trí:
+Khóa cụm bằng thắng lợi nửa vời nhờ danh tiếng và lợi ích.
+
+Chức năng duy nhất:
+Cho An dùng bài phỏng vấn/cộng đồng khiến dự án cần nhóm hơn, buộc thầy ghi tên nhưng vẫn không trả đủ.
+
+Trạng thái đầu:
+- Trang công nghệ muốn viết về công cụ sinh viên.
+- Website có độc giả.
+- Dự án doanh nghiệp sắp demo.
+- Thầy chưa có giải pháp thay thế công cụ.
+
+Mục tiêu công khai:
+- Nhóm: trả lời phỏng vấn đúng.
+- An: đưa lịch sử bốn người và nguyên tắc tác quyền.
+- Thầy: tránh bài báo khiến dự án trông như dùng chùa.
+- Huy: giữ quan hệ và được ghi công.
+- Vân: giúp An không biến bài thành tố cáo.
+
+Mục tiêu ngầm:
+- An muốn tạo sức ép mà không gọi là sức ép.
+- Thầy muốn kiểm soát hình ảnh.
+- Huy vừa giận An vừa cần kết quả.
+- Vân thấy hắn đang học dùng dư luận từ bóng tối sáng ra.
+
+Cảnh 1 – Chuẩn bị bài:
+- Vân/biên tập viên hỏi ai làm gì, nguồn tài nguyên, giấy phép.
+- Công đưa timeline.
+- Huy ban đầu không muốn nói tên, sau đồng ý ghi vai trò thật.
+- Long muốn kể vụ bị ăn cắp, bị cắt bớt.
+
+Cảnh 2 – Thầy liên hệ:
+- Không đe; ông đề nghị “thống nhất thông tin”.
+- Đưa phương án ghi tên nhóm sinh viên trong phụ lục/chứng nhận và hỗ trợ một khoản nhỏ.
+- Phí sử dụng công cụ thấp hơn đề nghị, có thể gọi là hỗ trợ.
+
+Cảnh 3 – Thương lượng:
+- An ưu tiên tên và quyền portfolio.
+- Huy yêu cầu chứng nhận cụ thể.
+- Thầy giữ tên chủ nhiệm chính.
+- Hai bên đạt thỏa thuận không hoàn hảo.
+- Không ai xin lỗi.
+
+Cảnh 4 – Hậu vị:
+- Bài phỏng vấn đăng, không tố thầy.
+- Huy được ghi tên, nhận giấy/hỗ trợ ít.
+- An cảm thấy thỏa mãn khi người giữ cửa phải đổi thái độ sau khi biết danh tiếng.
+- Vân nhắn: “Ông vừa dùng thứ mình có để làm quy tắc mềm đi.”
+- An đáp “ít nhất nó đã mềm”.
+
+Chi tiết:
+Bài phỏng vấn, phụ lục tên, giấy chứng nhận, khoản hỗ trợ, website.
+
+Cơ chế:
+Danh tiếng không xóa bất công; nó làm chi phí đối xử bất công với một số người tăng lên. Người không có danh tiếng vẫn ở vị trí cũ.
+
+Khoảng sáng:
+Long in bài phỏng vấn dán phòng, tự khoanh tên mình to nhất; Công bắt sửa vì vai trò bị phóng đại.
+
+Câu hỏi:
+Một chiến thắng dựa vào khả năng gây tiếng có phải công bằng, hay chỉ là nhóm An đã trở thành người khó bị bắt nạt hơn?
+
+Lựa chọn:
+Nhận thỏa thuận nửa vời, không tiếp tục làm lớn.
+
+Lợi:
+Tên sinh viên được ghi, Huy có chứng nhận và khoản hỗ trợ, nhóm giữ quyền công cụ.
+
+Nợ:
+An thích cảm giác dùng danh tiếng để bẻ luật; thầy Trịnh biết cách phải đối xử khác với nhóm có tiếng, không phải với mọi sinh viên.
+
+Biến đổi:
+An–Huy hòa lại nhưng Huy nhắc lần sau phải hỏi cậu trước; Vân nhận ra An đang học quyền lực.
+
+Tỷ trọng:
+A25–B20–C55.
+
+AI không được bịa:
+- Không trả đủ theo thị trường.
+- Không cho thầy mất mặt công khai.
+- Không để mọi sinh viên được lợi theo.
+- Không biến bài báo viral lớn.
+
+Móc cuối:
+Trong lúc ăn mừng nhỏ, Tiếu Hồng Trần nhắn Vân: “Mai tôi thi, tối nay đừng réo chương.” Rồi hắn nhận ra mình vừa viết “tôi thi”.
+
+Dữ liệu liên tục:
+Tên nhóm được ghi, giấy chứng nhận Huy, khoản hỗ trợ thấp, An có khoái cảm quyền lực đầu tiên, lỡ lời “mai thi”.
+
+SỔ TRẠNG THÁI SAU CỤM 7:
+- Huy đã làm dự án ngoài, được ghi tên và chứng nhận nhờ sức ép danh tiếng nhưng tiền thấp.
+- Thầy Trịnh chưa bị đánh bại; ông chỉ đối xử khác với nhóm có đòn bẩy.
+- An đã dùng cộng đồng/truyền thông để thương lượng thành công.
+- An và Huy thống nhất lần sau phải bàn mức rủi ro trước.
+- Vân nhìn thấy An bắt đầu thích khả năng làm quy tắc mềm đi.
+- An vừa để lộ mình là người đang đi học.
+
+============================================================
+CỤM 8 – VÂN NGHI NGỜ | CHƯƠNG 96–100
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 96 – MAI TÔI THI
+------------------------------------------------------------
+
+Mốc thời gian:
+Đêm trước bài kiểm tra của An.
+
+Vị trí:
+Dấu vết đầu tiên trực tiếp khiến Vân nghi tuổi và thân phận.
+
+Chức năng duy nhất:
+Cho An chữa lời lỡ vụng về, làm sự nghi ngờ tăng thay vì xóa.
+
+Trạng thái đầu:
+- Vân tin Tiếu Hồng Trần là người lớn từng đi làm.
+- An vừa nhắn “mai tôi thi”.
+- Hai người thân đủ để cô không bỏ qua.
+- An đang ở phòng có ba bạn.
+
+Mục tiêu công khai:
+- Vân: hỏi thi gì.
+- An: chữa lời.
+- Long: chen vào đọc tin/đòi máy.
+- An: ngủ đúng giờ.
+
+Mục tiêu ngầm:
+- Vân muốn thử xem hắn nói dối ra sao.
+- An sợ hình tượng sụp hơn sợ mất độc giả.
+- Hắn cũng hơi muốn bị biết, nhưng muốn tự chọn lúc.
+- Long vô tình tăng áp lực.
+
+Cảnh 1 – Câu hỏi:
+- Vân trả lời ngay: “Thi gì?”
+- An gõ “coi thi”, nói người quen nhờ trông.
+- Cô hỏi người viết truyện làm nghề gì mà được coi thi.
+- Hắn chuyển sang nói chính tả do bàn phím.
+
+Cảnh 2 – Thử phản ứng:
+- Vân không buộc tội, hỏi giờ, môn, địa điểm theo kiểu đùa.
+- An né bằng câu “thi lòng kiên nhẫn”.
+- Cô nhắn “trượt rồi”.
+- Không khí vui nhưng có lưỡi.
+
+Cảnh 3 – Phòng:
+- Long hỏi ai khiến An nhìn màn hình như đang thi vấn đáp.
+- Huy/Công đang học.
+- Long buột miệng “mai cả bọn thi môn...” gần máy.
+- An tắt mic/không có voice, nhưng Vân thấy hắn trả lời chậm.
+
+Cảnh 4 – Kết:
+- An đóng Yahoo đi học.
+- Vân gửi: “Ngủ đi, sinh viên già.”
+- Hắn không biết cô đùa hay kết luận.
+- Điểm đáng chú ý là hắn không sửa “sinh viên”.
+
+Chi tiết:
+Yahoo, bàn phím, lịch thi, phòng ký túc, tin nhắn.
+
+Cơ chế:
+Một lời nói dối muốn tồn tại cần thêm nhiều lời giải thích; người nói bắt đầu điều chỉnh cả môi trường quanh mình.
+
+Khoảng sáng:
+Long nghĩ An đang tán cô giáo, dựng đủ kịch bản.
+
+Câu hỏi:
+An giữ bí mật để bảo vệ riêng tư hay để kiểm soát tình cảm Vân dành cho hình tượng?
+
+Lựa chọn:
+Tiếp tục chữa, không thú nhận.
+
+Lợi:
+Bí mật chưa vỡ.
+
+Nợ:
+Vân chính thức nghi hắn là sinh viên hoặc có người đại diện trẻ.
+
+Biến đổi:
+Vân chuyển từ tin sang điều tra nhẹ; An căng hơn khi chat trong phòng.
+
+Tỷ trọng:
+A30–B60–C10.
+
+AI không được bịa:
+- Không để Vân khẳng định ngay.
+- Không cho Long đọc nội dung riêng.
+- Không thú nhận.
+
+Móc cuối:
+Ngày hôm sau An gửi ảnh lỗi phần mềm cho Vân, quên rằng góc ảnh có thư mục mang tên môn học Bách Khoa.
+
+Dữ liệu liên tục:
+Vân dùng biệt danh “sinh viên già”, An không phủ nhận rõ, ảnh sắp lộ.
+
+------------------------------------------------------------
+CHƯƠNG 97 – THƯ MỤC BÁCH KHOA
+------------------------------------------------------------
+
+Mốc thời gian:
+Sau bài kiểm tra.
+
+Vị trí:
+Dấu vết kỹ thuật thứ hai.
+
+Chức năng duy nhất:
+Cho Vân thấy tên thư mục/môn học và buộc An dựng nhân vật “người đánh máy sinh viên”.
+
+Trạng thái đầu:
+- Ảnh màn hình chứa đường dẫn/thư mục.
+- Vân biết một ít khu trường.
+- An đang mệt, dễ sai.
+- Người dùng hỗ trợ công cụ có thể dùng máy An.
+
+Mục tiêu công khai:
+- Vân: hỏi ảnh từ máy ai.
+- An: giải thích.
+- Công: xử lý lỗi thật.
+- Huy/Long: không biết chuyện.
+
+Mục tiêu ngầm:
+- Vân muốn xác nhận có người trẻ sau bút danh.
+- An muốn tách “tác giả ông chú” và “người đánh máy sinh viên”.
+- Hắn biết lời này có thể kéo dài nhưng vẫn chọn vì cho phép giữ cả hai.
+- Vân vừa khó chịu vừa thấy trò điều tra thú vị.
+
+Cảnh 1 – Phát hiện:
+- Vân khoanh vùng thư mục tên môn/khoa.
+- Hỏi thẳng “ông học lại đại học à?”
+- An nói máy của người đánh máy/biên tập viên.
+- Cô hỏi sao người đó dùng cùng Yahoo và file riêng.
+
+Cảnh 2 – Dựng câu chuyện:
+- An nói tác giả gửi bản, sinh viên đánh máy/đăng.
+- Không bịa tên cụ thể để tránh thêm tầng.
+- Vân hỏi cô đang nói với ai.
+- An đáp “người trả lời được”.
+- Câu thông minh nhưng làm cô lạnh.
+
+Cảnh 3 – Công việc thật chen vào:
+- Công gọi An kiểm lỗi.
+- Hắn gửi nhầm một từ/câu từ cuộc nói chuyện nhóm.
+- Vân nhận ra giọng người chat và giọng tác giả liền nhau.
+- Không đủ bằng chứng, nhưng mô hình “đại diện” yếu.
+
+Cảnh 4 – Vân lùi:
+- Cô nói tạm tin.
+- Sau đó hỏi giờ sinh viên đánh máy thường ở quán nào.
+- An hiểu cô bắt đầu gom địa điểm.
+- Hắn xóa metadata/ảnh kỹ hơn từ đây.
+
+Chi tiết:
+Ảnh màn hình, tên thư mục môn, đường dẫn Windows XP, Yahoo dùng chung.
+
+Cơ chế:
+Metadata và nền làm việc để lộ danh tính dù nội dung được kiểm soát. Càng xây lớp đại diện, quyền biết của người đối thoại càng bị giới hạn.
+
+Khoảng sáng:
+Long hỏi vì sao An đổi tên thư mục thành “Tài liệu người già”, Công tưởng quy chuẩn mới.
+
+Câu hỏi:
+Vân đang xâm phạm riêng tư hay đang tự vệ trước một mối quan hệ được xây bằng thông tin lệch?
+
+Lựa chọn:
+Dựng “người đánh máy sinh viên”, tăng lớp che.
+
+Lợi:
+Duy trì hình tượng tác giả lớn tuổi.
+
+Nợ:
+Khi lộ, Vân sẽ không chỉ giận vì tuổi mà vì bị buộc nói chuyện với một nhân vật giả.
+
+Biến đổi:
+Vân chưa bỏ nhưng chuyển sang cảnh giác; An bắt đầu dọn dấu vết có hệ thống.
+
+Tỷ trọng:
+A25–B65–C10.
+
+AI không được bịa:
+- Không để ảnh lộ tên Lưu An rõ.
+- Không cho Vân tra ra ngay.
+- Không dùng công nghệ giám định hiện đại.
+
+Móc cuối:
+Vân đề nghị voice chat để bàn một chương dài, nói “đỡ phải qua người đánh máy”.
+
+Dữ liệu liên tục:
+Câu chuyện người đánh máy, Vân biết liên quan Bách Khoa, đề nghị voice.
+
+------------------------------------------------------------
+CHƯƠNG 98 – GIỌNG ÔNG CHÚ
+------------------------------------------------------------
+
+Mốc thời gian:
+Voice chat đầu tiên.
+
+Vị trí:
+Cho hình tượng bút danh va vào cơ thể thật qua giọng nói.
+
+Chức năng duy nhất:
+Tạo một cảnh vừa hài vừa căng, khiến Vân chắc chắn người chat rất trẻ.
+
+Trạng thái đầu:
+- Micro chất lượng kém.
+- Phòng ký túc có người.
+- An định hạ giọng.
+- Vân đã chuẩn bị câu hỏi.
+
+Mục tiêu công khai:
+- Hai người: sửa chương.
+- An: giữ hình tượng.
+- Vân: xác định ai đang nói.
+- Long/Huy/Công: sinh hoạt bình thường.
+
+Mục tiêu ngầm:
+- An muốn được nghe giọng cô nhưng sợ bị nghe giọng mình.
+- Vân tò mò và hơi tức.
+- An dùng hài để câu giờ.
+- Vân muốn xem hắn có tự thú khi bị bóc.
+
+Cảnh 1 – Bắt đầu:
+- Âm thanh rè, chào nhau ngượng.
+- An cố hạ giọng quá mức.
+- Vân im vài giây rồi hỏi hắn đau họng hay đang đóng kịch.
+- Hắn nói micro làm méo.
+
+Cảnh 2 – Tiếng nền:
+- Long hét chuyện game.
+- Công nhắc bài.
+- Huy gọi tên An? Cần tránh lộ tên; có thể gọi “mày/ông chú”.
+- Vân nghe rõ không khí ký túc.
+- An đổ cho người đánh máy đang ở cạnh.
+
+Cảnh 3 – Vân cười:
+- Cô yêu cầu “ông chú thật” nói một câu.
+- An phản đòn hỏi cô có bao nhiêu người cùng viết blog.
+- Hai bên cãi chương, giọng tự nhiên của An trở lại.
+- Vân nhận ra cùng một nhịp nói với chữ.
+
+Cảnh 4 – Kết:
+- Vân không ép.
+- Gọi hắn “ông chú tuổi thanh niên”.
+- An thấy nhẹ vì cô vẫn ở lại, nhưng hiểu cô không tin.
+- Sau cuộc gọi, Long hỏi cô nào khiến An giả giọng như phát thanh.
+
+Chi tiết:
+Yahoo Voice, micro rè, tai nghe, tiếng phòng, bản thảo.
+
+Cơ chế:
+Giọng nói mang tuổi, không gian và sự do dự mà văn bản có thể giấu. Chuyển kênh giao tiếp làm quyền kiểm soát thông tin giảm.
+
+Khoảng sáng:
+Màn hạ giọng thất bại và Long phá nền.
+
+Câu hỏi:
+Khi người kia biết mình nói dối nhưng vẫn ở lại, đó là chấp nhận hay cho một cơ hội tự thú?
+
+Lựa chọn:
+Không thú nhận, bỏ kiểu hạ giọng sau khi bị cười.
+
+Lợi:
+Hai người có kênh nói mới, quan hệ thân hơn về cảm giác.
+
+Nợ:
+Vân gần như chắc có một sinh viên trực tiếp đứng sau bút danh.
+
+Biến đổi:
+Sự hấp dẫn chuyển từ hình tượng sang con người thật một phần, nhưng lòng tin giảm.
+
+Tỷ trọng:
+A30–B65–C5.
+
+AI không được bịa:
+- Không gọi video.
+- Không để ai gọi rõ họ tên An vào mic.
+- Không biến voice thành tỏ tình.
+
+Móc cuối:
+Vân mở một tấm bản đồ giấy/ghi chú các quán net quanh khu Bách Khoa từ những chi tiết hắn từng lỡ kể.
+
+Dữ liệu liên tục:
+Vân biết giọng trẻ, không khí ký túc, An vẫn giữ lời nói dối.
+
+------------------------------------------------------------
+CHƯƠNG 99 – NHỮNG CHI TIẾT KHÔNG BIẾT NÓI DỐI
+------------------------------------------------------------
+
+Mốc thời gian:
+Vài tuần kế tiếp.
+
+Vị trí:
+Cho Vân điều tra bằng quan sát đời thường, đồng thời tăng tình cảm thật.
+
+Chức năng duy nhất:
+Tập hợp các dấu vết địa điểm và thói quen mà không cho cô tìm ra ngay.
+
+Trạng thái đầu:
+- Vân biết Bách Khoa, ký túc, giờ học.
+- An và cô vẫn trao đổi bài, gia đình, tin tức.
+- An cẩn thận hơn nhưng đời sống luôn rò.
+
+Mục tiêu công khai:
+- Vân: tìm hiểu người mình nói chuyện.
+- An: giữ bí mật, viết/học.
+- Cả hai: hỗ trợ nhau khi buồn.
+- Tuệ Anh từ xa: nhắn anh, có thể vô tình thêm dấu.
+
+Mục tiêu ngầm:
+- Vân muốn gặp người thật, không muốn tiếp tục yêu mến một cấu trúc.
+- An có tình cảm nhưng sợ hình tượng sụp.
+- Hắn muốn kiểm soát thời điểm và phiên bản sự thật.
+- Vân cũng có tham vọng điều tra, đôi lúc quên đây là quan hệ riêng.
+
+Cảnh 1 – Dấu vết:
+- Giờ mất điện/nước khu ký túc trùng.
+- Tiếng loa, tuyến xe buýt, giá quán cơm, khoảng cách đến trường Báo chí.
+- An lỡ nói “bên này”.
+- Vân ghi nhưng không theo dõi kiểu phi pháp.
+
+Cảnh 2 – Quan hệ sâu:
+- Vân buồn vì bài blog bị biên tập/cắt hoặc gia đình gây áp lực.
+- An thức nói chuyện, không chỉ đùa.
+- Hắn đưa lời khuyên già hơn tuổi, làm cô càng chắc người này có trải nghiệm bất thường.
+- Cô kể chuyện không dùng để bẫy hắn.
+
+Cảnh 3 – Bản thảo nữ:
+- Hai người cãi một nhân vật nữ lựa chọn im.
+- Vân nói An luôn cho người khác lý do hợp lý rồi vẫn quyết thay kết cục.
+- Hắn phản bác nhưng sửa.
+- Tình cảm và nghề hòa.
+
+Cảnh 4 – Vân quyết định:
+- Mạng nhà/trọ của cô thường lỗi; cô biết quán net quanh Bách Khoa có máy ổn.
+- Chưa đi ngay.
+- Cất danh sách, tự hỏi mình đang tìm sự thật hay xâm phạm.
+- Chọn chỉ đến vì công việc thật, không phục kích.
+
+Chi tiết:
+Bản đồ giấy, tuyến xe buýt, loa trường, Yahoo log, bản thảo.
+
+Cơ chế:
+Danh tính không chỉ nằm ở tên; thói quen, thời gian và địa điểm tạo dấu vân tay đời sống. Người có nhiều thông tin hơn trong quan hệ có quyền định hình thực tại chung.
+
+Khoảng sáng:
+Tuệ Anh nhắn hỏi “ở phòng bốn ông có còn tranh ổ điện không”, An phải chữa với Vân đó là câu độc giả gửi.
+
+Câu hỏi:
+Tìm sự thật về người thân thiết có cần sự đồng ý của họ khi chính họ đang nói dối?
+
+Lựa chọn:
+An tiếp tục giấu dù đã có tình cảm.
+
+Lợi:
+Giữ hình tượng và mối quan hệ hiện tại.
+
+Nợ:
+Mỗi ngày thân hơn làm cú lộ sau đau hơn.
+
+Biến đổi:
+Vân không còn chỉ tò mò tác giả; cô quan tâm người thật sau màn hình.
+
+Tỷ trọng:
+A25–B60–C15.
+
+AI không được bịa:
+- Không cho Vân theo dõi An như trinh thám chuyên nghiệp.
+- Không để cô biết tên qua tra cứu.
+- Không tỏ tình.
+
+Móc cuối:
+Mạng của Vân hỏng đúng tối phải gửi một bài gấp; cô xách USB đến một quán net gần Bách Khoa.
+
+Dữ liệu liên tục:
+Vân có danh sách dấu vết, tình cảm sâu, quyết định đến quán vì công việc.
+
+------------------------------------------------------------
+CHƯƠNG 100 – QUÁN NET GẦN BÁCH KHOA
+------------------------------------------------------------
+
+Mốc thời gian:
+Đêm Vân lần đầu vào quán net gần trường.
+
+Vị trí:
+Chuẩn bị cuộc bắt gặp ở Cụm 11, nhưng chưa cho cô kết luận.
+
+Chức năng duy nhất:
+Để Vân nhìn thấy An từ xa gõ tiêu đề chương chưa đăng và tự nghi ngờ bằng chứng của mình.
+
+Trạng thái đầu:
+- Vân mang USB, cần gửi bài.
+- An đến quán vì phòng/website/mạng hoặc cần không gian.
+- Hai người chưa biết ngoại hình nhau chính xác.
+- Vân biết giọng, dáng tuổi ước lượng.
+
+Mục tiêu công khai:
+- Vân: gửi bài.
+- An: hoàn thành chương/đăng công cụ.
+- Chủ quán/khách: sinh hoạt.
+- Vân: không làm điều vội.
+
+Mục tiêu ngầm:
+- Vân luôn để ý những người trẻ có giọng/dáng phù hợp.
+- An hoàn toàn không biết cô gần.
+- Cô muốn chứng minh giả thuyết nhưng sợ nhận nhầm.
+- Một phần cô sợ người thật quá trẻ.
+
+Cảnh 1 – Quán:
+- Mùi thuốc, bàn phím, tiếng Kiếm Thế, USB.
+- Vân chọn máy, xử lý bài.
+- Nghe một giọng quen nói với chủ quán/bạn, nhưng tiếng ồn khiến chưa chắc.
+
+Cảnh 2 – Màn hình An:
+- Từ góc phù hợp, cô thấy tiêu đề chương chưa đăng hoặc cụm từ đặc trưng.
+- Không nhìn toàn nội dung.
+- An có thể đang sửa file do “người đánh máy” cũng hợp lời giải thích.
+- Cô không tiến lại.
+
+Cảnh 3 – Quan sát:
+- An trẻ, áo sinh viên, động tác già trước tuổi.
+- Cô đối chiếu giọng nhưng hắn ít nói.
+- Thấy Vô Danh Convert mở.
+- Bằng chứng vẫn có thể là cộng tác viên.
+
+Cảnh 4 – Rời:
+- Vân gửi bài xong, đi mà không nhắn.
+- Tối đó Tiếu Hồng Trần đăng đúng chương cô thấy.
+- Cô mở cửa sổ chat, gõ hỏi rồi xóa.
+- Quyết định cần nhìn thêm một lần.
+
+Chi tiết:
+Quán net, USB, tiêu đề bản thảo, giờ đăng, máy số, tiếng game.
+
+Cơ chế:
+Bằng chứng có thể đủ cho niềm tin cá nhân nhưng chưa đủ để buộc tội người khác. Sự thận trọng của Vân đối lập ham muốn biết.
+
+Khoảng sáng:
+Không tạo màn nhận nhầm lố; chỉ có một khách gọi “ông chú” khiến Vân quay lại nhầm người.
+
+Câu hỏi:
+Khi đã gần chắc, Vân có nên cho An cơ hội tự nói hay tiếp tục thu bằng chứng?
+
+Lựa chọn:
+An không biết nên không có lựa chọn chủ động; lựa chọn của Vân là chưa đối mặt.
+
+Lợi:
+Cô tránh kết luận sai.
+
+Nợ:
+Cô bắt đầu quan sát một người thật mà người đó không biết, tạo vấn đề ranh giới riêng.
+
+Biến đổi:
+Vân có hình ảnh đầu tiên của An; quan hệ online bước sát đời thật.
+
+Tỷ trọng:
+A40–B50–C10.
+
+AI không được bịa:
+- Không để hai người chạm mặt.
+- Không cho cô nhìn tên file chứa Lưu An.
+- Không để An nhận ra Vân.
+
+Móc cuối:
+Vân lưu số máy và giờ, còn An đóng file truyện để mở một cửa sổ Kiếm Thế nơi Thành Long đang than phải làm đi làm lại cùng một nhiệm vụ.
+
+Dữ liệu liên tục:
+Vân đã thấy An một lần, chưa kết luận; auto chưa bắt đầu nhưng thao tác lặp được đặt ngay sau dấu vết thân phận.
+
+SỔ TRẠNG THÁI SAU CỤM 8:
+- Vân gần chắc Tiếu Hồng Trần do một sinh viên Bách Khoa trực tiếp vận hành.
+- An dựng câu chuyện “người đánh máy sinh viên”.
+- Voice chat cho thấy giọng trẻ và không khí ký túc.
+- Vân đã nhìn An từ xa một lần, thấy tiêu đề chưa đăng và công cụ dịch.
+- Hai người có tình cảm nhưng chưa gọi tên; lòng tin bị bào bởi bí mật.
+- An vẫn chưa biết Vân ở gần mình ngoài đời.
+
+============================================================
+CỤM 9 – AUTO KIẾM THẾ BẢN NỘI BỘ | CHƯƠNG 101–105
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 101 – NHIỆM VỤ LẶP LẠI
+------------------------------------------------------------
+
+Mốc thời gian:
+Đầu năm 2010, ngay sau khi Vân nhìn thấy An lần đầu nhưng chưa đối mặt.
+
+Vị trí trong arc:
+Mở tuyến auto Kiếm Thế từ một nhu cầu rất nhỏ trong phòng, không từ tham vọng lập nghiệp.
+
+Chức năng duy nhất:
+Cho An quan sát thao tác chơi lặp của Thành Long và xác định đâu là phần có thể tự động hóa.
+
+Trạng thái đầu chương:
+- Long chơi Kiếm Thế nhiều giờ, đang thiếu bạc, Huyền Tinh và nguyên liệu.
+- An đã quen biến việc lặp thành quy trình.
+- Nhóm có một máy chính và vài máy cũ/mượn, chưa có dàn cày.
+- Công nhạy với rủi ro quy tắc.
+- Huy hiểu hao mòn phần cứng.
+
+Mục tiêu công khai:
+- Long: hoàn thành nhiệm vụ ngày, thu nguyên liệu, không mất kết nối.
+- An: xem thao tác và giúp tiết kiệm thời gian.
+- Huy: giữ máy không quá nhiệt.
+- Công: hỏi việc này có vi phạm điều khoản game không.
+
+Mục tiêu ngầm:
+- Long muốn An viết thứ “bấm một cái xong”.
+- An bị hấp dẫn bởi bài toán trạng thái hơn là tiền.
+- Huy muốn có dự án kỹ thuật của phòng, không phụ thuộc trường.
+- Công sợ nhóm trượt từ công cụ hỗ trợ sang phá cân bằng.
+- An nhớ câu mình từng viết về trả tiền để người khác làm phần chán nhất.
+
+Cảnh 1 – Long than:
+- Nhiệm vụ chạy tuyến cố định, nhặt, đánh, về trả.
+- Mất kết nối phải làm lại.
+- Long vừa chơi vừa làm bài, sai cả hai.
+- An không nói giải pháp ngay, ghi thứ tự và điều kiện chuyển trạng thái.
+
+Cảnh 2 – Quan sát nhiều ngày:
+- Không chỉ một nhiệm vụ; An xem nhiệm vụ ngày, cày bãi, nhặt đồ, hồi máu, hành trang đầy.
+- Ghi ngoại lệ: bị người khác tranh quái, chết, lệch vị trí, lag.
+- Long liên tục “diễn” thao tác nhanh, làm dữ liệu sai; An bắt cậu chơi bình thường.
+
+Cảnh 3 – Tranh luận ban đầu:
+- Công hỏi đây là macro hay bot.
+- An nói bản đầu chỉ đọc trạng thái và nhắc người.
+- Long muốn tự chạy.
+- Huy hỏi nếu nhân vật mắc kẹt ai xử.
+- Mọi người nhận ra bài toán lớn hơn vài cú click.
+
+Cảnh 4 – Khóa nguyên mẫu:
+- Chọn một nhiệm vụ đơn giản, một tài khoản, một máy.
+- Chức năng: kiểm máu, tìm mục tiêu gần, đánh, nhặt theo danh sách, báo khi bất thường.
+- Không tự đăng nhập, không nhiều tài khoản ở bản đầu.
+- An tạo nhánh dự án riêng, không gắn website công khai.
+
+Chi tiết vật chất/thời đại:
+Client Kiếm Thế, cửa sổ game, giấy vẽ trạng thái, quạt máy, đồng hồ online, chuột bàn phím.
+
+Cơ chế kỹ thuật/xã hội:
+Game biến thời gian lặp thành độ tiến triển và doanh thu; công cụ tự động hóa biến thiết kế ấy thành một bài toán kỹ thuật nhưng cũng làm sai thỏa thuận giữa người chơi.
+
+Khoảng sáng:
+Long mô tả “AI” mong muốn như một người đầy tớ biết chơi game, Công hỏi lương đâu.
+
+Câu hỏi đạo đức:
+Tự động hóa phần nhàm chán là sửa thiết kế tệ hay chiếm lợi thế mà người chơi khác không có?
+
+Lựa chọn của An:
+Chỉ dựng nguyên mẫu nội bộ một nhiệm vụ, chưa phát tán.
+
+Lợi trước mắt:
+Có phạm vi thử rõ, giảm thời gian Long ngồi canh.
+
+Nợ về sau:
+Cánh cửa kỹ thuật đã mở; một khi công cụ chạy được, lý do giữ nó nhỏ sẽ ngày càng yếu.
+
+Biến đổi quan hệ:
+Long coi An là người có thể biến “ước” thành chức năng; Công trở thành tiếng phản biện từ đầu.
+
+Tỷ trọng:
+A45–B10–C45.
+
+AI không được bịa:
+- Không viết auto hoàn chỉnh trong một đêm.
+- Không dùng kỹ thuật vượt thời đại quá mức.
+- Không cho An biết hết cơ chế game từ ký ức.
+- Không có tiền lời ngay.
+
+Móc cuối:
+Nguyên mẫu chạy được ba phút, rồi nhân vật lao thẳng vào một gốc cây và đánh không khí.
+
+Dữ liệu liên tục:
+Phạm vi nguyên mẫu, nhiệm vụ đầu, danh sách trạng thái, chưa tự đăng nhập/đa tài khoản.
+
+------------------------------------------------------------
+CHƯƠNG 102 – NHÂN VẬT ĐÁNH GỐC CÂY
+------------------------------------------------------------
+
+Mốc thời gian:
+Những đêm sửa nguyên mẫu đầu tiên.
+
+Vị trí:
+Cho auto thất bại hài hước nhưng lộ độ khó thật của môi trường game.
+
+Chức năng duy nhất:
+Giải quyết các lỗi định vị, mục tiêu và hành trang để nhân vật hoàn thành một vòng đơn giản.
+
+Trạng thái đầu:
+- Bot mắc cây, đánh mục tiêu sai.
+- Long sốt ruột.
+- An còn bài học và truyện.
+- Huy theo dõi nhiệt/mạng.
+- Công ghi từng lỗi.
+
+Mục tiêu công khai:
+- Nhóm: hoàn thành một vòng không cần người chạm.
+- An: xây máy trạng thái.
+- Long: cung cấp dữ liệu đúng.
+- Huy: giảm treo/mất kết nối.
+- Công: xác định điều kiện dừng an toàn.
+
+Mục tiêu ngầm:
+- An muốn chứng minh mình kiểm soát được hệ thống phức tạp.
+- Long muốn khoe sớm.
+- Huy sợ máy cũ bị ép quá.
+- Công sợ lỗi không biết sẽ gây hành vi bất thường lộ tài khoản.
+
+Cảnh 1 – Tái hiện:
+- Gốc cây do tọa độ đường đi thẳng.
+- Quái bị người khác kéo đi khiến mục tiêu rỗng.
+- Hành trang đầy làm vòng lặp.
+- Long cười bot “ngu hơn người mới”, An cáu vì cậu vừa cười vừa giục.
+
+Cảnh 2 – Máy trạng thái:
+- Trạng thái di chuyển, chiến đấu, nhặt, hồi, về thành, dừng.
+- Mỗi trạng thái có thời gian tối đa.
+- Nếu bất thường thì báo và đứng yên/thao tác an toàn.
+- Không cố “thông minh” vô hạn.
+
+Cảnh 3 – Test phá:
+- Công cố tình để thiếu thuốc, đầy hành trang, ngắt mạng.
+- Huy hạ tốc độ, thêm theo dõi nhiệt và reconnect thử.
+- Long muốn bỏ test vì “ngoài đời ít gặp”, đúng câu An từng bực ở công cụ dịch.
+- An đứng về Công lần này.
+
+Cảnh 4 – Một vòng:
+- Nhân vật hoàn thành nhiệm vụ đơn giản, về đúng điểm.
+- Cả phòng im vài giây rồi Long hò.
+- Sản lượng nhỏ, không tạo lợi thế lớn.
+- An lưu log chi tiết hơn cần thiết vì sợ lỗi.
+
+Chi tiết:
+Sơ đồ trạng thái, log thời gian, cảnh nhân vật kẹt, âm báo, nhiệt máy.
+
+Cơ chế kỹ thuật:
+Tự động hóa đáng tin không phải làm đúng đường lý tưởng mà biết dừng khi thế giới khác dự kiến.
+
+Khoảng sáng:
+Bot đánh gốc cây trở thành biệt danh; Long dọa đặt tên bản 0.1 là “Tiều phu”.
+
+Câu hỏi:
+Một công cụ biết dừng an toàn có đạo đức hơn, hay chỉ khó bị phát hiện hơn?
+
+Lựa chọn:
+Ưu tiên dừng và log thay vì cố chạy bằng mọi giá.
+
+Lợi:
+Hoàn thành vòng đầu ổn định.
+
+Nợ:
+Log hành vi người chơi bắt đầu được thu; sau này dữ liệu này có giá và rủi ro riêng tư.
+
+Biến đổi:
+Công thấy An chịu test; Huy được quyền quyết tốc độ máy.
+
+Tỷ trọng:
+A45–B15–C40.
+
+AI không được bịa:
+- Không cho bot tự học.
+- Không để hoàn thành mọi nhiệm vụ.
+- Không bỏ qua lỗi mạng.
+
+Móc cuối:
+Long hỏi một câu nghe rất đơn giản: “Thế chạy hai acc cùng lúc được không?”
+
+Dữ liệu liên tục:
+Máy trạng thái, điều kiện dừng, log, một tài khoản chạy ổn.
+
+------------------------------------------------------------
+CHƯƠNG 103 – BA MÁY, SÁU TÀI KHOẢN
+------------------------------------------------------------
+
+Mốc thời gian:
+Giai đoạn mở rộng thử nghiệm nội bộ.
+
+Vị trí:
+Từ một tài khoản sang điều phối nhiều tài khoản, tạo nền “máy không ngủ”.
+
+Chức năng duy nhất:
+Dựng kiến trúc theo dõi trạng thái, phân bãi và tự nối lại cho số lượng nhỏ.
+
+Trạng thái đầu:
+- Một tài khoản chạy ổn nhiệm vụ đơn giản.
+- Long có vài tài khoản/người quen cho mượn.
+- Huy tìm được máy cũ.
+- Công chưa đồng ý tăng nhanh.
+
+Mục tiêu công khai:
+- An: điều phối nhiều phiên.
+- Huy: dựng ba máy đủ ổn.
+- Long: chuẩn bị tài khoản và bãi.
+- Công: tách log và kiểm sản lượng.
+
+Mục tiêu ngầm:
+- Long đã nghĩ đến bán vật phẩm.
+- An bị cuốn bởi kiến trúc hệ thống.
+- Huy thích dự án thuộc phòng hơn dự án thầy.
+- Công muốn giữ thử nghiệm có thể dừng.
+- Cả nhóm chưa nói quyền sở hữu code và thu nhập.
+
+Cảnh 1 – Thiết bị:
+- Máy cũ thiếu RAM/quạt, phải ghép linh kiện.
+- Không phải sáu tài khoản cùng lúc ngay; chia theo tải.
+- Điện phòng và mạng hạn chế.
+- Quy tắc ổ điện trở lại ở quy mô lớn hơn.
+
+Cảnh 2 – Điều phối:
+- Mỗi tài khoản có trạng thái, bãi, danh sách vật phẩm.
+- Tránh hai tài khoản tranh cùng bãi.
+- Khi rớt mạng, reconnect có giới hạn.
+- Nếu captcha/xác minh bất thường thì dừng.
+
+Cảnh 3 – Dữ liệu Long:
+- Long chọn bãi theo kinh nghiệm bang, nhưng nói quá sản lượng.
+- Công yêu cầu test ba đêm.
+- An thêm độ trễ và sai lệch hành vi, lý do chính thức giảm tải và giống người.
+- Công hỏi “giống người để làm gì”; An không trả lời thẳng.
+
+Cảnh 4 – Thử qua đêm:
+- Chỉ ba máy, số acc giới hạn.
+- Huy kê quạt, kiểm dây.
+- Long ngủ không yên, dậy xem.
+- An đặt cảnh báo.
+- Công niêm phong số vật phẩm đầu kỳ để tính đúng.
+
+Chi tiết:
+Máy ghép, quạt, RAM, nhiều cửa sổ game, bảng phân bãi, log reconnect.
+
+Cơ chế:
+Mở rộng tự động hóa làm lợi ích tăng nhanh hơn khả năng thảo luận đạo đức. Việc thêm “giống người” vừa là ổn định vừa là né phát hiện.
+
+Khoảng sáng:
+Long đặt tên từng máy như chiến mã, máy tệ nhất lại được gọi “Xích Thố”.
+
+Câu hỏi:
+Khi công cụ được thiết kế để trông như người, nó còn là tiện ích cá nhân hay đã trở thành hành vi gian lận có chủ đích?
+
+Lựa chọn:
+An thêm độ trễ ngẫu nhiên và giới hạn dừng, vẫn giữ nội bộ.
+
+Lợi:
+Hệ thống có thể chạy nhiều tài khoản với giám sát ít hơn.
+
+Nợ:
+Ý thức né dấu vân tay hành vi xuất hiện; đây là bước đạo đức rõ hơn bản một tài khoản.
+
+Biến đổi:
+Công nghi ngờ động cơ An; Long bắt đầu coi đây là mỏ.
+
+Tỷ trọng:
+A35–B10–C55.
+
+AI không được bịa:
+- Không chạy hàng chục máy.
+- Không thu lợi lớn.
+- Không cho nhà phát hành chưa phát hiện đã liên hệ.
+- Không gọi chính thức là sản phẩm.
+
+Móc cuối:
+Sáng đầu tiên, Long mở kho và thấy lượng Huyền Tinh, Ngũ Hành Hồn Thạch cùng bạc nhiều hơn mọi lần cày tay.
+
+Dữ liệu liên tục:
+Ba máy, số tài khoản giới hạn, độ trễ ngẫu nhiên, log sản lượng đầu kỳ.
+
+------------------------------------------------------------
+CHƯƠNG 104 – CÔNG CỤ HAY PHÁ GAME
+------------------------------------------------------------
+
+Mốc thời gian:
+Sau ba đêm test.
+
+Vị trí:
+Tranh luận đạo đức đầu tiên trong nhóm trước khi có tiền đủ làm mờ câu hỏi.
+
+Chức năng duy nhất:
+Buộc từng người phát biểu lợi ích và giới hạn của mình về auto.
+
+Trạng thái đầu:
+- Sản lượng rõ.
+- Chưa bán.
+- Long hào hứng.
+- Huy nhìn chi phí máy.
+- Công phản đối.
+- An có lập luận về thiết kế game lặp.
+
+Mục tiêu công khai:
+- Nhóm: quyết định tiếp tục hay dừng.
+- Công: xác định vi phạm và hậu quả.
+- Long: tiếp tục để kiếm vật phẩm.
+- Huy: tính điện/hao mòn.
+- An: bảo vệ công cụ.
+
+Mục tiêu ngầm:
+- An muốn tin mình đang giải phóng thời gian.
+- Long muốn tiền.
+- Công sợ nhóm dùng kỹ thuật để lấy lợi thế bất công.
+- Huy cần thu nhập nhưng không muốn tài sản hỏng.
+- Không ai hoàn toàn vô tư.
+
+Cảnh 1 – Bảng số:
+- Sản lượng, điện, hao mòn, giờ giám sát.
+- Công tính lợi thế so người chơi tay.
+- Long nói người nạp tiền cũng mua lợi thế.
+- Huy nói hai sai không làm nhau đúng.
+
+Cảnh 2 – Lập luận An:
+- Game cố tình tạo nhiệm vụ lặp để giữ người, bán vật phẩm/thời gian.
+- Auto làm phần nhàm chán.
+- Công hỏi người chơi không có auto thì sao, kinh tế máy chủ thì sao.
+- An nói quy mô nhỏ chưa ảnh hưởng đáng kể.
+- Đây là lý do thực dụng, không đạo đức tuyệt đối.
+
+Cảnh 3 – Giới hạn:
+- Không bán, không dùng ở sự kiện cạnh tranh/PvP trực tiếp.
+- Giới hạn tài khoản, sản lượng, bãi.
+- Không chiếm bãi người chơi thường.
+- Dừng nếu có cảnh báo/quét.
+- Công vẫn không gọi là đúng, chỉ gọi là rủi ro có rào.
+
+Cảnh 4 – Đồng thuận tạm:
+- Công đồng ý tiếp tục thử với log và quyền dừng.
+- Long càu nhàu giới hạn.
+- Huy yêu cầu khấu hao trước chia.
+- An giữ code lõi, chưa bàn tỷ lệ sở hữu.
+
+Chi tiết:
+Bảng sản lượng, điều khoản game, hóa đơn điện ước tính, giới hạn nội bộ.
+
+Cơ chế:
+Nhóm biến câu hỏi đạo đức thành các giới hạn vận hành. Điều này giảm hại thật nhưng cũng cho phép họ tiếp tục việc có lợi.
+
+Khoảng sáng:
+Long gọi bản quy tắc là “hiệp ước không làm giàu”, bị Công sửa thành “giới hạn thử nghiệm”.
+
+Câu hỏi:
+Đặt giới hạn cho hành vi sai có làm nó đúng hơn, hay chỉ giúp người làm yên tâm?
+
+Lựa chọn:
+Tiếp tục nội bộ, giới hạn quy mô và tình huống.
+
+Lợi:
+Giữ thử nghiệm và khả năng có thu nhập.
+
+Nợ:
+An học cách dùng “giảm thiệt hại” để hợp thức hóa lựa chọn có lợi.
+
+Biến đổi:
+Công tham gia với vai trò giám sát dù không đồng tình; Long thấy Công là phanh.
+
+Tỷ trọng:
+A20–B20–C60.
+
+AI không được bịa:
+- Không cho tranh luận kết thúc bằng An thắng.
+- Không để Công bỏ nhóm.
+- Không nói auto hợp pháp chắc chắn.
+
+Móc cuối:
+Long thử bán một lô vật phẩm nhỏ qua mối bang hội mà chưa hỏi cả nhóm giá.
+
+Dữ liệu liên tục:
+Bộ giới hạn nội bộ, quyền dừng, chưa có tỷ lệ sở hữu, Long tự thử bán.
+
+------------------------------------------------------------
+CHƯƠNG 105 – LÔ VẬT PHẨM ĐẦU TIÊN
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối cụm auto nội bộ.
+
+Vị trí:
+Biến vật phẩm số thành tiền thật lần đầu và lộ khoảng trống quyền quyết định.
+
+Chức năng duy nhất:
+Hoàn tất một giao dịch nhỏ, tính đủ chi phí và buộc Long nhận lỗi vì tự chốt giá.
+
+Trạng thái đầu:
+- Long đã hứa bán cho người quen bang.
+- Giá chưa được nhóm thống nhất.
+- Vật phẩm gồm bạc, Huyền Tinh, Ngũ Hành Hồn Thạch, lệnh bài/nguyên liệu.
+- Giao dịch game có rủi ro lừa.
+
+Mục tiêu công khai:
+- Long: giao hàng, nhận tiền.
+- Công: đối chiếu số lượng và giá.
+- Huy: trừ điện/khấu hao.
+- An: giảm rủi ro tài khoản và xác nhận.
+- Người mua: lấy giá quen.
+
+Mục tiêu ngầm:
+- Long muốn chứng minh kênh bán là công sức riêng.
+- Công sợ Long trộn vật phẩm cá nhân và nhóm.
+- Huy muốn máy được tính.
+- An muốn giao dịch thành công nhưng cũng muốn giữ quyền cuối.
+
+Cảnh 1 – Phát hiện giá:
+- Công thấy giá Long hứa thấp hơn thị trường.
+- Long nói đổi lại khách mua đều.
+- An hỏi ai cho quyền chốt.
+- Long phản: không có cậu thì không có khách.
+- Mâu thuẫn đóng góp đầu tiên.
+
+Cảnh 2 – Giao:
+- Dùng người trung gian/địa điểm quán net, xác nhận tài khoản.
+- Chia lô để giảm rủi ro.
+- Có một trục trặc nhỏ: người mua thiếu tiền/lùi giá.
+- Long phải giữ lời cũ, nhóm chấp nhận vì đã hứa.
+
+Cảnh 3 – Chia tiền:
+- Trừ tiền điện, hao mòn, phí giao dịch.
+- Phần còn lại không lớn nhưng đủ bữa ăn tốt.
+- Chưa chia theo cổ phần; tạm chia công và quỹ chung.
+- Công ghi vật phẩm đầu kỳ/cuối kỳ.
+
+Cảnh 4 – Quy tắc mới:
+- Không ai tự chốt giá tài sản chung.
+- Kênh bán được ghi công riêng bằng phần thưởng/hoa hồng nhỏ.
+- Long miễn cưỡng chấp nhận.
+- An vẫn là người quyết tình huống bế tắc, chưa được bàn chính thức.
+
+Chi tiết:
+Danh sách vật phẩm, tiền mặt/mã thẻ, sổ đối soát, quán net, bảng giá.
+
+Cơ chế:
+Khi một nhóm bắt đầu có tài sản chung trước khi có quy tắc sở hữu, người gần khách nhất dễ coi quyền bán là của mình.
+
+Khoảng sáng:
+Bữa ăn đầu tiên bằng tiền “máy đánh quái”, Long nâng bát chúc Xích Thố sống lâu.
+
+Câu hỏi:
+Người tạo khách hàng có quyền chốt giá, hay giá là quyền của tất cả người tạo sản phẩm?
+
+Lựa chọn:
+Tôn trọng lời hứa Long đã đưa ra, sau đó khóa quy tắc.
+
+Lợi:
+Có giao dịch thật, kiểm chứng thị trường.
+
+Nợ:
+Tiền bắt đầu chen vào tình bạn; An mặc nhiên làm trọng tài.
+
+Biến đổi:
+Long hiểu kênh cộng đồng có giá trị nhưng không phải toàn quyền; Công trở thành người giữ sổ tiền.
+
+Tỷ trọng:
+A35–B20–C45.
+
+AI không được bịa:
+- Không cho tiền lớn.
+- Không lừa đảo nghiêm trọng ở giao dịch đầu.
+- Không gọi nhóm là công ty.
+- Không chia cổ phần.
+
+Móc cuối:
+Sau bữa ăn, ba máy được bật lại. Lần đầu tiên cả phòng đi ngủ trong khi nhân vật vẫn tiếp tục làm việc.
+
+Dữ liệu liên tục:
+Giao dịch đầu, quy tắc chốt giá, quỹ chung, Công giữ sổ, Long có vai trò kênh bán.
+
+SỔ TRẠNG THÁI SAU CỤM 9:
+- Auto nội bộ đã chạy trên ba máy với số tài khoản giới hạn.
+- Có trạng thái, log, phân bãi, reconnect, danh sách vật phẩm và độ trễ ngẫu nhiên.
+- Nhóm đã bán lô vật phẩm đầu tiên, chưa bán công cụ.
+- Bộ giới hạn đạo đức/vận hành được ghi nhưng không làm tranh cãi biến mất.
+- Công giữ sổ và quyền yêu cầu dừng; Huy tính hạ tầng; Long bán; An giữ code lõi và quyết bế tắc.
+- Tiền thật bắt đầu xuất hiện giữa tình bạn.
+
+============================================================
+CỤM 10 – TIỀN TỪ MÁY KHÔNG NGỦ | CHƯƠNG 106–110
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 106 – SÁNG DẬY CÓ TIỀN
+------------------------------------------------------------
+
+Mốc thời gian:
+Sáng sau đêm chạy ổn định đầu tiên.
+
+Vị trí:
+Tạo khoảnh khắc niềm vui tiền tự động đầu tiên, nhưng tính đủ chi phí.
+
+Chức năng duy nhất:
+Cho An cảm nhận giấc mơ “kiếm tiền khi ngủ” thành thật ở quy mô nhỏ.
+
+Trạng thái đầu:
+- Ba máy chạy qua đêm.
+- Có log, sản lượng.
+- Không có sự cố lớn.
+- Điện, nhiệt, tiếng quạt ảnh hưởng phòng.
+
+Mục tiêu công khai:
+- Nhóm: kiểm sản lượng và tài khoản.
+- Công: đối chiếu.
+- Huy: kiểm nhiệt/máy.
+- Long: định giá.
+- An: đánh giá độ ổn định.
+
+Mục tiêu ngầm:
+- An xúc động vì lần đầu thời gian không trực tiếp đổi tiền.
+- Long muốn nhân quy mô.
+- Huy thấy nguy cơ phần cứng.
+- Công sợ mọi người nhìn doanh thu quên chi phí.
+
+Cảnh 1 – Thức dậy:
+- Tiếng quạt máy, phòng nóng, nhân vật vẫn chạy.
+- Long bật dậy trước báo thức.
+- An xem log, có vài lần dừng.
+- Không phải tiền tự rơi; cần kiểm và bán.
+
+Cảnh 2 – Sổ:
+- Công trừ điện ước tính, hao mòn, phí bán, tài khoản.
+- Sản lượng có giá nhưng chưa thành tiền.
+- Long gọi Công “kẻ giết giấc mơ”.
+- Huy phát hiện một quạt kêu, phải bảo trì.
+
+Cảnh 3 – Cảm xúc An:
+- Nhớ kiếp trước luôn bán giờ thức.
+- Không diễn văn; chỉ việc hắn ngồi nhìn máy làm khi mình vừa ngủ.
+- Niềm vui lớn hơn số tiền.
+- Hắn ghi “máy không ngủ” vào sổ.
+
+Cảnh 4 – Bữa sáng:
+- Cả nhóm mua thêm trứng/thịt nhỏ từ lợi nhuận dự kiến.
+- Công bắt tạm ứng từ quỹ cá nhân trước khi vật phẩm bán.
+- Hài nằm ở việc chưa có tiền đã ăn mừng.
+
+Chi tiết:
+Log đêm, quạt nóng, bảng sản lượng, bữa sáng, sổ quỹ.
+
+Cơ chế:
+Tự động hóa tách thu nhập khỏi giờ lao động trực tiếp nhưng vẫn phụ thuộc vốn máy, điện, bảo trì, thị trường và rủi ro nền tảng.
+
+Khoảng sáng:
+Long chụp ảnh máy gọi là “ba nhân viên xuất sắc”, Công hỏi đã đóng bảo hiểm chưa.
+
+Câu hỏi:
+Tiền máy kiếm khi người ngủ có thật sự thụ động, hay lao động đã được đẩy vào thiết kế, vốn và rủi ro trước đó?
+
+Lựa chọn:
+Không mở rộng ngay; chờ bán hết và đo ba chu kỳ.
+
+Lợi:
+Có dữ liệu ổn định và niềm tin mô hình.
+
+Nợ:
+An bị hấp dẫn sâu bởi thu nhập không cần hiện diện.
+
+Biến đổi:
+Nhóm có trải nghiệm thành công chung đầu tiên gắn tiền.
+
+Tỷ trọng:
+A45–B10–C45.
+
+AI không được bịa:
+- Không gọi là giàu.
+- Không bỏ khấu hao.
+- Không cho chạy hoàn hảo.
+
+Móc cuối:
+Long được một người bạn bang hỏi tại sao tài khoản của cậu online gần như cả đêm mà sáng vẫn đi học.
+
+Dữ liệu liên tục:
+Ba chu kỳ cần đo, lợi nhuận chưa chốt, nghi ngờ từ bang.
+
+------------------------------------------------------------
+CHƯƠNG 107 – BỮA CƠM CÓ HAI MÓN THỊT
+------------------------------------------------------------
+
+Mốc thời gian:
+Sau khi bán được sản lượng vài đêm.
+
+Vị trí:
+Khoảng sáng đời thường cho thấy tiền nhỏ thay đổi bữa ăn và vị thế.
+
+Chức năng duy nhất:
+Cho nhóm dùng lợi nhuận đầu tiên vào một bữa ngon và phân chia phần còn lại.
+
+Trạng thái đầu:
+- Tiền đã thu.
+- Quỹ có số nhỏ.
+- Huy còn tiết kiệm.
+- An còn nợ cha.
+- Long muốn mua thêm máy.
+- Công muốn giữ dự phòng.
+
+Mục tiêu công khai:
+- Nhóm: ăn mừng, chia/quỹ.
+- Long: tái đầu tư nhanh.
+- Công: lập quỹ lỗi.
+- Huy: trừ khấu hao.
+- An: cân giữa trả nợ và mở rộng.
+
+Mục tiêu ngầm:
+- Huy muốn được ăn mà không thấy đang nhận.
+- Long muốn chứng minh tăng trưởng.
+- An muốn giữ khoảnh khắc vui, chưa biến thành họp.
+- Công không biết cách ăn mừng mà không tính.
+
+Cảnh 1 – Quán cơm:
+- Gọi hai món thịt, không xa xỉ.
+- Miếng thịt không còn chuyền nhường; Huy chủ động gắp.
+- Long kể máy “nuôi” cả phòng.
+- An thấy đường cong tiền bắt đầu từ bữa ăn.
+
+Cảnh 2 – Chia:
+- Trả chi phí, để quỹ dự phòng, phần nhỏ mỗi người.
+- Huy yêu cầu khấu hao máy Huy dựng.
+- Long đề nghị dùng hết mua RAM.
+- Công đề nghị tỷ lệ quỹ.
+- An chọn giữ phần lớn quỹ, chia đủ để mỗi người thấy công sức thành tiền.
+
+Cảnh 3 – Gửi về nhà:
+- An dùng phần mình trả một khoản nhỏ nợ cha hoặc gửi mẹ? Cần không phô; có thể mua thẻ điện thoại/gọi về và nói tiền sửa máy.
+- Vẫn giấu auto.
+- Huy không gửi vì số ít, giữ tiền học.
+- Long tiêu một phần ngay.
+
+Cảnh 4 – Đêm:
+- Cả phòng nói chuyện tương lai: máy nhiều hơn, phòng trọ, tiền.
+- An nghe câu “tương lai còn dài” và thở dài, bị gọi ông chú.
+- Không nói công ty.
+
+Chi tiết:
+Cơm bụi hai món thịt, phong bì/quỹ, sổ chia, cuộc gọi gia đình.
+
+Cơ chế:
+Lợi nhuận nhỏ tạo cảm giác công bằng và đoàn kết, nhưng cách phân tiền đầu tiên trở thành tiền lệ quyền lực.
+
+Khoảng sáng:
+Cả chương chủ yếu ấm; Công mang sổ ra giữa bữa bị ba người đe tịch thu.
+
+Câu hỏi:
+Nên chia niềm vui hiện tại hay tái đầu tư để tăng cơ hội tương lai, và ai có quyền quyết?
+
+Lựa chọn:
+Giữ quỹ dự phòng, chia một phần và chưa mua thêm máy.
+
+Lợi:
+Cả nhóm cảm nhận lợi ích thật, hạ tầng có quỹ.
+
+Nợ:
+An tự nhiên trở thành người chốt phương án vì mọi người nhìn hắn.
+
+Biến đổi:
+Huy thoải mái hơn trong nhóm; tiền chưa phá tình bạn, còn củng cố nó.
+
+Tỷ trọng:
+A70–B15–C15.
+
+AI không được bịa:
+- Không ăn nhà hàng sang.
+- Không trả hết nợ cha.
+- Không cho ai bỏ học vì tiền.
+
+Móc cuối:
+Long tự cho một người quen dùng thử auto trên tài khoản khác mà chưa báo đủ với nhóm.
+
+Dữ liệu liên tục:
+Quỹ dự phòng, phần chia, chưa mua máy, Long mở thử bên ngoài.
+
+------------------------------------------------------------
+CHƯƠNG 108 – NGƯỜI DÙNG THỬ THỨ NHẤT
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngay sau việc Long chia bản thử.
+
+Vị trí:
+Cho ranh giới nội bộ bị phá lần đầu.
+
+Chức năng duy nhất:
+Xử lý việc auto chạy ngoài môi trường nhóm và mẫu hành vi bị lộ.
+
+Trạng thái đầu:
+- Long cho người quen dùng.
+- Bản chưa có bảo vệ/key.
+- Cấu hình không phù hợp máy lạ.
+- Người quen khoe sản lượng.
+- Công/An chưa biết.
+
+Mục tiêu công khai:
+- Long: chứng minh có thể mở khách.
+- Người dùng: chạy nhiều.
+- An: thu hồi/giới hạn.
+- Công: biết dữ liệu nào đã ra.
+- Huy: xử lỗi máy lạ.
+
+Mục tiêu ngầm:
+- Long muốn sở hữu kênh tăng trưởng.
+- An sợ mất code và bị phát hiện.
+- Công thấy quy tắc bị xem nhẹ.
+- Huy bị kéo hỗ trợ miễn phí.
+- Người dùng nghĩ bản thử là quà, muốn chia tiếp.
+
+Cảnh 1 – Lộ:
+- Log xuất hiện máy lạ hoặc Long thú nhận khi có lỗi.
+- Người dùng chạy liên tục, đường đi quá đều.
+- Bang hỏi.
+- An đóng bản/ra lệnh dừng.
+
+Cảnh 2 – Cãi:
+- Long nói chỉ một người tin.
+- Công hỏi bản đã copy chưa.
+- Long không chắc.
+- An tức nhưng nói chậm, nhắc tài sản chung.
+- Long phản: kênh bán và ý tưởng game cũng là công của cậu.
+
+Cảnh 3 – Thu hồi:
+- Gặp/ngắt, yêu cầu xóa, đổi bản.
+- Không chắc xóa sạch.
+- Thêm xác thực đơn giản nội bộ theo máy.
+- Huy phải hỗ trợ vì máy người kia lỗi, càng bực.
+
+Cảnh 4 – Hậu quả:
+- Mẫu online bị vài người chú ý nhưng chưa thành tố cáo.
+- An giảm sản lượng/đổi tuyến.
+- Long bị tước quyền tự phát bản, vẫn giữ kênh.
+- Không đuổi khỏi nhóm.
+
+Chi tiết:
+File copy, log máy lạ, ID thiết bị, tin nhắn bang, bản khóa nội bộ.
+
+Cơ chế:
+Tăng trưởng qua quan hệ thường đi nhanh hơn kiểm soát. Người phụ trách thị trường dễ coi quyền tiếp cận sản phẩm là quyền của mình.
+
+Khoảng sáng:
+Long cố chứng minh “bạn thân kín mồm” ngay lúc người đó nhắn hỏi có cho một người khác dùng không.
+
+Câu hỏi:
+Một người vi phạm quy tắc vì muốn nhóm thành công khác gì phản bội lợi ích chung?
+
+Lựa chọn:
+Thu hồi, khóa theo máy, không loại Long nhưng hạn chế quyền phát.
+
+Lợi:
+Ngăn lan rộng phần nào, có thử nghiệm môi trường thật.
+
+Nợ:
+Code có thể đã bị sao chép; nghi ngờ trong nhóm xuất hiện.
+
+Biến đổi:
+Long và An có xung đột quyền đầu tiên; Công được củng cố vai trò kiểm soát.
+
+Tỷ trọng:
+A25–B25–C50.
+
+AI không được bịa:
+- Không để bản lan toàn mạng.
+- Không cho Long ác ý.
+- Không khiến nhóm tan.
+
+Móc cuối:
+Một dân cày thuê biết tin qua người quen, tìm đến hỏi mua vì cậu phải ngồi mười hai tiếng mỗi ngày.
+
+Dữ liệu liên tục:
+Bản thử ngoài, xác thực theo máy sơ khai, Long bị giới hạn phát hành, mẫu hành vi đã bị chú ý.
+
+------------------------------------------------------------
+CHƯƠNG 109 – NGƯỜI NGỒI MƯỜI HAI TIẾNG
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuộc gặp dân cày thuê.
+
+Vị trí:
+Đưa lao động bị auto thay thế vào mặt người cụ thể.
+
+Chức năng duy nhất:
+Cho An thấy công cụ vừa có thể giảm cực nhọc vừa khiến người lao động mất việc.
+
+Trạng thái đầu:
+- Dân cày tên tạm Nguyễn Văn Tài/khóa sau, làm ca dài cho chủ nhóm.
+- Muốn mua để tự chạy hoặc đỡ mệt.
+- Nhóm chưa bán công cụ.
+- Long thấy khách.
+- Công thấy rủi ro.
+
+Mục tiêu công khai:
+- Tài: xin mua/thuê.
+- An: hiểu mục đích.
+- Long: chốt giá.
+- Công: hỏi quyền tài khoản.
+- Huy: xem thiết bị.
+
+Mục tiêu ngầm:
+- Tài muốn dùng auto bí mật để đạt chỉ tiêu, chưa chắc sở hữu tài khoản.
+- Chủ nhóm có thể sa thải người nếu biết.
+- An muốn tin auto giải phóng lao động.
+- Long chỉ thấy nhu cầu trả tiền.
+- Công thấy dữ liệu và tài khoản không thuộc người dùng.
+
+Cảnh 1 – Kể ca:
+- Tài ngồi mười hai tiếng, lương theo sản lượng, nghỉ bị trừ.
+- Tài khoản, vật phẩm và tiền do chủ giữ.
+- Cậu muốn chạy auto rồi ngủ/chạy việc khác.
+- Không làm cậu thánh; cậu cũng định che chủ.
+
+Cảnh 2 – Câu hỏi quyền:
+- Nếu tài khoản khóa, ai chịu.
+- Nếu chủ phát hiện, ai mất việc.
+- Nếu auto tăng chỉ tiêu, chủ có nâng chỉ tiêu không.
+- Tài không có đáp án, chỉ nói hiện tại đã không chịu nổi.
+
+Cảnh 3 – Nhóm tranh:
+- Long muốn bán một bản.
+- Huy đồng cảm, nhưng hỏi máy quán/xưởng có phù hợp.
+- Công phản đối vì không kiểm soát.
+- An nhận ra bán cho Tài không trao quyền sở hữu máy/tài khoản, chỉ giúp tạm.
+
+Cảnh 4 – Từ chối có điều kiện:
+- An không bán bản.
+- Có thể cho Tài dùng thử rất hạn chế tại máy nhóm/giúp tối ưu thao tác thủ công? Nên giữ: hướng dẫn phím tắt, lịch nghỉ, nhưng không giải quyết đời.
+- Tài thất vọng, nói sớm muộn người khác cũng viết.
+- Câu này báo trước kết quyển.
+
+Chi tiết:
+Ca cày, sổ sản lượng, tài khoản chủ giữ, ghế quán net, mắt đỏ.
+
+Cơ chế:
+Công nghệ không tự giải phóng người lao động; quyền sở hữu máy, tài khoản và đầu ra quyết định ai hưởng năng suất.
+
+Khoảng sáng:
+Hạn chế hài; Long lặng lẽ mua cho Tài cốc nước/mì nhưng miệng vẫn nói do cậu kể dài.
+
+Câu hỏi:
+Không bán để tránh hại có phải đạo đức nếu người xin vẫn phải tiếp tục mười hai tiếng?
+
+Lựa chọn:
+Không bán đại trà hay cho Tài bản, giữ nội bộ.
+
+Lợi:
+Giảm nguy cơ lan và mất việc trực tiếp do công cụ nhóm.
+
+Nợ:
+An biết mình giữ độc quyền cũng để bảo toàn lợi nhuận, không chỉ vì đạo đức.
+
+Biến đổi:
+Long thấy An bỏ khách; Công thấy An có ranh giới nhưng lý do pha trộn.
+
+Tỷ trọng:
+A25–B15–C60.
+
+AI không được bịa:
+- Không cứu Tài khỏi công việc.
+- Không bán lén.
+- Không cho Tài tự lập xưởng ngay.
+
+Móc cuối:
+Vân nghe An nói mơ hồ về “máy làm phần chán thay người” và hỏi: “Ông đang viết truyện hay đang làm thứ gì?”
+
+Dữ liệu liên tục:
+Tài là gương mặt lao động cày thuê, nhóm từ chối bán, câu “người khác sẽ viết”.
+
+------------------------------------------------------------
+CHƯƠNG 110 – GIỮ MỎ VÀ GIỮ LƯƠNG TÂM
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuối cụm, sau cuộc gặp Tài.
+
+Vị trí:
+Khóa giai đoạn tiền từ máy không ngủ bằng việc nhóm chính thức quyết định chưa bán.
+
+Chức năng duy nhất:
+Làm rõ lý do đạo đức và lý do lợi ích cùng tồn tại trong quyết định giữ nội bộ.
+
+Trạng thái đầu:
+- Có nhu cầu mua thật.
+- Thu nhập nội bộ đều nhỏ.
+- Bản đã từng lọt ra một người.
+- Vân nghi.
+- Nhóm chưa có cơ chế bán/hỗ trợ.
+
+Mục tiêu công khai:
+- Nhóm: biểu quyết tiếp tục nội bộ hay bán hạn chế.
+- An: giữ kiểm soát.
+- Long: mở khách.
+- Công: không bán.
+- Huy: cân máy và thu nhập.
+
+Mục tiêu ngầm:
+- An không muốn thừa nhận giữ mỏ cho mình.
+- Long sợ bỏ thời cơ.
+- Công sợ tác động và hỗ trợ.
+- Huy cần tiền nhưng thấy Tài.
+- Mỗi người đang nói đạo đức bằng ngôn ngữ lợi ích của mình.
+
+Cảnh 1 – Bảng phương án:
+- Nội bộ: lợi nhuận hạn chế bởi máy, kiểm soát cao.
+- Bán đứt: tiền nhanh, mất code.
+- Thuê: cần key/server/hỗ trợ.
+- Chưa cần chọn mô hình Quyển III; chỉ thấy đường.
+
+Cảnh 2 – Tranh luận:
+- Long: nếu không bán, đối thủ sẽ bán.
+- Công: lý do người khác sẽ làm không miễn trách nhiệm.
+- Huy: quy mô máy hiện tại còn quản được.
+- An: nói chưa đủ an toàn và chưa hiểu hậu quả.
+- Công hỏi còn vì giữ lợi nhuận không; An im rồi thừa nhận “có”.
+
+Cảnh 3 – Quyết định:
+- Chưa bán công cụ.
+- Chỉ nội bộ, không thêm máy quá giới hạn.
+- Dừng người dùng ngoài.
+- Tiếp tục đo tác động sản lượng và dấu hiệu phát hiện.
+- Ghi ngày xem lại, tránh “chưa” thành mãi.
+
+Cảnh 4 – Vân:
+- An kể dưới dạng câu hỏi hư cấu.
+- Vân liên tưởng Tiếu Hồng Trần từng châm người kiếm tiền từ phần chán.
+- Cô hỏi thẳng hắn có đang viết phần mềm không.
+- Hắn né, khiến nghi ngờ thân phận và hoạt động nhập vào nhau.
+
+Chi tiết:
+Bảng mô hình, biên bản nội bộ, log sản lượng, Yahoo.
+
+Cơ chế:
+Quyết định đạo đức thường trùng với phương án có lợi; chỉ khi lợi thay đổi mới biết nguyên tắc có thật hay không.
+
+Khoảng sáng:
+Long ký biên bản “phản đối nhưng chấp hành” rất trang trọng, rồi hỏi có được thêm một tài khoản cá nhân không.
+
+Câu hỏi:
+Nếu một lựa chọn đạo đức cũng giữ độc quyền lợi nhuận, người làm có quyền tự coi mình tốt hơn không?
+
+Lựa chọn:
+Giữ nội bộ, thừa nhận lợi ích là một phần lý do.
+
+Lợi:
+Kiểm soát rủi ro, tiếp tục dòng tiền nhỏ.
+
+Nợ:
+Thị trường đã lộ; khi giá mua tăng, ranh giới sẽ bị thử.
+
+Biến đổi:
+Công tôn trọng An hơn vì thừa nhận; Long không phục hoàn toàn; Vân nghi An đứng sau công cụ nào đó.
+
+Tỷ trọng:
+A20–B20–C60.
+
+AI không được bịa:
+- Không chốt mô hình thuê tháng.
+- Không mở bán.
+- Không để Vân biết auto cụ thể.
+
+Móc cuối:
+Mạng nhà Vân lại hỏng; lần này cô chủ động chọn đúng quán net đã thấy An.
+
+Dữ liệu liên tục:
+Quyết định chưa bán, ngày xem lại, Vân nghi phần mềm, chuẩn bị gặp lần hai.
+
+SỔ TRẠNG THÁI SAU CỤM 10:
+- Auto tạo dòng tiền nhỏ khi nhóm ngủ.
+- Nhóm có quỹ, chia lợi nhuận đầu và nguyên tắc khấu hao.
+- Long đã phá quy tắc một lần, bản thử có thể còn ngoài.
+- Dân cày Tài làm lộ mâu thuẫn giải phóng–mất việc.
+- Nhóm quyết định chưa bán, lý do gồm đạo đức và giữ lợi nhuận.
+- Vân nghi An vừa là sinh viên vừa có thể đang viết công cụ game.
+
+============================================================
+CỤM 11 – CÔ GÁI ĐỨNG SAU LƯNG | CHƯƠNG 111–115
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 111 – LẦN THỨ HAI Ở QUÁN NET
+------------------------------------------------------------
+
+Mốc thời gian:
+Một tối đầu năm 2010, vài tuần sau lần Vân nhìn thấy An từ xa.
+
+Vị trí trong arc:
+Đưa nghi ngờ của Vân từ một lần tình cờ thành chuỗi bằng chứng, nhưng vẫn chưa đối mặt.
+
+Chức năng duy nhất:
+Cho Vân nhìn thấy An mở cả Vô Danh Convert lẫn bản thảo, đồng thời nhận ra cách hắn sửa câu giống hệt “lão Tiếu”.
+
+Trạng thái đầu chương:
+- Vân chủ động đến quán vì mạng hỏng, nhưng cũng biết có khả năng gặp lại.
+- An không biết.
+- Quan hệ online vẫn thân nhưng đầy né tránh.
+- Auto nội bộ chạy ở phòng, An ra quán để viết/hỗ trợ hoặc tránh làm ồn.
+
+Mục tiêu công khai:
+- Vân: gửi bài, làm việc.
+- An: sửa chương, kiểm lỗi công cụ.
+- Chủ quán: xếp máy.
+- Vân: không xâm phạm quá mức.
+
+Mục tiêu ngầm:
+- Vân muốn tự bảo vệ mình khỏi tiếp tục tin một hình tượng giả.
+- An muốn giữ cả bút danh và đời sinh viên tách biệt.
+- Vân sợ đối mặt sẽ làm mất mối quan hệ.
+- Cô cũng có bản năng nghề nghiệp muốn ráp đủ dữ kiện.
+
+Cảnh 1 – Nhận ra:
+- Vân nghe giọng An nói với nhân viên/quản lý.
+- So với voice chat: cùng nhịp ngắt, không cần giống hoàn hảo.
+- Cô ngồi ở góc nhìn thấy một phần màn hình.
+- An mở Vô Danh Convert và file chương chưa đăng.
+
+Cảnh 2 – Cách sửa câu:
+- An đọc lại, xóa một câu giải thích tâm lý, thay bằng hành động.
+- Đó đúng kiểu tranh luận nhiều lần với Vân.
+- Cô nhìn thấy tiêu đề hoặc tên nhân vật riêng.
+- Không thể giải thích hoàn toàn bằng “người đánh máy” nữa, nhưng vẫn có thể là biên tập.
+
+Cảnh 3 – Vân tự dừng:
+- Cô không đọc tin nhắn riêng, không chụp màn hình rõ mặt.
+- Chuyển mắt về bài của mình.
+- Tự hỏi bằng chứng cần cho một bài báo khác bằng bằng chứng cần trong tình cảm.
+- Cô quyết định lần tới sẽ hỏi trực tiếp nếu bắt gặp.
+
+Cảnh 4 – Online sau đó:
+- An về/đăng chương.
+- Vân nhận xét một câu hắn vừa sửa.
+- Hắn ngạc nhiên vì cô chỉ đúng đoạn mới.
+- Cô nói “đoán”.
+- Lần đầu Vân giữ một bí mật ngược lại.
+
+Chi tiết vật chất/thời đại:
+Quán net, màn hình CRT/LCD cũ, cửa sổ Word/TXT, Yahoo, USB, tiếng game.
+
+Cơ chế:
+Khi một người nói dối, người kia dễ chuyển từ bạn sang điều tra viên. Nhưng trong quan hệ riêng, bằng chứng không giải quyết được cảm giác bị loại khỏi sự thật.
+
+Khoảng sáng:
+Một khách gọi nhân viên “ông chú”, Vân lại quay nhầm như lần trước rồi tự bực mình.
+
+Câu hỏi đạo đức:
+Vân tiếp tục quan sát có phải xâm phạm riêng tư, hay là phản ứng hợp lý trước việc An kiểm soát thông tin quá lâu?
+
+Lựa chọn của An:
+An chưa biết mình bị thấy; lựa chọn đạo đức của chương thuộc Vân: không chụp, không đọc sâu, chờ hỏi trực tiếp.
+
+Lợi trước mắt:
+Vân tránh đối đầu dựa trên bằng chứng chưa hoàn chỉnh.
+
+Nợ về sau:
+Cô đang giữ một tầng bí mật, khiến lần bắt quả tang có thêm cảm giác cả hai đều đã biết mà không nói.
+
+Biến đổi quan hệ:
+Vân gần như chắc An là người trực tiếp viết; cô không còn tin “ông chú thật” tồn tại độc lập.
+
+Tỷ trọng:
+A35–B55–C10.
+
+AI không được bịa:
+- Không để Vân nghe rõ tên Lưu An.
+- Không cho An nhận ra.
+- Không để cô chụp trộm dữ liệu riêng.
+- Không đối mặt ở chương này.
+
+Móc cuối:
+Vân nhìn thấy An lưu file với tổ hợp phím đúng lúc cô vừa nhắn Yahoo, nhưng cửa sổ tin nhắn đang thu nhỏ nên hắn chưa thấy.
+
+Dữ liệu liên tục:
+Vân đã thấy An lần hai, nhận ra cách sửa câu, quyết lần tới hỏi trực tiếp.
+
+------------------------------------------------------------
+CHƯƠNG 112 – NGƯỜI ĐÁNH MÁY SỬA CẢ DẤU PHẨY
+------------------------------------------------------------
+
+Mốc thời gian:
+Những ngày sau lần thấy thứ hai.
+
+Vị trí:
+Vân thử An bằng những câu hỏi về quá trình biên tập.
+
+Chức năng duy nhất:
+Làm lời giải thích “người đánh máy” tự mâu thuẫn qua những chi tiết nghề viết.
+
+Trạng thái đầu:
+- Vân chưa nói đã thấy.
+- An tưởng bí mật còn an toàn.
+- Cả hai đang sửa một chương.
+- Vân hiểu người đánh máy không thể tự ý sửa toàn bộ giọng.
+
+Mục tiêu công khai:
+- Vân: bàn dấu câu, nhịp chương.
+- An: bảo vệ bản sửa.
+- Vân: hỏi vai trò người đánh máy.
+- An: né.
+
+Mục tiêu ngầm:
+- Vân cho An cơ hội thú nhận tự nguyện.
+- An tưởng cô chỉ tò mò, tiếp tục dựng lớp.
+- Cô muốn biết hắn tin cô đến đâu.
+- Hắn sợ một khi nói tuổi, mọi lời từng chia sẻ bị coi là giả.
+
+Cảnh 1 – Cãi dấu phẩy:
+- Vân đề nghị bỏ/đổi một dấu để câu tự nhiên.
+- An phản bác bằng đúng thói quen sửa đã thấy.
+- Cô hỏi người đánh máy có quyền sửa câu không.
+- Hắn nói người đó “biết ý tác giả”.
+
+Cảnh 2 – Hỏi sâu:
+- Ai quyết cuối?
+- Khi tác giả ngủ, người đánh máy có đăng không?
+- Tại sao người đánh máy nhớ chuyện gia đình tác giả?
+- An trả lời từng câu nhưng càng trả lời càng tạo một cặp người gần như cùng não.
+
+Cảnh 3 – Phản đòn:
+- An hỏi Vân có phải đang phỏng vấn.
+- Cô nói nếu là bài báo, cô đã ghi âm; đây chỉ là hỏi người quen.
+- Câu làm hắn im vì xác lập quan hệ riêng.
+- Hắn vẫn không nói.
+
+Cảnh 4 – Vân kết:
+- Cô bảo “người đánh máy sửa cả dấu phẩy, chắc thân lắm”.
+- An đáp “không thân thì không dùng chung máy”.
+- Vân để lại câu “Ừ, thân đến mức dùng chung một người”.
+- Hắn đọc nhưng giả không hiểu.
+
+Chi tiết:
+Bản thảo có track thay đổi thủ công, dấu phẩy, Yahoo, thời gian chỉnh sửa.
+
+Cơ chế:
+Lời nói dối lâu ngày tạo một cấu trúc phải được bảo trì. Người nói bắt đầu dùng trí thông minh để tránh một câu thật đơn giản.
+
+Khoảng sáng:
+Màn cãi dấu phẩy có chất đời thường, không khí vừa căng vừa buồn cười.
+
+Câu hỏi:
+An sợ mất tình cảm nếu nói thật, nhưng tình cảm nào có thể tồn tại nếu người kia không được quyền biết mình đang nói với ai?
+
+Lựa chọn:
+Tiếp tục né dù nhận ra Vân đang cho cơ hội.
+
+Lợi:
+Hình tượng chưa chính thức sụp.
+
+Nợ:
+Vân chuyển từ nghi ngờ sang tổn thương có ý thức.
+
+Biến đổi:
+Cách xưng hô có thể lạnh hơn một nhịp; Vân không còn hùa theo trò “ông chú” vô tư.
+
+Tỷ trọng:
+A20–B70–C10.
+
+AI không được bịa:
+- Không để Vân thú nhận đã thấy.
+- Không cho An tự thú.
+- Không biến cãi dấu thành tán tỉnh ngọt.
+
+Móc cuối:
+Một tối khác, Vân vào đúng quán, thấy An ngồi cùng vị trí cũ và quyết định đi thẳng tới sau lưng hắn.
+
+Dữ liệu liên tục:
+Vân đã cho cơ hội tự thú, An không nhận, nhiệt độ quan hệ tăng.
+
+------------------------------------------------------------
+CHƯƠNG 113 – ÔNG CHÚ ĐANG ĐAU LƯNG À
+------------------------------------------------------------
+
+Mốc thời gian:
+Lần bắt gặp thứ ba tại quán net.
+
+Vị trí:
+Cao trào lộ bút danh.
+
+Chức năng duy nhất:
+Cho Vân bắt quả tang bằng một tin nhắn xuất hiện trên chính màn hình An.
+
+Trạng thái đầu:
+- An đang mở bản thảo, Vô Danh Convert và Yahoo.
+- Vân đứng sau lưng.
+- Cô đã gần chắc.
+- Hắn không biết.
+- Không có bạn cùng phòng ở ngay cạnh để cứu.
+
+Mục tiêu công khai:
+- Vân: xác nhận trực tiếp.
+- An: hoàn thành chương.
+- Cả hai: giữ thể diện giữa quán đông.
+
+Mục tiêu ngầm:
+- Vân muốn hắn quay lại và nói thật, không muốn tự đọc tên file.
+- An muốn kiểm soát mọi lần lộ, nhưng bị tước quyền ấy.
+- Cô giận nhưng cũng sợ hắn hoảng.
+- Hắn phản xạ che trước khi nghĩ.
+
+Cảnh 1 – Tin nhắn:
+- Vân đứng sau, dùng điện thoại/máy bên cạnh nhắn Yahoo: “Ông chú đang đau lưng à?”
+- Cửa sổ bật trên màn hình An.
+- Hắn đọc, tay dừng trên Ctrl+S.
+- Nhìn phản chiếu/màn hình rồi quay lại.
+
+Cảnh 2 – Phản xạ:
+- An đóng cửa sổ chat/bản thảo quá nhanh.
+- Hành động xác nhận nhiều hơn mọi lời.
+- Vân nhìn màn hình đã đóng, không cười.
+- Cô hỏi “người đánh máy đâu?”
+- Hắn không có câu đùa đủ nhanh.
+
+Cảnh 3 – Rời quán:
+- Không cãi lớn giữa đám đông.
+- An thanh toán/khóa máy, mang USB.
+- Vân đi trước hoặc chờ ngoài.
+- Khoảng đường ngắn căng hơn nhiều cuộc chat.
+
+Cảnh 4 – Câu đầu thật:
+- Vân hỏi “Anh là Tiếu Hồng Trần?”
+- An có thể đáp “Ừ” sau khoảng im, nhưng chưa giải thích.
+- Cô hỏi tiếp tại sao đóng cửa sổ khi đã bị thấy.
+- Hắn nói thói quen.
+- Cô đáp chính thói quen ấy mới là vấn đề.
+
+Chi tiết:
+Yahoo popup, tổ hợp Ctrl+S, màn hình, USB, tiền giờ máy, vỉa hè.
+
+Cơ chế:
+Người kiểm soát thông tin thường phản xạ bảo vệ quyền kiểm soát ngay cả khi bí mật không còn. Hành động che giấu sau khi bị bắt gặp gây đau hơn bí mật ban đầu.
+
+Khoảng sáng:
+Không pha trò nhiều; một chi tiết nhỏ là nhân viên quán hỏi An có lưu file chưa đúng lúc cả hai đang im.
+
+Câu hỏi:
+Điều làm Vân tổn thương là An trẻ, hay là hắn vẫn đóng cửa sổ như thể cô là mối đe dọa?
+
+Lựa chọn:
+An xác nhận bút danh, không tiếp tục phủ nhận.
+
+Lợi:
+Dừng chuỗi lời nói dối chính.
+
+Nợ:
+Phải giải thích mọi phần đã dựng; lòng tin không tự hồi.
+
+Biến đổi:
+Quan hệ online kết thúc dưới hình thức cũ; từ đây họ phải gặp như hai người thật.
+
+Tỷ trọng:
+A20–B75–C5.
+
+AI không được bịa:
+- Không cho Vân tát, khóc lóc ầm.
+- Không để An kể trùng sinh.
+- Không biến cảnh thành hài bắt gian.
+
+Móc cuối:
+Vân hỏi rất nhẹ: “Tôi đang giận một tác giả, một sinh viên hay một người đã ngồi bịa thêm người thứ ba để nói chuyện với tôi?”
+
+Dữ liệu liên tục:
+Vân biết An là Tiếu Hồng Trần; chưa biết tên đầy đủ nếu chưa giới thiệu; chưa biết trùng sinh/auto.
+
+------------------------------------------------------------
+CHƯƠNG 114 – KHÔNG CÒN ÔNG CHÚ NÀO KHÁC
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuộc nói chuyện sau khi rời quán.
+
+Vị trí:
+An thú nhận bút danh và các lời nói dối liên quan, giữ bí mật trùng sinh.
+
+Chức năng duy nhất:
+Thiết lập thỏa thuận mới: Vân giữ kín, An không bịa thêm một tác giả khác.
+
+Trạng thái đầu:
+- Vân bị tổn thương.
+- An sợ mất cô.
+- Hai người lần đầu nói mặt đối mặt.
+- Họ chưa quen ngoại hình, nhịp ngoài đời.
+
+Mục tiêu công khai:
+- Vân: biết phần nào là thật.
+- An: giải thích, xin giữ bí mật.
+- Cả hai: quyết định còn tiếp tục quan hệ không.
+
+Mục tiêu ngầm:
+- An muốn thú nhận đủ để giữ cô nhưng vẫn giữ trùng sinh và auto.
+- Vân muốn quyền đánh giá, không cần mọi bí mật.
+- Cô cũng ngại thừa nhận đã quan tâm một người trẻ hơn hình dung.
+- An sợ bị coi là đứa trẻ giả già.
+
+Cảnh 1 – Danh sách sự thật:
+- Tác giả là An.
+- “Người đánh máy” không tồn tại tách biệt.
+- Trải nghiệm công sở được kể từ “người quen” không hoàn toàn là chuyện nghe.
+- Không giải thích nguồn sâu, nói có những thứ chưa thể kể.
+- Vân hỏi câu nào trong các cuộc nói chuyện là thật; An trả lời phần cảm xúc/gia đình là thật.
+
+Cảnh 2 – Lý do:
+- An nói sợ bị coi trẻ con, sợ mất quyền được lắng nghe.
+- Vân chỉ ra hắn không chỉ giữ riêng tư mà còn chủ động tạo hình tượng để cô tin.
+- Không để An thắng bằng nỗi khổ.
+- Hắn nhận lỗi cụ thể: dựng người đánh máy và để cô nói với một ông chú không tồn tại.
+
+Cảnh 3 – Điều kiện:
+- Vân giữ kín bút danh vì đó là quyền riêng và công việc.
+- Đổi lại, không có “ông chú thật”, “đại diện”, “người đánh máy” mới.
+- Nếu chưa thể kể thì nói chưa thể kể, không bịa.
+- An đồng ý.
+- Cô chưa hứa tha thứ hoàn toàn.
+
+Cảnh 4 – Giới thiệu lại:
+- An nói tên thật, trường, tuổi.
+- Vân nói tên thật/đã biết phần nào.
+- Cả hai thấy tên thật lạ dù đã thân.
+- Xưng hô thay đổi lúng túng: từ ông–tôi sang cậu–tôi hoặc anh–em chưa ổn.
+- Không tỏ tình.
+
+Chi tiết:
+Ghế đá/quán nước vỉa hè, cốc trà, giấy ăn, điện thoại, tiếng xe.
+
+Cơ chế:
+Quyền riêng tư cho phép không kể; nó không cho phép tạo dữ kiện giả để điều khiển quyết định cảm xúc của người khác.
+
+Khoảng sáng:
+Khi giới thiệu lại, Vân bảo tên An nghe “hiền hơn văn”, An đáp tên cô không lạnh như nick; lửa nhẹ sau căng.
+
+Câu hỏi:
+Một lời xin lỗi có ý nghĩa gì nếu người xin vẫn giữ bí mật cốt lõi, nhưng lần này nói rõ rằng mình giữ?
+
+Lựa chọn:
+Thú nhận bút danh và lời nói dối, nói rõ còn điều chưa thể kể, không bịa thêm.
+
+Lợi:
+Vân không cắt quan hệ, đồng ý giữ kín.
+
+Nợ:
+Trùng sinh và auto vẫn là hai khoảng tối; Vân sẽ đánh giá hắn theo việc có giữ điều kiện hay không.
+
+Biến đổi:
+Hai người bước sang quan hệ đời thật có ranh giới mới.
+
+Tỷ trọng:
+A25–B65–C10.
+
+AI không được bịa:
+- Không để Vân tha ngay hoặc hôn.
+- Không cho An kể auto chi tiết.
+- Không nói trùng sinh.
+- Không gọi đủ họ tên liên tục.
+
+Móc cuối:
+Vân nhìn hắn một lúc rồi nói: “Trẻ hơn tôi tưởng. Nhưng mắt thì đúng là già hơn ảnh.”
+
+Dữ liệu liên tục:
+Vân biết tên, tuổi, Bách Khoa, bút danh; điều kiện không bịa; bí mật trùng sinh/auto còn.
+
+------------------------------------------------------------
+CHƯƠNG 115 – NGƯỜI THẬT KHÓ NÓI HƠN
+------------------------------------------------------------
+
+Mốc thời gian:
+Những ngày đầu sau khi lộ thân phận.
+
+Vị trí:
+Khóa cụm bằng sự ngượng ngùng đời thật và tái thiết quan hệ.
+
+Chức năng duy nhất:
+Cho An và Vân thử làm việc/gặp nhau như hai người thật, chứng minh thân mật online không tự chuyển nguyên vẹn.
+
+Trạng thái đầu:
+- Vân giữ kín.
+- Cô còn giận.
+- An không biết xưng hô.
+- Bạn cùng phòng chưa biết Vân là Cô Bé Lạnh Lùng.
+- Hai người có bản thảo cần sửa.
+
+Mục tiêu công khai:
+- Gặp để sửa chương/bài.
+- Vân: kiểm chứng An giữ điều kiện.
+- An: không diễn ông chú.
+- Cả hai: tìm nhịp nói mới.
+
+Mục tiêu ngầm:
+- An muốn cô nhìn thấy mình vẫn là người cũ.
+- Vân sợ mình bị hấp dẫn bởi hình tượng hơn con người.
+- Họ đều để ý ngoại hình, nhưng không nói thẳng.
+- An vẫn có thói giấu auto.
+
+Cảnh 1 – Buổi gặp:
+- Chọn quán nước/căng tin rẻ.
+- Im hơn chat.
+- An nói một câu, Vân chờ như đợi chữ tiếp nhưng hắn không biết đặt tay.
+- Cô nhận xét ngoài đời hắn ít nói hơn.
+
+Cảnh 2 – Sửa bài:
+- Bàn giấy/laptop, tranh dấu phẩy và nhân vật nữ.
+- Khi công việc vào, hai người trở lại nhịp cũ.
+- Vân bắt gặp hắn định bịa lý do một cuộc gọi, hắn dừng và nói “việc phòng, chưa kể được”.
+- Đây là lần đầu giữ điều kiện đúng.
+
+Cảnh 3 – Bạn cùng phòng:
+- Long gọi/đến tình cờ, tưởng Vân là bạn học/bạn gái.
+- An giới thiệu tên, không bút danh.
+- Long nói quá nhiều về lão Tiếu trước mặt chính người biết bí mật.
+- Vân phải nhịn cười; An chịu trận.
+- Không để Long nhận ra.
+
+Cảnh 4 – Chia tay:
+- Vân chưa gọi ông chú nữa hoặc dùng để trêu có điều kiện.
+- Cô bảo lòng tin chưa sửa xong như file.
+- An không hứa “sẽ không giấu gì”, chỉ hứa không bịa.
+- Quan hệ được tiếp tục, không được xóa lỗi.
+
+Chi tiết:
+Căng tin/quán nước, bánh mì, laptop/bản in, cuộc gọi phòng, xe buýt.
+
+Cơ chế:
+Sự thật không phục hồi lòng tin ngay; nó chỉ cho hai người một mặt đất thật để bắt đầu trả nợ.
+
+Khoảng sáng:
+Long ngồi chửi Tiếu Hồng Trần cắt chương trước hai người, Vân đá chân An dưới bàn để hắn không cười lộ.
+
+Câu hỏi:
+Một người có thể yêu/thân với cả bút danh và con người thật khi hai hình tượng không trùng hoàn toàn không?
+
+Lựa chọn:
+An thực hành nói “chưa kể được” thay vì bịa; Vân tiếp tục làm việc cùng.
+
+Lợi:
+Quan hệ không đứt, có nhịp đời thật đầu tiên.
+
+Nợ:
+Auto và quá khứ già dặn vẫn có thể khiến Vân cảm thấy bị loại khỏi đời hắn.
+
+Biến đổi:
+Vân thành người duy nhất ngoài Tuệ Anh biết bút danh; An có một người gặp được cả hai thân phận.
+
+Tỷ trọng:
+A45–B50–C5.
+
+AI không được bịa:
+- Không tỏ tình.
+- Không để Long phát hiện.
+- Không cho Vân vào phòng ký túc tự nhiên nếu chưa phù hợp quy định/bối cảnh.
+- Không biến buổi gặp quá lãng mạn.
+
+Móc cuối:
+Vân kéo bản thảo lại, nói: “Được rồi, ông chú giả. Chương bốn mươi mốt bắt đầu từ đâu?”
+
+Dữ liệu liên tục:
+Quan hệ đời thật bắt đầu; An giữ lời không bịa lần đầu; Long đã gặp Vân nhưng không biết nick.
+
+SỔ TRẠNG THÁI SAU CỤM 11:
+- Hồng Vân biết Lưu An là Tiếu Hồng Trần, biết tuổi, tên và trường.
+- Cô chưa biết trùng sinh, auto Kiếm Thế hoặc toàn bộ nguồn tiền.
+- Vân đồng ý giữ kín với điều kiện An không bịa thêm nhân vật trung gian.
+- An và Vân đã gặp, sửa bản thảo trực tiếp, chưa yêu công khai.
+- Long gặp Vân dưới tên thật nhưng không biết Cô Bé Lạnh Lùng.
+- Tuệ Anh và Vân là hai người biết bút danh, chưa biết nhau.
+- Lòng tin đang được xây lại, không được coi như đã xong.
+
+============================================================
+CỤM 12 – VÔ DANH CHƯƠNG 41–60 VÀ DẤU VẾT BẤT THƯỜNG | CHƯƠNG 116–120
+============================================================
+
+------------------------------------------------------------
+CHƯƠNG 116 – CHÍCH DƯƠNG KIẾM VÀ MIỄN TỘI KIM BÀI
+------------------------------------------------------------
+
+Mốc thời gian:
+Sau khi Vân biết thân phận, đầu giai đoạn hai người trực tiếp biên tập.
+
+Vị trí:
+Tái cấu trúc quan hệ An–Vân bằng công việc cụ thể và mở tuyến truyện 41–60.
+
+Chức năng duy nhất:
+Cho hai người cùng xử lý một nút truyện về quyền miễn tội và nội ứng, qua đó phản chiếu quyền lực thật.
+
+Trạng thái đầu:
+- Vân có quyền đọc bản nháp trước.
+- An chưa quen có người ngồi cạnh sửa.
+- Truyện đang có Chích Dương Kiếm, Miễn Tội Kim Bài và nghi nội ứng.
+- Quan hệ chưa hoàn toàn mềm.
+
+Mục tiêu công khai:
+- An: hoàn thành logic vật phẩm/quyền miễn.
+- Vân: làm rõ ai chịu hậu quả.
+- Độc giả tương lai: hiểu mà không bị giảng.
+- Cả hai: làm việc đúng thời gian.
+
+Mục tiêu ngầm:
+- An muốn chứng minh mình vẫn là tác giả sâu sắc thật, không chỉ nhờ hình tượng.
+- Vân muốn xem hắn có chịu chia quyền biên tập.
+- Cô nhạy với vật phẩm cho người có quan hệ được miễn luật.
+- Hắn nhạy với việc bị sửa trước mặt.
+
+Cảnh 1 – Miễn tội:
+- Vật phẩm không xóa mọi tội, chỉ trì hoãn/cho quyền gặp người xử.
+- Vân phản đối bản đầu quá tiện.
+- Đề nghị cho người thường chịu hậu quả trong lúc nhân vật có bài miễn.
+- An thấy giống nhà trường nhưng không nói.
+
+Cảnh 2 – Nội ứng:
+- Không cho nội ứng ác thuần; họ bị giữ lợi ích/người thân hoặc tin phe mình đúng.
+- Vân hỏi bằng chứng nào đủ buộc tội.
+- An muốn dùng log; cô nhắc log cũng do người có quyền ghi.
+- Cuộc tranh nghề viết và hệ thống.
+
+Cảnh 3 – Đời thường:
+- Ăn bánh mì, giành bàn phím, tranh dấu phẩy.
+- Vân xóa một câu An thích; hắn phục hồi; cô xóa lần nữa.
+- Hài từ thao tác, không tán tỉnh lố.
+- Hai người có nhịp thật.
+
+Cảnh 4 – Đăng:
+- Chương có tranh luận về “miễn tội”.
+- Long đọc và bảo có quan hệ thật tốt.
+- Công nghe, nói vật phẩm chỉ chuyển quyền xét xử chứ không xóa log.
+- An nhìn hai thế giới dính nhau.
+
+Chi tiết:
+Bản thảo, bánh mì, bàn phím, vật phẩm game, bình luận.
+
+Cơ chế:
+Đặc quyền thường không được gọi là miễn luật; nó là quyền được trì hoãn, gặp người quyết định hoặc giải thích trước.
+
+Khoảng sáng:
+Tranh bàn phím, bánh mì bị nguội, Vân gọi hắn ông chú giả khi cố bảo vệ câu văn dở.
+
+Câu hỏi:
+Một cơ chế ưu tiên có luôn bất công, hay có lúc nó cần để sửa sai máy móc? Ai được cầm nó?
+
+Lựa chọn:
+An chia quyền sửa bản nháp với Vân nhưng giữ quyết định cuối, nói rõ.
+
+Lợi:
+Truyện chặt hơn, quan hệ nghề nghiệp ổn.
+
+Nợ:
+An quen Vân tham gia nhưng chưa chia sẻ phần công việc khác của đời mình.
+
+Biến đổi:
+Vân từ độc giả thành biên tập cộng tác trực tiếp.
+
+Tỷ trọng:
+A35–B45–C20.
+
+AI không được bịa:
+- Không kể nguyên truyện lồng quá dài.
+- Không để Vân viết thay.
+- Không cho hai người yêu ngay.
+
+Móc cuối:
+Huy về phòng muộn, nói phòng lab đêm nay lại sáng dù lịch chính thức ghi đóng cửa.
+
+Dữ liệu liên tục:
+Truyện bước vào chương 41+, Vân biên tập trực tiếp, Huy phát hiện lab dùng đêm.
+
+------------------------------------------------------------
+CHƯƠNG 117 – PHÒNG LAB SAU MƯỜI MỘT GIỜ
+------------------------------------------------------------
+
+Mốc thời gian:
+Một đêm Huy quay lại CLB/phòng lab.
+
+Vị trí:
+Nhắc quyền lực trường chưa biến mất sau thắng lợi với thầy Trịnh.
+
+Chức năng duy nhất:
+Cho Huy phát hiện nhóm sinh viên khác đang làm dự án ngoài ban đêm bằng máy trường.
+
+Trạng thái đầu:
+- Huy có chìa khóa/quyền vào.
+- Dự án cũ đã ghi tên nhóm một phần.
+- Thầy Trịnh hoặc người khác vẫn có dự án.
+- Nhóm An bận auto/truyện.
+
+Mục tiêu công khai:
+- Huy: lấy đồ/kiểm máy.
+- Sinh viên trong lab: hoàn thành deadline.
+- Người phụ trách: giữ kín việc dùng máy.
+- An: hiểu tình hình mà không kéo Huy vào vụ mới.
+
+Mục tiêu ngầm:
+- Huy thấy mô hình lặp lại, day dứt Tuấn Anh.
+- Sinh viên mới tin đây là cơ hội.
+- Người phụ trách sợ bị mất quyền dùng phòng.
+- An muốn can thiệp nhưng biết Huy vừa ổn.
+
+Cảnh 1 – Cửa sáng:
+- Lab đáng lẽ đóng.
+- Vài sinh viên làm, ăn mì, ngủ ghế.
+- Máy trường chạy dự án doanh nghiệp.
+- Lịch chính thức không ghi.
+
+Cảnh 2 – Huy hỏi:
+- Người làm nói tự nguyện, thầy hứa chứng nhận.
+- Một người không biết tên khách hàng.
+- Huy thấy email yêu cầu gần sáng giống mình trước.
+- Không ai muốn bị “cứu”.
+
+Cảnh 3 – Phòng ký túc:
+- Huy kể.
+- Long muốn chụp.
+- Công hỏi tài sản trường được phép dùng thế nào.
+- An nói trước hết hỏi người trong cuộc có muốn gì.
+- Đây là dấu hiệu hắn học từ vụ Tuấn Anh/Huy.
+
+Cảnh 4 – Lựa chọn:
+- Huy chỉ hướng dẫn nhóm kia lưu email, giờ, phiên bản và hỏi giấy xác nhận.
+- Không báo ngay.
+- An giữ thông tin, không dùng danh tiếng gây áp lực.
+- Cơ chế tiếp tục, nhưng vài người có công cụ tự vệ hơn.
+
+Chi tiết:
+Phòng lab đêm, mì cốc, ghế ngủ, lịch đóng cửa, email deadline.
+
+Cơ chế:
+Một chiến thắng cá nhân không thay đổi mô hình nếu lợi ích của thầy, doanh nghiệp và sinh viên cần cơ hội vẫn còn.
+
+Khoảng sáng:
+Long muốn đặt tên chiến dịch điều tra, bị Huy cấm vì đây không phải game.
+
+Câu hỏi:
+Biết một cơ chế có thể hại người có tạo nghĩa vụ phải phá nó, ngay cả khi người đang tham gia không muốn?
+
+Lựa chọn:
+Không làm lớn thay người trong cuộc; cung cấp cách giữ bằng chứng.
+
+Lợi:
+Không đẩy sinh viên mới vào rủi ro, họ có thêm khả năng thương lượng.
+
+Nợ:
+Hệ thống tiếp tục; An lại chọn giải pháp cục bộ.
+
+Biến đổi:
+Huy từ người bị dùng thành người cảnh báo người sau; An tôn trọng lựa chọn hơn nhưng vẫn chưa thay đổi trường.
+
+Tỷ trọng:
+A25–B10–C65.
+
+AI không được bịa:
+- Không để Tuấn Anh có bằng chứng mới.
+- Không bắt quả tang thầy nhận tiền.
+- Không cho nhóm sinh viên nổi dậy.
+
+Móc cuối:
+Trong khi Huy nói chuyện phòng lab, Long khoe trong bang rằng phòng mình “ngủ cũng có Huyền Tinh”.
+
+Dữ liệu liên tục:
+Dự án ngoài vẫn chạy, sinh viên mới đã được cảnh báo, Long lỡ khoe sản lượng.
+
+------------------------------------------------------------
+CHƯƠNG 118 – MỘT PHÉP TÍNH TRONG BANG HỘI
+------------------------------------------------------------
+
+Mốc thời gian:
+Ngay sau lời khoe của Long.
+
+Vị trí:
+Người ngoài đầu tiên suy luận có auto bằng dữ liệu hành vi.
+
+Chức năng duy nhất:
+Cho một người chơi kỹ tính chứng minh sản lượng và thời gian online không thể là cày tay bình thường.
+
+Trạng thái đầu:
+- Long đã nói quá.
+- Tài khoản nhóm online dài, tuyến đều.
+- Có người chơi tên/nick cần khóa sau, giỏi quan sát thị trường.
+- Nhóm chưa bán auto.
+
+Mục tiêu công khai:
+- Người chơi: hỏi nguồn vật phẩm.
+- Long: khoe kỹ năng/kênh.
+- An: giảm dấu vết.
+- Công: đối chiếu dữ liệu lộ.
+- Huy: kiểm hệ thống.
+
+Mục tiêu ngầm:
+- Người chơi muốn mua lợi thế, chưa muốn tố.
+- Long muốn được nể.
+- An sợ bí mật lộ nhưng cũng nhận ra khách thật.
+- Công muốn chứng minh độ trễ ngẫu nhiên không đủ che.
+- Người ngoài có thể đang thử giá.
+
+Cảnh 1 – Phép tính:
+- Giờ online, quãng đường, số lần nhiệm vụ, sản lượng.
+- Người chơi so với cày tay tối đa.
+- Chỉ ra tài khoản phản ứng đều qua đêm.
+- Không cần kỹ thuật hack, chỉ dữ liệu công khai.
+
+Cảnh 2 – Long chữa:
+- Nói nhiều người thay ca.
+- Đối phương hỏi sao thao tác giống nhau.
+- Long nói máy khỏe.
+- Càng chữa càng lộ.
+- Cuối cùng người kia nhắn riêng, không tố công khai.
+
+Cảnh 3 – Nhóm xử:
+- An giảm sản lượng, đổi tuyến, tạm dừng một số tài khoản.
+- Công nói vấn đề không chỉ mẫu mà tổng năng suất.
+- Huy nhắc máy đang chạy quá lâu.
+- Long nhận lỗi nhưng cho rằng đây là bằng chứng thị trường.
+
+Cảnh 4 – Tin nhắn:
+- Người chơi hỏi mua “công cụ”, không dùng chữ auto trước.
+- Đưa giá ban đầu khá cao so thu nhập sinh viên.
+- Cam kết không chia.
+- An chưa trả lời, chụp/lưu tin.
+
+Chi tiết:
+Chat bang, bảng tính sản lượng, giờ online, log, giá đề nghị.
+
+Cơ chế:
+Dữ liệu tổng hợp có thể lộ hành vi dù từng hành động riêng trông bình thường. Người biết bí mật không nhất thiết tố; họ có thể biến nó thành cơ hội mua.
+
+Khoảng sáng:
+Long tự hào “người ta tính được vì mình làm quá tốt”, bị cả phòng đồng thanh bảo im.
+
+Câu hỏi:
+Người phát hiện gian lận rồi xin mua khác gì người tố cáo, và bí mật có trở thành tài sản của họ không?
+
+Lựa chọn:
+An tạm giảm hoạt động, chưa bán, chưa phủ nhận với đối phương.
+
+Lợi:
+Có thời gian đánh giá, tránh tố công khai.
+
+Nợ:
+Một người ngoài có bằng chứng suy luận và biết nhóm có thể bán.
+
+Biến đổi:
+Long mất quyền khoe; An bắt đầu nhìn khách đầu tiên như cánh cửa.
+
+Tỷ trọng:
+A20–B15–C65.
+
+AI không được bịa:
+- Không để người chơi biết code.
+- Không cho nhà phát hành khóa ngay.
+- Không biến người mua thành phản diện.
+
+Móc cuối:
+An trả lời ngắn: “Không có hàng bán.” Đối phương nâng giá gấp đôi.
+
+Dữ liệu liên tục:
+Người mua đầu tiềm năng, phép tính sản lượng, hệ thống giảm tải, giá nâng.
+
+------------------------------------------------------------
+CHƯƠNG 119 – KHÔNG CÓ HÀNG BÁN
+------------------------------------------------------------
+
+Mốc thời gian:
+Cuộc thương lượng kín với người hỏi mua.
+
+Vị trí:
+Thử ranh giới “chưa bán” bằng một mức giá đủ gây dao động.
+
+Chức năng duy nhất:
+Cho nhóm tranh luận đề nghị cao và An từ chối lần đầu.
+
+Trạng thái đầu:
+- Người mua cam kết giữ bí mật.
+- Giá bằng nhiều tháng thu nội bộ dự kiến.
+- Nhóm biết người khác sớm muộn viết được.
+- Chưa có key/hỗ trợ/hợp đồng.
+
+Mục tiêu công khai:
+- Người mua: mua bản hoặc quyền dùng.
+- An: từ chối.
+- Long: bán thử.
+- Công: phân tích rủi ro.
+- Huy: hỏi hỗ trợ và máy.
+
+Mục tiêu ngầm:
+- An bị hấp dẫn bởi giá và việc thị trường công nhận kỹ thuật.
+- Long thấy cơ hội đổi đời nhỏ.
+- Công sợ bán một bản là không thể quay lại.
+- Huy nghĩ đến tiền gia đình/thiết bị nhưng không nói ngay.
+- Người mua muốn độc quyền lợi thế.
+
+Cảnh 1 – Đề nghị:
+- Mua file chạy một máy hoặc nhiều.
+- Hứa không chia, nhưng không có cách bảo đảm.
+- Muốn hỗ trợ khi game cập nhật.
+- Giá cao nhưng không tính đời hỗ trợ.
+
+Cảnh 2 – Bảng nhanh:
+- Nếu bán, code có thể bị phân tích/chia.
+- Tài khoản người mua bị khóa sẽ đổ trách nhiệm.
+- Cần cập nhật liên tục.
+- Nội bộ mất lợi thế.
+- Long nói giá bù được.
+
+Cảnh 3 – Huy nói:
+- Tiền này thật sự lớn với cậu.
+- Nhưng nếu bán rồi phải thức hỗ trợ đêm, nhóm quay lại bán thời gian.
+- Câu nối ba quyền của An.
+- Công hỏi quyền dừng nằm đâu.
+
+Cảnh 4 – Từ chối:
+- An nói không có sản phẩm thương mại, không nhận cam kết miệng.
+- Không lên đạo đức.
+- Người mua không giận, chỉ nói tăng giá lần cuối hoặc để cửa mở.
+- Long tiếc nhưng chấp hành.
+
+Chi tiết:
+Tin nhắn giá, bảng rủi ro, log cập nhật game, máy đang chạy.
+
+Cơ chế:
+Giá mua cao dễ che chi phí tương lai và biến một giao dịch thành cam kết hỗ trợ vô hạn.
+
+Khoảng sáng:
+Long tính giá ra số bữa cơm có thịt, Công bắt đổi sang giờ hỗ trợ để cậu tỉnh.
+
+Câu hỏi:
+Từ chối vì nguyên tắc khác gì từ chối vì chưa xây được cách bán an toàn?
+
+Lựa chọn:
+Không bán bản hiện tại.
+
+Lợi:
+Giữ code, lợi thế và ranh giới nội bộ.
+
+Nợ:
+Nhóm đã biết mức sẵn sàng trả; ý tưởng thương mại hóa không thể quên.
+
+Biến đổi:
+Huy và Công hiểu An không chỉ tham tiền; Long bắt đầu nghĩ mô hình khác thay bán đứt.
+
+Tỷ trọng:
+A20–B20–C60.
+
+AI không được bịa:
+- Không bán lén.
+- Không cho giá đủ thành triệu phú.
+- Không chốt thuê tháng ở đây.
+
+Móc cuối:
+Người mua gửi câu cuối: “Cậu không bán thì sớm muộn cũng có người khác viết.”
+
+Dữ liệu liên tục:
+Đề nghị đầu bị từ chối, mức giá đã biết, nhu cầu hỗ trợ lộ, mô hình bán chưa chọn.
+
+------------------------------------------------------------
+CHƯƠNG 120 – SAU CÁNH CỬA
+------------------------------------------------------------
+
+Mốc thời gian:
+Đêm kết Quyển II, giữa năm 2010 theo mốc khóa của đề cương.
+
+Vị trí:
+Khép “Vô Danh Hữu Danh”, mở Quyển III “Cỗ Máy Kiếm Bạc”.
+
+Chức năng duy nhất:
+Tổng hợp ba thay đổi: nhóm bạn đã thành cộng sự, Vân biết bút danh, auto từ công cụ nội bộ thành cơ hội thị trường.
+
+Trạng thái đầu:
+- Ba máy đang chạy ở quy mô giới hạn.
+- Người mua đã nâng giá và để cửa.
+- Vân đang sửa bản thảo với An nhưng chưa biết auto.
+- Huy, Công, Long có vai trò thực tế.
+- Trường học và website vẫn tồn tại với các món nợ chưa giải.
+
+Mục tiêu công khai:
+- Nhóm: quyết định đêm nay tiếp tục chạy hay dừng sau dấu vết bị phát hiện.
+- An: hoàn thành chương 60 của truyện.
+- Vân: sửa bản thảo/nhắn.
+- Mỗi người: trở lại đời sinh viên bình thường sáng mai.
+
+Mục tiêu ngầm:
+- An muốn đứng trước cánh cửa thị trường nhưng chưa bước.
+- Long muốn mở rộng.
+- Công muốn quy tắc trước tiền.
+- Huy muốn tiền thật nhưng sợ máy và nghĩa vụ.
+- Vân muốn được tham gia đời thật của An, không biết còn một căn phòng máy khác.
+
+Cảnh 1 – Quyết định đêm:
+- Giảm số tài khoản, chạy phần đã thống nhất.
+- Không tắt hoàn toàn vì chưa có cảnh báo nhà phát hành.
+- Công niêm phong bản code/phiên bản.
+- Huy kiểm dây, quạt.
+- Long tắt chat bang và không khoe.
+
+Cảnh 2 – Bản thảo:
+- Lồng ngắn các mốc Chích Dương Kiếm, dược lô, mất tiền ngu trên diễn đàn, Tàng Bảo Đồ, Tiêu Viêm, Ngự Kiếm Quyết, Mạnh Thiên Chính.
+- Vân sửa cùng An: cãi dấu, ăn bánh mì, giành bàn phím.
+- Tên tương lai xuất hiện tự nhiên, chưa thành bí ẩn công khai.
+- Cảnh ấm cho thấy An có người nhìn thấy Tiếu Hồng Trần thật.
+
+Cảnh 3 – Những món nợ còn:
+- Huy nhắc phòng lab vẫn sáng.
+- Công cất sổ quyền admin và tiền.
+- Long nhìn tin nhắn người mua.
+- An nhìn cửa sổ website, bản thảo, auto.
+- Ba thân phận đã tồn tại cùng một lúc nhưng chỉ An biết toàn bộ.
+
+Cảnh 4 – Hình ảnh kết:
+- Quạt ba máy quay đều, âm thanh như cỗ máy in tiền nhỏ.
+- Sản lượng không lớn nhưng đều.
+- An không nói “sẽ bán”.
+- Hắn mở lại tin nhắn: người khác sẽ viết.
+- Ngoài cửa, ký túc xá ồn; sáng mai vẫn có tiết học.
+- Hắn hiểu cánh cửa đã mở. Sau cửa có thể là thị trường, cũng có thể là vực.
+
+Chi tiết:
+Ba máy, quạt, log, bánh mì, bản thảo, tin nhắn giá, sổ Công, ổ điện cha làm.
+
+Cơ chế:
+Công nghệ trở thành thị trường không phải khi code hoàn thành, mà khi có người sẵn sàng trả tiền, người làm thấy chi phí hỗ trợ và nhóm bắt đầu phải phân quyền.
+
+Khoảng sáng:
+Long ngủ vẫn lẩm bẩm giá vật phẩm; Vân nhắn chê dấu phẩy; Huy kéo chăn che tiếng quạt; Công dán giấy nhắc tiết sáng.
+
+Câu hỏi trung tâm kết quyển:
+An muốn mua quyền tắt điện thoại, nhưng sản phẩm sắp bán có thể khiến người khác mua quyền gọi hắn bất cứ lúc nào. Hắn sẽ bán công cụ hay bán lại chính thời gian của mình dưới hình thức khác?
+
+Lựa chọn:
+Chưa bán, tiếp tục chạy nội bộ và bắt đầu nghiên cứu mô hình.
+
+Lợi:
+Giữ quyền kiểm soát, có thời gian chuẩn bị.
+
+Nợ:
+Thị trường đã biết có công cụ; đối thủ và khách hàng sẽ không chờ mãi.
+
+Biến đổi:
+- Huy, Công, Long không còn chỉ là bạn cùng phòng mà là ba người cùng giữ một bí mật kiếm tiền.
+- Vân bước vào đời thật của An nhưng vẫn đứng ngoài bí mật auto.
+- An từ người có danh tiếng nhỏ tiến tới người có sản phẩm bị thị trường gọi tên.
+
+Tỷ trọng:
+A40–B20–C40.
+
+AI không được bịa:
+- Không bán ở chương cuối.
+- Không cho VinaCent xuất hiện chính thức.
+- Không cho Vân phát hiện auto.
+- Không để nhóm giàu.
+- Không giải quyết trường học hoặc Thiên Cơ.
+
+Móc cuối quyển:
+“Cậu không bán thì sớm muộn cũng có người khác viết.” Dòng chữ đứng yên trên màn hình, còn phía sau nó, ba nhân vật vẫn chạy không biết mệt.
+
+Dữ liệu chuyển sang Quyển III:
+- Auto nội bộ chạy trên ba máy, số tài khoản giới hạn, đã có độ trễ và log.
+- Khách đầu tiên hỏi mua và nâng giá; nhóm từ chối.
+- Long thiên về tăng trưởng, Công thiên về kiểm soát, Huy thiên về hạ tầng và chi phí, An giữ code lõi/quyền chốt.
+- Website Vô Danh có tài khoản, xác thực và phân quyền; An giữ siêu quản trị.
+- Hồng Vân biết An là Tiếu Hồng Trần, chưa biết trùng sinh và auto.
+- Vô Danh Truyền Kỳ tới khoảng chương 60.
+- Thầy Trịnh đã nhượng bộ một phần nhờ danh tiếng, nhưng mô hình dùng sinh viên còn.
+- Thiên Cơ chưa có độc quyền và vẫn là người giữ lưu lượng đối lập.
+- Tiền auto mới đủ cải thiện bữa ăn, quỹ và thiết bị nhỏ; không đủ làm giàu.
+
+============================================================
+SỔ KHÓA CUỐI QUYỂN II
+============================================================
+
+1. TRẠNG THÁI LƯU AN
+- Sinh viên năm nhất Bách Khoa.
+- Có ba năng lực đang hội tụ: viết nội dung, làm công cụ, nhìn hệ thống giao dịch.
+- Bắt đầu thích cảm giác dùng danh tiếng/lợi ích để khiến người có quyền nhượng bộ.
+- Vẫn tự xem mình là người bị chèn ép, chưa nhận mình có quyền với bạn và người dùng.
+- Đã cố ý giữ siêu quản trị website ngoài giám sát.
+- Đã thêm hành vi giống người vào auto, tức biết mình đang né phát hiện.
+
+2. NHÓM BỐN NGƯỜI
+- Bùi Quốc Huy: phần cứng, hạ tầng, tính hao mòn; ghét bố thí, đã trải nghiệm bị thầy dùng.
+- Trương Đức Công: log, test, đối soát, định nghĩa; phản đối auto nhưng tham gia đặt rào.
+- Đỗ Thành Long: game, bang hội, thị trường, khách; từng tự phát bản thử và tự chốt giá.
+- Lưu An: lõi kỹ thuật, sản phẩm, quyền chốt; chưa chia sở hữu hoặc cổ phần.
+- Họ là bạn và cộng sự thực tế, chưa phải công ty, chưa ký thỏa thuận cổ phần.
+
+3. HỒNG VÂN
+- Biết Lưu An là Tiếu Hồng Trần, biết tuổi, trường và tên thật.
+- Giữ bí mật với điều kiện An không bịa thêm nhân vật trung gian.
+- Đang biên tập bản thảo trực tiếp, đã gặp Long nhưng Long không biết nick cô.
+- Chưa biết trùng sinh.
+- Chưa biết auto và nguồn thu từ vật phẩm.
+- Lòng tin đã tổn thương nhưng đang được xây bằng hành động.
+
+4. TUỆ ANH VÀ GIA ĐÌNH
+- Tuệ Anh ở quê vẫn biết bút danh trước Vân.
+- Gia đình chỉ biết website, truyện và sửa máy; không biết auto.
+- An còn nợ cha tiền máy.
+- Ổ điện cha làm đang là hạ tầng của phòng, phải quay lại như biểu tượng an toàn và gia đình.
+- An phải giữ lời liên lạc với em, không được chỉ gửi tiền.
+
+5. SẢN PHẨM VÀ HẠ TẦNG
+- Vô Danh Convert miễn phí, dữ liệu cục bộ, backup/log, website chính thức.
+- Website có hosting rẻ, mirror, trang xác thực, phân quyền; An giữ tài khoản gốc.
+- Auto Kiếm Thế nội bộ có:
+  + trạng thái nhân vật;
+  + danh sách vật phẩm;
+  + log;
+  + phân bãi;
+  + reconnect giới hạn;
+  + điều phối nhiều tài khoản số nhỏ;
+  + độ trễ/sai lệch giống người;
+  + dừng khi bất thường.
+- Chưa có hệ thống key thương mại, tài khoản khách, máy chủ xác thực thuê tháng hoặc cập nhật tự động hoàn chỉnh.
+
+6. TIỀN
+- Thu nhập sửa máy, bản in, thẻ truyện và vật phẩm game đều nhỏ.
+- Có quỹ nhóm, quy tắc trừ điện/hao mòn/phí trước chia.
+- Chưa đủ thuê văn phòng, mua dàn máy lớn hoặc bỏ học.
+- Không được tự nhảy số doanh thu.
+- Giao dịch vật phẩm đầu đã diễn ra; công cụ chưa được bán.
+
+7. MÓN NỢ ĐẠO ĐỨC
+- An không đứng tên trong vụ Tuấn Anh, chỉ đưa dữ liệu riêng.
+- Dùng danh tiếng để ép thầy Trịnh ghi tên cho nhóm, nhưng sinh viên khác không được thay đổi cơ chế.
+- Giữ siêu quản trị không bị log.
+- Dùng lý do “giải phóng phần chán” và “quy mô nhỏ” để tiếp tục auto.
+- Giữ auto độc quyền vừa vì đạo đức vừa vì lợi nhuận.
+- Giấu auto với Vân và gia đình.
+- Biến các lựa chọn của bạn thành bảng tiêu chí/KPI ngày càng tự nhiên.
+
+8. CÁC VẬT/CÂU PHẢI QUAY LẠI
+- Ổ điện của cha.
+- Miếng thịt cuối và bữa cơm hai món thịt.
+- Sổ giờ CLB của Huy.
+- Hồ sơ Tuấn Anh bị lưu kín.
+- Mẫu một trang.
+- Mật khẩu siêu quản trị.
+- “Miễn phí không có nghĩa phục vụ miễn phí.”
+- “Người khác sẽ viết.”
+- Điều kiện của Vân: chưa kể được thì nói chưa kể được, không bịa.
+
+9. CẤM NHẢY CẤP ĐẦU QUYỂN III
+- Chưa được gọi auto là doanh nghiệp lớn.
+- Phải tranh mô hình bán đứt, tự cày và thuê tháng trước khi chọn.
+- Phải xây key, xác thực, cập nhật, hỗ trợ rồi mới tăng khách.
+- Phải cho Hắc Hồ cạnh tranh thật, không bị đánh bại nhanh.
+- Phải tiếp tục học, ký túc, tiền điện, máy, khóa tài khoản và hỗ trợ khách.
+- Không được cho Vân chấp nhận auto dễ dàng chỉ vì tình cảm.
+- Không được cho nhóm chia cổ phần đẹp ngay; quyền, công, tiền và code đang lệch nhau.
+
+============================================================
+LỆNH DÙNG FILE NÀY CHO AI VIẾT TRUYỆN
+============================================================
+
+Khi viết một chương:
+- Chỉ dùng dữ liệu chương hiện tại, các chương trước và sổ trạng thái tương ứng.
+- Không kéo kết quả chương sau lên trước.
+- Viết đúng đời sống sinh viên Hà Nội năm 2009–2010: ký túc xá, quán net, Yahoo, điện thoại phổ thông, USB, máy tính cũ, tiền mặt, xe buýt và Internet có giới hạn.
+- Giữ giọng từng nhân vật:
+  + An sắc, né chuyện riêng bằng đùa; khi giận nói chậm và đủ.
+  + Huy ngắn, thẳng, tình cảm qua việc làm, ghét nhận bố thí.
+  + Đức Công chính xác, hỏi định nghĩa, không chấp nhận từ mơ hồ.
+  + Thành Long nói nhanh, chen ngang, phóng đại, dùng tiếng game đúng thời đại.
+  + Vân sắc, hỏi bằng chi tiết, khi giận chuyển lịch sự/lạnh, không nói hết cảm xúc.
+- Mỗi cảnh phải có việc vật lý đang diễn ra.
+- Phản biện xã hội phải nằm trong máy lỗi, giờ làm, tên bị xóa, tiền điện, quyền admin, bài bị gỡ hoặc người chịu hậu quả.
+- Không để An luôn đúng.
+- Không biến Vân thành lương tâm biết đi.
+- Không biến thầy Trịnh, Thiên Cơ, người chơi auto hoặc sinh viên quan hệ thành quỷ một màu.
+- Không chép hoặc phỏng dịch câu chữ ba truyện tham chiếu.
+- Mỗi chương khoảng 2.800–3.800 chữ khi viết hoàn chỉnh, 3–5 cảnh, kết đúng móc đã khóa.

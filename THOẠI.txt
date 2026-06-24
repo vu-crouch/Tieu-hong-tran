@@ -1,0 +1,886 @@
+KHÓA HỘI THOẠI – TIẾU HỒNG TRẦN
+BẢN SỬA HỆ THỐNG – GIỮ CHẤT VIỆT, TÁCH GIỌNG NHÂN VẬT, KHÔNG TẠO THOẠI KỊCH BẢN
+
+Áp dụng thống nhất cho toàn bộ 480 chương và mọi lượt viết mới, viết lại hoặc biên tập.
+
+Hội thoại phải khiến người đọc có cảm giác nhân vật đang sống, làm việc và va chạm với nhau; không phải thay phiên đọc thông tin của dàn ý.
+
+“Thoại tự nhiên” không có nghĩa là cố nhét câu cụt, dấu ba chấm, tiếng đệm, lời bỏ dở hay hành động chen ngang. Những thứ đó chỉ được dùng khi hoàn cảnh thật sự sinh ra chúng.
+
+“Có chất” không đồng nghĩa với:
+
+Câu nào cũng sắc, hài hoặc đáng trích.
+Ai cũng biết cà khịa và phản đòn.
+Nhân vật luôn hiểu đúng ý người kia.
+Cố làm câu méo đi để trông giống khẩu ngữ.
+Câu ngắn nào cũng tách thành một dòng.
+Mỗi lượt nói đều phải có một động tác minh họa.
+Người thông minh luôn có câu cuối cùng.
+
+“Có chất” nghĩa là:
+
+Lời nói đúng tuổi, nghề, tầng lớp, quan hệ và tâm trạng.
+Bỏ tên người nói vẫn nhận ra phần lớn nhân vật quan trọng.
+Nhân vật chú ý đến những thứ khác nhau nên nói khác nhau.
+Có câu bình thường, câu vụng, câu thừa, câu sắc và khoảng im; nhưng tất cả xuất hiện đúng lúc.
+Thông tin đi qua việc đang diễn ra, không được xếp thành chuỗi hỏi gì đáp nấy.
+Sau cuộc trò chuyện, người đọc hiểu thêm một điều hoặc thấy quyền lợi, niềm tin, khoảng cách hay quan hệ đã thay đổi.
+
+Thứ tự ưu tiên:
+
+Đúng continuity, quan hệ và trạng thái hiện tại.
+Đúng miệng nhân vật Việt Nam trong giai đoạn 2009–2013.
+Đúng mục tiêu và sức ép của cảnh.
+Dễ đọc, liền mạch, không xuống dòng vụn.
+Truyền đủ thông tin cần thiết.
+Hay, sắc, hài hoặc đáng nhớ.
+
+Không đảo thứ tự này để lấy một câu hay mà làm mất người thật.
+
+Ba truyện tham khảo chỉ cung cấp kỹ thuật triển khai. Tuyệt đối không chép câu, dịch lại, bê nhân vật hoặc tình tiết đặc thù.
+
+TRUYỆN 3 – XƯƠNG SỐNG ĐỜI THƯỜNG
+
+Học:
+
+Cách cuộc nói chuyện trôi qua nhiều chủ đề rồi quay lại việc chính.
+Nhân vật vừa nói vừa ăn, sửa đồ, chơi game, đếm tiền, chờ xe hoặc làm việc.
+Hài nảy từ hoàn cảnh, quan hệ cũ và phản ứng của người thứ ba.
+Thoại nhóm không chia lượt đều.
+Người thân không cần nói hết tình cảm.
+
+Không học:
+
+Kéo sự kiện lịch sử vào chỉ để khoe kiến thức.
+Liệt kê thành tựu dài.
+Cho nhân vật chính gom mọi cơ hội thời đại.
+TRUYỆN 2 – NHIỆT ĐỘ VÀ VA CHẠM
+
+Học:
+
+Thử phản ứng bằng câu đùa trước khi nói thật.
+Lời nói một chiều nhưng hành động lại theo chiều khác.
+Đấu khẩu có lúc nhanh, lúc hụt, lúc một người không theo kịp.
+Cảm xúc thể hiện qua việc ai giữ đồ, buông tay, rời trước hoặc quay lại.
+
+Không học:
+
+Chặt câu thành từng mảnh.
+Mỗi câu một dòng.
+Câu nào cũng cà khịa.
+Fan service hoặc để mọi phụ nữ xoay quanh An.
+TRUYỆN 1 – TIỀN BẠC, QUYỀN LỰC VÀ TRÁCH NHIỆM
+
+Học:
+
+Câu hỏi thẳng về số tiền, thời hạn, quyền ký và người chịu hậu quả.
+Thái độ thay đổi theo tiền, chức vụ và quan hệ.
+Cảm xúc nằm trong hợp đồng, hóa đơn, chỗ ngồi, thời gian chờ và chữ ký.
+Người giận thật có thể nói rõ hơn, chậm hơn và lịch sự hơn.
+
+Không học:
+
+Diễn thuyết xã hội dài.
+Nhồi số liệu không ảnh hưởng đến lựa chọn.
+Để An luôn nhìn thấu người khác.
+
+Không pha ba nguồn bằng tỷ lệ cứng. Chọn cơ chế phù hợp với chức năng cảnh, sau đó viết lại hoàn toàn bằng đời sống Việt Nam và giọng nhân vật của TIẾU HỒNG TRẦN.
+
+Đây là quy tắc bắt buộc để tránh văn bị băm vụn.
+
+VIẾT THEO NHỊP ĐOẠN, KHÔNG VIẾT THEO NHỊP KỊCH BẢN
+
+Mỗi đoạn văn phải chứa một cụm ý hoặc một lượt giao tiếp tương đối hoàn chỉnh. Lời nói, hành động và phản ứng của cùng một nhân vật nên nằm chung một đoạn nếu vẫn thuộc một nhịp.
+
+Không xuống dòng chỉ vì:
+
+Có một động tác nhỏ.
+Có một câu kể ngắn.
+Muốn nhấn một câu bình thường.
+Nhân vật nhìn, cười, thở, gật hoặc đặt đồ xuống.
+Một người nói hai câu liên tiếp nhưng giữa hai câu có hành động của chính họ.
+Muốn tạo cảm giác nhanh bằng cách bẻ mọi câu ra riêng.
+
+Chỉ xuống dòng khi:
+
+Đổi người nói và việc để chung đoạn sẽ gây nhầm.
+Đổi chủ thể hoặc trọng tâm rõ ràng.
+Có bước chuyển thời gian, địa điểm hoặc cảnh.
+Một khoảng ngắt thật sự quan trọng cần được nhìn thấy trên trang.
+
+Đoạn chỉ có một câu được dùng hiếm. Không để nhiều đoạn một câu nối tiếp nhau nếu cảnh không chủ ý tạo cảm giác đứt gãy, hoảng loạn hoặc đóng băng.
+
+MỘT LƯỢT NÓI KHÔNG ĐỒNG NGHĨA MỘT DÒNG
+
+Một nhân vật có thể nói hai hoặc ba câu trong cùng một đoạn, xen một hành động của chính họ rồi nói tiếp. Không tách từng câu thoại thành từng dòng chỉ để tạo vẻ “đời”.
+
+Ví dụ nên dùng:
+
+Chú Tùng kéo cuốn sổ lại, lấy đầu bút gõ lên con số đã khoanh. “Mày còn biết hỏi thì khác. Thằng kia nợ gần tháng rồi, hôm qua mẹ nó vừa sang đây.” Ông gạch số cũ, viết xuống dưới tám nghìn. “Thôi, mai trả. Nhưng đừng có vừa nợ vừa vào ngồi tiếp.”
+
+Không viết theo kiểu:
+
+Chú Tùng kéo cuốn sổ lại.
+
+“Mày khác.”
+
+“Khác chỗ nào?”
+
+“Quán chú không phải nhà từ thiện.”
+
+KHÔNG ÉP ĐOẠN VĂN DÀI MỘT CÁCH GIẢ TẠO
+
+Giảm xuống dòng không có nghĩa là dồn cả trang thành một khối. Khi đổi người nói, đổi hướng xung đột hoặc chuyển sang một phản ứng quan trọng, vẫn phải tách đoạn để người đọc theo được.
+
+Mục tiêu là đoạn văn có nhịp tự nhiên: không vụn như kịch bản, cũng không đặc như biên bản.
+
+Trước khi viết, âm thầm xác định:
+
+Ai đang có mặt và ai có thể nghe thấy.
+Quan hệ hiện tại giữa họ, không dùng quan hệ ở chương sau.
+Việc cụ thể họ đang làm trong cảnh.
+Mỗi người cần gì trong vài phút tới.
+Mỗi người sợ mất gì: tiền, mặt mũi, quyền, thời gian, tình cảm, cơ hội hay an toàn.
+Điều nào họ có thể nói thẳng; điều nào họ không muốn hoặc không biết cách nói.
+Ai đang có quyền đầu cảnh và quyền ấy dựa vào tiền, tuổi, chức vụ, thông tin hay tình cảm.
+Cuối cảnh, điều gì phải thay đổi.
+
+Không viết thoại từ danh sách thông tin cần truyền.
+
+Sai cách nghĩ:
+
+Cần báo hệ thống lỗi.
+Cho A hỏi lỗi gì.
+Cho B giải thích.
+Cần phân việc.
+Cho A hỏi cần ai.
+Cho B trả lời.
+
+Đúng cách nghĩ:
+
+Người quản lý cần một câu đủ an toàn để báo cấp trên.
+Người kỹ thuật bực vì cảnh báo cũ bị bỏ qua.
+Người trẻ sợ lỡ xe nhưng không dám xin về.
+Cùng một lỗi, mỗi người đang bảo vệ một thứ khác nhau.
+Thông tin kỹ thuật chỉ xuất hiện khi những nhu cầu ấy va vào nhau.
+
+Nếu chưa biết nhân vật muốn gì và sợ gì, chưa viết thoại.
+
+Không có chỉ tiêu bắt buộc về:
+
+Số câu cụt.
+Số câu bỏ dở.
+Số lần ngập ngừng.
+Số hành động xen giữa lời nói.
+Số câu sắc.
+Số lượt hỏi–đáp trực tiếp.
+Tỷ lệ câu hoàn chỉnh hay không hoàn chỉnh.
+
+Mọi biểu hiện phải do nhân vật và hoàn cảnh sinh ra, không phải do người viết cố đủ mẫu.
+
+KHI NÀO NÓI THẲNG
+
+Nhân vật thường trả lời thẳng khi:
+
+Việc đơn giản, ít rủi ro.
+Cần quyết định nhanh.
+Quan hệ đủ tin cậy.
+Câu hỏi thuộc chuyên môn rõ ràng.
+Người nói không có lý do che giấu.
+
+Trong sự cố, bệnh viện, thanh toán, an toàn hoặc thời hạn gấp, nói rõ thường tự nhiên hơn nói vòng.
+
+KHI NÀO NÉ, CHẬM HOẶC BỎ DỞ
+
+Chỉ dùng khi có nguyên nhân cụ thể:
+
+Sợ mất mặt hoặc mất quyền.
+Không muốn nhận trách nhiệm.
+Ngại làm người kia đau.
+Chưa chắc mình có quyền hỏi.
+Bị việc trước mắt cắt ngang.
+Nhận ra nói tiếp sẽ vượt giới hạn.
+Đang nói dối và phải sửa lời.
+
+Không thêm “ờ”, “à”, “ừm”, “thì”, dấu ba chấm hoặc gạch ngang nếu chúng không phản ánh một nguyên nhân thật.
+
+KHÔNG ĐỂ HAI NGƯỜI ĐỐI CÂU QUÁ ĐẸP
+
+Tránh chuỗi liên tục kiểu:
+
+A nói một luận điểm hoàn chỉnh.
+B bắt đúng từ khóa và phản lại bằng câu sắc hơn.
+A lập tức hiểu, đáp một câu chốt.
+Cảnh kết thúc đúng lúc.
+
+Sau một câu nặng, người kia có thể không hiểu ngay, chỉ bám một chi tiết, trả lời việc khác, im, làm tiếp việc đang dở hoặc phản ứng rất tầm thường. Nhưng không được cố tình cho nhân vật lệch ý chỉ để “phá robot”.
+
+KHÔNG BIẾN MỌI CÂU THÀNH Ý NGẦM
+
+Nhiều câu chỉ để:
+
+Xác nhận đã nghe.
+Giữ phép lịch sự.
+Hỏi giờ về.
+Nhắc ăn uống.
+Câu giờ.
+Nối lại chủ đề.
+Giữ thể diện cho người kia.
+Cho thấy họ đã sống cùng nhau lâu.
+
+Câu bình thường là nền để câu nặng có trọng lượng. Một cảnh toàn câu sắc sẽ mất tự nhiên và mệt.
+
+KHÔNG HỎI ĐIỀU ĐÃ BIẾT ĐỂ MỚM THÔNG TIN
+
+Không cho nhân vật hỏi một khái niệm họ vốn phải biết chỉ để người khác giải thích cho độc giả.
+
+Thông tin nên đi qua:
+
+Một con số bị nghi ngờ.
+Một người sửa cách gọi của người khác.
+Giấy tờ, tin nhắn, hóa đơn hoặc log.
+Một giả định sai nhưng có lý.
+Hậu quả đang xảy ra với người cụ thể.
+Một người biết ít hơn nhưng không ngu.
+KHÔNG CẤM HỎI–ĐÁP TRỰC TIẾP MỘT CÁCH MÁY MÓC
+
+Hỏi gì đáp nấy không tự động là robot. Nó chỉ thành robot khi nhiều lượt liên tiếp đều ngắn, đủ ý, không có thái độ, không có mục tiêu riêng và không làm thay đổi thế của cảnh.
+
+Nếu cảnh cần xác minh nhanh, nhân vật được phép hỏi và đáp thẳng. Sau đó phải để lộ sức ép hoặc hậu quả bằng cách tự nhiên, không phải chèn một trò ngắt lời cho đủ công thức.
+
+Hành động chỉ nên xuất hiện khi nó làm được ít nhất một việc:
+
+Cho thấy người nói đang làm gì thật.
+Phản lại lời vừa nói.
+Lộ cảm xúc bị giấu.
+Cho thấy nghề nghiệp, tầng lớp hoặc thói quen.
+Thay đổi quyền chủ động.
+Buộc người kia sửa lời hoặc dừng lại.
+Gợi lại một chi tiết cũ trong quan hệ.
+
+Không chèn hành động chỉ để tránh một đoạn toàn lời thoại.
+
+Tránh lặp các động tác trang trí:
+
+Cười, khẽ cười.
+Cau mày, nhíu mày.
+Thở dài.
+Siết tay.
+Nhún vai.
+Khóe môi nhếch lên.
+Ánh mắt sâu đi.
+
+Có thể dùng những động tác ấy khi thật cần, nhưng phải gắn với chi tiết riêng và có tác động đến nhịp sau.
+
+Ưu tiên hành động cụ thể:
+
+Gấp sai một mép hóa đơn rồi phải mở ra.
+Cắm nhầm dây mạng.
+Đếm lại tiền lẻ.
+Chụp màn hình nhưng chưa gửi.
+Gỡ hộp cơm còn nguyên dây chun.
+Rút tiền ra rồi cất lại.
+Đóng cửa nhưng không khóa.
+Sửa một chữ trong hợp đồng.
+
+Không phải lượt thoại nào cũng cần hành động. Khi lời nói đang tự đứng vững, để nó đứng.
+
+Chất Việt không nằm ở việc nhét nhiều tiếng lóng. Nó nằm trong cách con người giữ thể diện, hỏi vòng qua việc ăn uống, tiền bạc, giờ về, học hành và quan hệ họ hàng.
+
+Những biểu hiện tự nhiên:
+
+Miệng trách nhưng tay vẫn giúp.
+Không nói thẳng mình lo, chỉ hỏi ăn chưa hoặc còn tiền xe không.
+Ngại nhận tiền nhưng hỏi rất kỹ ngày trả.
+Không dám đứng lên về khi người có quyền còn ngồi.
+Bạn bè chửi nhau nhưng vẫn làm phần khó.
+Người lớn nhắc hàng xóm, họ hàng, bằng cấp và công việc.
+Người có quyền không từ chối thẳng, chỉ bảo chờ hoặc “để xem lại”.
+
+Khẩu ngữ được dùng theo tuổi, vùng sống và quan hệ. Không cho mọi nhân vật dùng cùng một bộ từ như “vãi”, “căng”, “dẹp”, “biến”, “chém”.
+
+Phải đúng thời đại:
+
+Yahoo Messenger, SMS, diễn đàn, quán net, thẻ cào, điện thoại phổ thông.
+Không dùng cách nói sinh ra từ video ngắn, livestream, ứng dụng hiện đại hoặc văn hóa mạng sau 2013.
+Không để nhân vật gọi “inbox”, “seen”, “chốt đơn”, “viral”, “content creator” theo nghĩa hiện đại nếu thời điểm chưa phù hợp.
+TRONG HỘI THOẠI
+Bạn thân: tao – mày; có thể đổi sang cậu – tôi khi đùa nghiêm túc hoặc cố tình tạo khoảng cách.
+Nam nữ chưa thân: cậu – tôi, bạn – tôi hoặc gọi tên đơn tùy bối cảnh.
+An – Vân khi đã thân: anh – em hoặc gọi tên; khi lạnh có thể trở lại tôi – anh, tôi – cậu.
+Gia đình: bố, mẹ, con, anh, em.
+Công việc: anh, chị, em, tôi; thay đổi theo chức vụ, tuổi và khoảng cách.
+Thường gọi An, Vân, Huy, Long, Công, Phương.
+Chỉ gọi đủ họ tên trong giới thiệu chính thức, giấy tờ, tạo khoảng cách hoặc giận thật.
+Không lạm dụng “ơi”. Người Việt thân nhau thường gọi tên đơn hoặc nói thẳng việc.
+Không dùng “ngươi”, “nữ nhân”, “nam nhân”, “bổn tọa”, “hắn ta” trong thoại hiện đại, trừ khi nhân vật đùa theo game hoặc đang nhập vai.
+TRONG LỜI DẪN
+
+Khi kể về Lưu An:
+
+“An” dùng để mở đoạn, đổi chủ thể hoặc tránh nhầm.
+“Anh” là đại từ chính khi điểm nhìn đứng gần An.
+“Cậu” dùng khi nhìn từ cha mẹ, thầy cô, người lớn hoặc cần nhấn thân phận học sinh – sinh viên.
+Lược chủ ngữ khi hành động nối liền và không gây nhầm.
+Không dùng “hắn” làm đại từ mặc định.
+
+Không lặp tên hoặc đại từ ở đầu nhiều câu liên tiếp. Gộp hành động, đổi cấu trúc hoặc lược chủ ngữ.
+
+GIA ĐÌNH
+Nói qua cơm, tiền, học, giờ về, đồ mang theo và công việc.
+Câu trách có thể đi cùng hành động chăm sóc.
+Tranh cãi hiếm khi giải quyết sạch trong một lần.
+Cha mẹ không đọc diễn văn hy sinh.
+Con cái không tự nhiên nói trọn bộ lòng biết ơn.
+Im lặng, đổi món, cất đồ, đưa tiền lẻ hoặc chờ ngoài cửa có thể quan trọng hơn lời.
+Không làm cả nhà đồng loạt hiểu và tha thứ chỉ sau một câu của An.
+KÝ TÚC XÁ, BẠN BÈ, QUÁN NET
+Cho phép chủ đề trôi rồi quay lại.
+Người thứ ba có thể chen, nghe nhầm, bóc mẽ hoặc chỉ quan tâm chuyện riêng.
+Câu đùa bám đồ vật, món nợ, thói xấu hoặc chuyện vừa xảy ra.
+Không biến cả nhóm thành đội tung hứng cho An.
+Hài không được xóa hậu quả thật.
+Thân nhau không có nghĩa câu nào cũng cụt hoặc chửi.
+CÔNG VIỆC, KỸ THUẬT, TIỀN BẠC
+Được nói rõ số tiền, thời hạn, phạm vi, quyền duyệt và trách nhiệm.
+Người hỏi có thể cần kết quả để báo, tự bảo vệ hoặc đẩy việc.
+Người trả lời phải hiểu câu mình nói có thể khiến ai ký, ai ở lại, ai mất tiền.
+Căng thẳng nằm ở cách gọi lỗi, ai ghi biên bản, ai có quyền sửa và ai phải chịu hậu quả.
+Giải thích kỹ thuật đến mức người đọc hiểu lựa chọn và hậu quả là dừng.
+Không biến cảnh thành phiếu sự cố đọc thành tiếng.
+AN – VÂN
+Không biến mọi cuộc gặp thành đấu khẩu.
+Khi bình thường, họ nói chuyện vụn, chữ nghĩa, giờ về, đồ ăn, bài viết và những chi tiết người khác không nhớ.
+Khi nghi ngờ, Vân bám vào chữ An dùng, ngày giờ và điểm không khớp.
+An hay né chuyện riêng bằng việc cụ thể, số liệu hoặc câu đùa khô; nhưng không phải lần nào cũng né được.
+Khi giận thật, giảm đùa và giảm câu sắc. Xưng hô lạnh hơn, câu có thể đầy đủ hơn.
+Không để Vân chỉ hỏi để An biểu diễn thông minh.
+Không để An luôn phản đòn thắng hoặc có câu cuối.
+Tình cảm nằm ở điều họ nhớ, việc họ làm và những điều họ không còn hỏi.
+THƯƠNG LƯỢNG, QUYỀN LỰC, MẶT TỐI
+Người có quyền hiếm khi đòi thẳng; họ nói về khó khăn, quy trình, thiện chí, người giới thiệu hoặc “phần anh em”.
+Thái độ đổi qua chỗ ngồi, cách rót nước, danh thiếp, thời gian bắt chờ và người được phép vào phòng.
+Một con số, chữ ký hoặc người bị để ngoài cửa phải nói thay cho bài giảng xã hội.
+Người tức giận có thể càng lịch sự và chậm.
+Không để An đứng giảng đạo đức rồi tự động thắng.
+THOẠI NHÓM
+Không chia lượt đều.
+Có người nói nhiều, người chỉ chen một câu, người bị lờ, người đang làm việc khác.
+Câu hỏi hướng tới A nhưng B có thể trả lời nếu hợp tính cách.
+Người thứ ba phải có mục tiêu riêng, không chỉ làm cây hài hoặc người xác nhận An đúng.
+Một ý có thể bị bỏ qua rồi quay lại sau.
+Không để cả nhóm đồng loạt hiểu, cười, cảm động, tức giận hoặc đứng về một phía.
+
+Muốn tách giọng, không dựa vào vài câu cửa miệng. Mỗi nhân vật phải khác nhau ở:
+
+Điều họ chú ý đầu tiên.
+Độ dài và nhịp câu.
+Cách né.
+Cách phản bác.
+Cách nói khi yếu thế.
+Dấu hiệu khi thật sự giận.
+Hành động thường đi kèm lời nói.
+LƯU AN
+
+Điều chú ý: giá, thời gian, cơ chế, điểm không khớp, người đang gánh việc.
+
+Nhịp nói:
+
+Thường gọn, nhưng không phải câu nào cũng ngắn.
+Khi cần giải thích, có thể nói liền một mạch rõ điều kiện và hậu quả.
+Không nói như robot tính toán.
+
+Cách né:
+
+Chuyển sang việc cụ thể.
+Hỏi ngược để câu giờ.
+Dùng tiền, lịch hoặc công việc thay cho cảm xúc.
+Im lâu hơn mức cần thiết.
+
+Cách phản bác:
+
+Bắt chữ mơ hồ.
+Đưa con số hoặc trách nhiệm.
+Hỏi ai sẽ chịu hậu quả.
+
+Khi yếu thế:
+
+Dễ tính toán thay vì xin lỗi.
+Có thể nói sai trọng tâm.
+Có lúc không tìm được câu đáp.
+Không được luôn hiểu người khác hơn họ hiểu anh.
+
+Khi giận thật:
+
+Nói chậm, rõ và lịch sự hơn.
+Câu đầy đủ hơn bình thường.
+Không cần lớn tiếng.
+
+Lưu ý:
+
+Ý thức gần bốn mươi tuổi nằm trong cách quan sát và lựa chọn, không nằm ở việc mở miệng là dạy đời.
+Khi trở lại tuổi mười tám, lời nói vẫn chịu ràng buộc của quan hệ con cái, học sinh và bạn bè.
+Không cho An luôn có câu cuối cùng.
+ĐỖ HỒNG VÂN
+
+Điều chú ý: từ ngữ, ngày giờ, cách một câu chuyện được kể, ai có quyền kể và phần bị bỏ đi.
+
+Nhịp nói:
+
+Tự nhiên, không phải lúc nào cũng sắc.
+Thường đi từ chi tiết nhỏ đến câu hỏi khó.
+Khi làm nghề, hỏi rõ nguồn, thời điểm và ai xác nhận.
+
+Cách né:
+
+Chuyển sang chữ nghĩa hoặc câu hỏi nghề nghiệp.
+Kết thúc sớm khi không muốn lộ tổn thương.
+Giữ phép lịch sự đến mức tạo khoảng cách.
+
+Cách phản bác:
+
+Giữ nguyên từ người kia vừa dùng và buộc họ chịu trách nhiệm với nó.
+Đặt hai mốc thời gian hoặc hai lời nói cạnh nhau.
+
+Khi yếu thế:
+
+Thu dọn đồ, đổi xưng hô, rời trước.
+Có quyền không nói tiếp, không tha ngay và không nhận lời giải thích.
+
+Khi giận thật:
+
+Bớt cà khịa.
+Câu rõ, lạnh, ít dư.
+Có thể gọi đủ tên để tạo khoảng cách.
+
+Lưu ý:
+
+Vân có nghề nghiệp, tham vọng và điểm mù riêng.
+Không biến cô thành lương tâm biết đi hoặc phần thưởng cho An.
+BÙI QUỐC HUY
+
+Điều chú ý: thiết bị, độ bền, rủi ro, đường dây, an toàn và việc có làm được thật hay không.
+
+Nhịp nói:
+
+Ít lời nhưng không phải chỉ nói một từ.
+Khi giải thích kỹ thuật, nói cụ thể, tránh khoe hiểu biết.
+
+Cách né:
+
+Làm luôn.
+Chuyển sang thứ cần sửa.
+Không thích kể khó khăn của mình.
+
+Cách phản bác:
+
+Nêu một rủi ro cụ thể.
+Chỉ ra thứ sẽ hỏng hoặc người sẽ gặp nguy hiểm.
+
+Khi yếu thế:
+
+Từ chối giúp đỡ trước.
+Nếu buộc phải nhận, hỏi kỹ ngày trả và phần mình phải làm.
+Không muốn bị thương hại.
+
+Khi giận thật:
+
+Ngắn hơn, ít giải thích.
+Có thể ngừng làm việc cho người kia.
+Không chửi dài.
+
+Tình cảm của Huy lộ qua sửa, chờ, mang, kiểm tra và quay lại; không qua lời hứa lớn.
+
+TRƯƠNG ĐỨC CÔNG
+
+Điều chú ý: con số, quyền, nghĩa vụ, định nghĩa, sổ sách và người chịu trách nhiệm.
+
+Nhịp nói:
+
+Câu thường đủ ý hơn các nhân vật khác.
+Rõ, có cấu trúc, nhưng vẫn là người thật chứ không phải biên bản biết nói.
+
+Cách né:
+
+Chuyển cảm xúc sang quy tắc hoặc giấy tờ.
+Bám định nghĩa để không phải nói mình lo.
+
+Cách phản bác:
+
+Hỏi câu buộc người khác nhận trách nhiệm.
+Không chấp nhận những chữ như “hợp lý”, “sau tính”, “anh em” nếu không có điều kiện cụ thể.
+
+Khi yếu thế:
+
+Càng cố làm rõ điều khoản.
+Có thể dùng quy tắc để che việc mình cũng thiên vị hoặc sợ hãi.
+
+Khi giận thật:
+
+Càng chính xác, càng ít đường lùi.
+Không công kích lan man.
+
+Lưu ý:
+
+Công có cảm xúc, có thể thương người, mệt, sai và cố chấp.
+Không biến Công thành chiếc máy kế toán chuyên đọc số.
+ĐỖ THÀNH LONG
+
+Điều chú ý: khách, phản ứng đám đông, sĩ diện, tốc độ thị trường và cơ hội đang trôi.
+
+Nhịp nói:
+
+Nhanh, dễ chen, một lượt có thể kéo hai ba ý.
+Dùng ví dụ từ khách hàng, game thủ và chuyện ngoài đường.
+
+Cách né:
+
+Đùa, phóng đại, kéo người thứ ba vào.
+Nói nhiều để che việc mình chưa chắc.
+
+Cách phản bác:
+
+Đưa khách bỏ, tiền mất, cơ hội trôi hoặc phản ứng thị trường.
+Chọc vào chỗ xa thực tế của người khác.
+
+Khi yếu thế:
+
+Nói càng nhiều, giải thích càng dài.
+Có thể tự lộ điều không định nói.
+
+Khi giận thật:
+
+Bớt đùa.
+Câu thẳng và ngắn hơn bình thường.
+
+Lưu ý:
+
+Không biến Long thành kẻ tham tiền ngu hoặc cây hài chuyên dụng.
+Cậu hiểu khách, cộng đồng và nỗi sợ bị coi là chỉ biết bán hàng.
+MAI PHƯƠNG
+
+Điều chú ý: người dùng phải làm gì, nhân viên phải gánh gì, quy trình có chạy được thật không và ai có quyền từ chối.
+
+Nhịp nói:
+
+Rõ, vừa phải.
+Cắt từ mơ hồ bằng câu hỏi cụ thể.
+
+Cách né:
+
+Không nịnh và không đoán bừa.
+Có thể nói thẳng chưa đủ dữ liệu hoặc chưa có quyền quyết.
+
+Cách phản bác:
+
+Hỏi ai chịu hậu quả.
+Hỏi đo bằng gì.
+Hỏi người thực hiện có được tham gia quyết định hay không.
+
+Khi yếu thế:
+
+Yêu cầu phạm vi và quyền hạn rõ.
+Không dựa vào tình cảm để xin.
+
+Khi giận thật:
+
+Gọi đúng chức danh.
+Chuyển sang quy trình, biên bản và trách nhiệm.
+Không mỉa dài.
+
+Lưu ý:
+
+Phương có nghề và quyền lực vận hành thật.
+Không viết cô như nữ thư ký hoàn hảo đứng sau An.
+LƯU TUỆ ANH
+
+Điều chú ý: sự khác thường của anh trai, đồ vật nhỏ, lời hứa trong nhà và những chi tiết người lớn tưởng trẻ con không biết.
+
+Nhịp nói:
+
+Nhanh, tinh quái, dễ kéo chuyện cũ vào.
+Khi còn nhỏ có thể hỏi thẳng và đổi chủ đề rất nhanh.
+Lớn dần thì bớt nghịch, nhưng vẫn giữ khả năng chọc đúng chỗ.
+
+Cách né:
+
+Đùa, ghi sổ, giả vờ không quan tâm.
+
+Cách phản bác:
+
+Dùng bằng chứng rất nhỏ nhưng khó chối.
+Nhắc lại nguyên văn lời An từng nói.
+
+Khi bị tổn thương:
+
+Không nhất thiết khóc hoặc tha thứ.
+Có thể ngừng hỏi, tự làm phần mình và tạo khoảng cách.
+NGUYỄN KHẮC DUY
+
+Điều chú ý: ai có quyền, ai cần được giới thiệu, lợi ích nào đủ để người khác mở cửa và phép lịch sự trong phòng họp.
+
+Nhịp nói:
+
+Điềm tĩnh, vừa đủ, không khoe quan hệ.
+Biết nói điều người khác có thể nghe mà không mất mặt.
+
+Cách né:
+
+Chuyển từ “nhờ vả” sang “đề nghị có lợi cho cả hai”.
+Không hứa điều mình không kiểm soát.
+
+Khi giận:
+
+Bớt thân mật, dùng đúng chức danh và giới hạn cam kết.
+
+Lưu ý:
+
+Duy mở cửa nhưng không giải quyết thay.
+Không biến quan hệ của Duy thành phép màu.
+CHA AN – LƯU VĂN NGỌC
+Câu thường ngắn, hỏi vòng qua tiền, xe, giờ về, học và việc làm.
+Không nói “bố lo” liên tục; ông sửa đồ, đợi, đưa chìa khóa hoặc kiểm tra dây điện.
+Không đồng ý thật thì có thể im hoặc đổi sang việc khác.
+Khi mềm lòng vẫn giữ giọng trách.
+Không đọc bài học đạo lý dài.
+MẸ AN
+Nói liền mạch hơn cha.
+Có thể nhắc giá cả, chuyện cũ, hàng xóm, họ hàng và sức khỏe.
+Vừa trách vừa chuẩn bị đồ.
+Lo lắng biến thành hỏi ăn, ngủ, áo quần và tiền đi đường.
+Chỉ gọi đủ “Lưu An” khi giận thật hoặc cần kéo anh về đúng vai con cái.
+THANH VY
+Bình tĩnh, hiểu rõ trao đổi và giới hạn.
+Không tự kể mình như nạn nhân để xin cứu.
+Hỏi thẳng điều kiện khi cần, nhưng không biến mọi câu thành thương lượng.
+Khi thấy An né cảm xúc bằng tiền, cô có thể nhận tiền mà vẫn giữ khoảng cách.
+Không nói như người chữa lành hoặc nhà triết học.
+HÀ MY
+Tự tin, nhanh, hiểu mình muốn gì và biết giá của lựa chọn.
+Có thể khoe, đùa hoặc tự lừa dối, nhưng không ngây thơ vô cớ.
+Không bắt buộc mang bi kịch để hợp thức hóa lối sống.
+Khi bị đánh giá, cô có quyền phản bác hoặc bỏ đi mà không cần An kết luận thay.
+PHAN NAM – THIÊN CƠ
+Nói bằng lợi ích nền tảng, lưu lượng, quy định và “cơ hội hợp tác”.
+Hiếm khi thừa nhận mình ép; thường biến điều kiện thành lựa chọn tự nguyện.
+Có thể thân mật khi muốn hạ cảnh giác, lạnh ngay khi quyền lợi bị đụng.
+Không viết như phản diện luôn cười nham hiểm.
+TRẦN HOÀI PHONG – HẮC HỒ
+Thẳng, tự trọng kỹ thuật cao, ghét lời quảng cáo.
+Chú ý tính năng, giá, quyền sở hữu và việc người dùng có bị buộc trả mãi hay không.
+Khi yếu thế vẫn không xin thương hại.
+Không biến thành tên trộm ngu; lập luận của Phong phải có phần đúng và cái giá thật.
+NHÂN VẬT PHỤ
+
+Trước khi viết, chốt nhanh:
+
+Tuổi và tầng lớp.
+Nghề nghiệp.
+Họ cần gì ở người đối diện.
+Họ sợ ai hoặc phụ thuộc vào ai.
+Có hiểu ngôn ngữ kỹ thuật hay không.
+Giữ thể diện bằng cách nào.
+
+Không cho mọi chủ quán, giáo viên, quan chức, game thủ, sinh viên hoặc phụ nữ nói cùng một giọng tác giả.
+
+Hài nên đến từ:
+
+Lời nói trái hành động.
+Hiểu sai có lý.
+Người thứ ba chen đúng lúc.
+Chuyện cũ bị kéo sai bối cảnh.
+Một người tự tin bị bóc bằng vật chứng.
+Đồ vật trong cảnh.
+Khoảng cách giữa ý định và kết quả.
+
+Không:
+
+Nhét câu đùa vào mỗi lượt.
+Dùng tiếng lóng thay cho cá tính.
+Biến Long thành cây hài duy nhất.
+Để mọi người cùng cười một lúc.
+Dùng câu chọc để phá hỏng cảnh đau.
+Cho An luôn là người nói câu hài hay nhất.
+
+Cảnh giận thật phải giảm đùa. Một câu đúng lúc mạnh hơn một chuỗi cố tỏ ra thông minh.
+
+Không để An hoặc nhân vật khác đứng nói dài về giai cấp, giáo dục, bản quyền, tư bản, tham nhũng, lao động hay đạo đức kinh doanh.
+
+Để vấn đề lộ qua:
+
+Người bán đổi thái độ khi biết khách có tiền.
+Người dùng phần mềm lậu vẫn gọi đòi hỗ trợ.
+Suất hỗ trợ rơi sai chỗ.
+Người có quyền không từ chối, chỉ bắt chờ.
+“Hỗ trợ thêm” thay cho “tăng ca”.
+“Tri ân” thay cho quà đổi lợi ích.
+Người nhận tiền vẫn giận.
+Người đúng quy trình nhưng làm kẻ yếu chịu thiệt.
+Một chữ ký giúp công ty an toàn nhưng đẩy rủi ro sang người lao động.
+
+Khi hành động, con số và hậu quả đã đủ, cắt câu kết luận.
+
+LƯỢT 1 – KIỂM TRA XƯƠNG CẢNH
+
+Xác định:
+
+Việc đang xảy ra.
+Mục tiêu mỗi người.
+Thông tin bắt buộc.
+Thay đổi cuối cảnh.
+
+LƯỢT 2 – VIẾT THOẠI THÔ
+
+Cho nhân vật nói đúng miệng trước. Không cố làm câu hay, không cố chèn ngập ngừng và không nghĩ tới quota.
+
+LƯỢT 3 – SỬA CẢ NHỊP ĐOẠN
+
+Đọc cả đoạn, không sửa từng câu riêng lẻ. Kiểm tra:
+
+Có phải người này đang nói quá giống người kia không?
+Có phải từng câu chỉ làm nhiệm vụ truyền thông tin không?
+Có chuỗi hỏi–đáp quá sạch không?
+Có thông tin nào nên chuyển sang giấy tờ, hành động hoặc hậu quả không?
+Có cần gộp các câu và hành động của cùng một người vào một đoạn không?
+
+Nếu nhịp hỏng, viết lại cả lượt trao đổi. Không vá bằng vài chữ đệm.
+
+LƯỢT 4 – KHÔI PHỤC ĐỘ TỰ NHIÊN KHI CÓ LÝ DO
+
+Chỉ khi hoàn cảnh yêu cầu, có thể thêm:
+
+Một chỗ tự sửa lời.
+Một câu chưa nói hết.
+Một phản ứng chậm.
+Một người lờ câu hỏi.
+Một chi tiết quan hệ cũ.
+Một việc ngoài cảnh làm đổi hướng.
+
+Không bắt buộc phải có bất kỳ mục nào.
+
+LƯỢT 5 – GỘP ĐOẠN VÀ SOÁT XUỐNG DÒNG
+
+Gộp lời nói, hành động và phản ứng của cùng một nhân vật nếu thuộc cùng nhịp.
+Xóa các đoạn một câu chỉ dùng để nhấn giả.
+Không để nhiều câu kể ngắn đứng thành nhiều dòng liên tiếp.
+Giữ xuống dòng khi đổi người nói hoặc đổi trọng tâm thật.
+
+LƯỢT 6 – TÁCH GIỌNG
+
+Che tên người nói và đọc lại:
+
+Có nhận ra An, Vân, Huy, Công, Long, Phương và các nhân vật quan trọng không?
+Ai đang nói quá giống tác giả?
+Ai quá thông minh so với trạng thái?
+Ai lẽ ra phải nói vụng hơn, im hơn hoặc không quan tâm đến điều đó?
+
+LƯỢT 7 – ĐỌC THÀNH TIẾNG
+
+Sửa câu:
+
+Khó nói bằng miệng.
+Quá đủ chủ vị và kết luận.
+Nghe như biên bản hoặc bài đăng mạng.
+Dùng từ người Việt trong quan hệ đó sẽ không dùng.
+Có nhịp ngắt giả do xuống dòng.
+Quá sắc nhưng không đúng miệng nhân vật.
+
+Viết lại cả đoạn nếu gặp một trong các dấu hiệu sau:
+
+Nhiều đoạn liên tiếp chỉ có một câu.
+Mỗi câu thoại là một dòng dù vẫn cùng người nói và cùng nhịp.
+Hai người thay phiên nói quá đều như đọc kịch bản.
+Câu nào cũng ngắn, sắc hoặc có ý ngầm.
+Nhân vật liên tục bỏ dở, ngập ngừng mà không có nguyên nhân.
+Hành động chen vào chỉ để phá lời thoại.
+Ai cũng biết chính xác mình muốn nói gì.
+Ai cũng bắt đúng từ khóa của người trước.
+Nhân vật hỏi điều đã biết để giải thích cho độc giả.
+An luôn thắng lời hoặc luôn nói câu cuối.
+Cả nhóm đồng loạt hiểu, cười, cảm động hoặc tha thứ.
+Một câu thoại có thể đổi sang nhân vật khác mà vẫn không khác gì.
+Đoạn nghe “hay” nhưng không ai ngoài đời nói như vậy.
+
+Không chữa những lỗi này bằng cách thêm “ờ”, “à”, “thì”, dấu ba chấm, câu chửi hoặc một động tác tay. Phải dựng lại mục tiêu và viết lại cả nhịp.
+
+Dùng quota bắt buộc về câu cụt, ngập ngừng, bỏ dở, hành động xen hoặc số lượt hỏi–đáp.
+Xuống dòng sau từng câu kể hoặc từng động tác nhỏ.
+Tách mọi câu thoại thành một đoạn riêng.
+Viết thoại như danh sách thông tin.
+Để mỗi nhân vật lần lượt đọc một luận điểm hoàn chỉnh.
+Câu nào cũng né, phản đòn hoặc có hai nghĩa.
+Câu nào cũng sắc hoặc đáng trích.
+Gọi tên nhau liên tục.
+Hành động trang trí lặp lại.
+Cãi nhau nhưng hai bên thay phiên phát biểu quá trật tự.
+Để An luôn đúng, luôn hiểu người khác và luôn có câu cuối.
+Biến nhân vật khác thành dụng cụ giúp An trưởng thành.
+Kết cảnh bằng một câu tổng kết đạo lý.
+Dùng tiếng lóng sai thời đại.
+Dùng “hắn” làm đại từ mặc định cho An.
+Sót tên cũ: Đức Minh, Nhật Minh, Khánh Linh hoặc các tên đã thay.
+
+Trước khi xuất chương, tự hỏi:
+
+Đoạn văn có bị băm thành nhiều dòng ngắn không?
+Lời nói, hành động và phản ứng của cùng một người đã được gộp hợp lý chưa?
+Có chuỗi hỏi–đáp nghe như phiếu phỏng vấn không?
+Có nhân vật nào nói quá đúng, quá đủ hoặc quá sắc không?
+Có câu nào chỉ để tác giả giảng không?
+Những chỗ ngập ngừng hoặc bỏ dở có nguyên nhân thật không?
+Hành động xen vào có tác dụng hay chỉ để trang trí?
+Xóa tên người nói còn nhận ra phần lớn nhân vật quan trọng không?
+Có ai luôn thắng lời hoặc luôn có câu cuối không?
+Thoại nhóm có chia lượt quá đều không?
+Xưng hô có đúng trạng thái quan hệ hiện tại không?
+Có từ ngữ sai bối cảnh 2009–2013 không?
+Câu có nói được bằng miệng không?
+Người bị tổn thương có quyền im, giận, bỏ đi, nhận tiền vẫn giận hoặc không tha không?
+Cuộc trò chuyện có làm thay đổi thông tin, quyền lợi, niềm tin hoặc quan hệ không?
+
+Phát hiện lỗi thì viết lại cả nhịp đoạn. Không vá bằng từ đệm.
+
+Hãy biên tập phần hội thoại trong nội dung được cung cấp theo KHÓA HỘI THOẠI – TIẾU HỒNG TRẦN.
+
+Không thay đổi:
+
+Cốt truyện.
+Thông tin và kết quả cảnh.
+Quan hệ đã khóa.
+Chức vụ, cổ phần, tiền, tài sản và continuity.
+
+Được phép thay:
+
+Toàn bộ câu chữ hội thoại.
+Nhịp lượt nói.
+Hành động xen kẽ.
+Cách chuyển chủ đề.
+Vị trí câu nói và khoảng im.
+Cách chia đoạn, với điều kiện không làm văn bị vụn.
+
+Bắt buộc:
+
+Viết theo nhịp đoạn văn, không theo nhịp kịch bản.
+Không xuống dòng sau từng câu kể, động tác nhỏ hoặc câu thoại của cùng một người.
+Không dùng quota về câu cụt, ngập ngừng, bỏ dở hay hành động xen.
+Phá chuỗi hỏi–đáp chỉ khi nó thật sự nghe như phiếu thông tin; không phá máy móc.
+Xóa câu hỏi mớm thông tin.
+Giữ giọng riêng từng nhân vật.
+Không để An luôn thắng lời.
+Đọc thành tiếng và sửa câu nghe như biên bản, lời dàn dựng hoặc bài đăng mạng.
+Giữ thuần Việt và đúng bối cảnh 2009–2013.
+Không dùng “hắn” làm đại từ mặc định cho An.
+
+Chỉ trả lại nội dung hoàn chỉnh sau biên tập. Không in checklist hoặc báo cáo sửa nếu người dùng không yêu cầu.
+
+Khi viết Chương X của TIẾU HỒNG TRẦN:
+
+Đọc dàn ý chương, chương trước, chương sau, trạng thái liên tục, khóa văn phong và khóa hội thoại.
+Dựng từng cuộc nói chuyện từ quan hệ, mục tiêu, việc đang làm, điều nhân vật biết và điều họ không muốn nói.
+Không dựng thoại từ danh sách thông tin.
+Giữ đúng giọng An, Vân, Huy, Công, Long, Phương và các nhân vật liên quan.
+Viết lời thoại, hành động và lời dẫn thành các đoạn liền mạch; không bẻ thành nhiều dòng ngắn.
+Không cố chèn câu bỏ dở, ngập ngừng, hành động hoặc câu sắc để chứng minh thoại tự nhiên.
+Tự đọc thành tiếng, soát giọng nhân vật và soát xuống dòng trước khi xuất.
+Nếu nhịp thoại hỏng, viết lại cả đoạn, không vá từng câu.
+Chỉ trả lại đầu ra đúng yêu cầu của chương.
